@@ -135,3 +135,141 @@ changes no record and no figure: the Next bet's bound stays 5.5%, 10 missed pull
 requests out of 306 with a red run, and whether a later slice runs the coverage
 at M otherwise, or counts such a pull request as not replayed and says why,
 stays the user's to decide (note 108).
+
+## The count
+
+Read on 2026-11-29, after the rule's commit, 3aa6c69, by
+`count_coverage_rejected_runs.py`, beside this note (FACT, unless labeled).
+
+### The 372 evaluated records, checked first
+
+The script found the files of all 372 evaluated records and classed each one as
+its verdict gives: 306 red, the 296 `caught` and the 10 `missed`, and 66 not
+red, the 66 `green`; none rejected anyway or not counted, and no difference. So
+the 22 were read.
+
+### The 22
+
+| Pilot | Pull request | Tests | Failed | Discarded | Standing | Collection errors | Rerun file | Class |
+|---|---|---|---|---|---|---|---|---|
+| pydantic | #12593 | - | - | - | - | - | - | rejected anyway, no JUnit |
+| pydantic | #12635 | - | - | - | - | - | - | rejected anyway, no JUnit |
+| pydantic | #12660 | - | - | - | - | - | - | rejected anyway, no JUnit |
+| pydantic | #12662 | - | - | - | - | - | - | rejected anyway, no JUnit |
+| pydantic | #12680 | - | - | - | - | - | - | rejected anyway, no JUnit |
+| pydantic | #12692 | - | - | - | - | - | - | rejected anyway, no JUnit |
+| pydantic | #12693 | - | - | - | - | - | - | rejected anyway, no JUnit |
+| pydantic-settings | #729 | 0 | 0 | 0 | 0 | 11 | none | rejected anyway, collection errors |
+| pydantic-settings | #749 | 535 | 1 | 0 | 1 | 0 | read | red |
+| pydantic-settings | #767 | 553 | 1 | 0 | 1 | 0 | read | red |
+| pydantic-settings | #793 | 576 | 1 | 1 | 0 | 0 | read | not red |
+| pydantic-settings | #807 | 0 | 0 | 0 | 0 | 2 | none | rejected anyway, collection errors |
+| pydantic-settings | #822 | 588 | 2 | 0 | 2 | 0 | read | red |
+| pydantic-settings | #852 | 617 | 1 | 0 | 1 | 0 | read | red |
+| pydantic-settings | #862 | 616 | 1 | 0 | 1 | 0 | read | red |
+| pydantic-settings | #882 | 626 | 1 | 0 | 1 | 0 | read | red |
+| pydantic-settings | #884 | 630 | 2 | 0 | 2 | 0 | read | red |
+| pydantic-settings | #893 | 0 | 0 | 0 | 0 | 1 | none | rejected anyway, collection errors |
+| pydantic-settings | #906 | 0 | 0 | 0 | 0 | 1 | none | rejected anyway, collection errors |
+| pydantic-settings | #924 | 700 | 28 | 0 | 28 | 0 | read | red |
+| pydantic-settings | #940 | 713 | 7 | 0 | 7 | 0 | read | red |
+| pydantic-settings | #953 | 732 | 1 | 0 | 1 | 0 | read | red |
+
+| Pilot | Runs | Red | Not red | Rejected anyway | Not counted | Red beside | Failed | Discarded | Standing |
+|---|---|---|---|---|---|---|---|---|---|
+| pydantic | 7 | 0 | 0 | 7 | 0 | 0 | - | - | - |
+| pydantic-settings | 15 | 10 | 1 | 4 | 0 | 0 | 46 | 1 | 45 |
+| The 22 | 22 | 10 | 1 | 11 | 0 | 0 | 46 | 1 | 45 |
+
+No JUnit held pytest's internal error or a test case with no `classname` or
+`name`, and every rerun file that a step named was there and parsed.
+
+Why the 11 are rejected anyway:
+
+- pydantic-settings' #729, #807, #893 and #906: their JUnit files hold
+  collection errors and no other test case, 11, 2, 1 and 1, so none is red
+  beside (FACT).
+- pydantic's 7: each record's `junit_sha256` is `null`, and each one's `full
+  run` step in the pilot's log ended with exit code 139, the last line of its
+  output being the list of extension modules that Python prints after `Fatal
+  Python error: Segmentation fault` (FACT). Read after the count, the output of
+  each one's `full run` and `coverage at M` steps shows both runs crashing at
+  the same place, at 5% of the suite, in `bad_recursive` of
+  `tests/pydantic_core/serializers/test_functions.py`, at lines 674 and 675
+  (FACT). The harness installs no coverage at the head, only pytest-timeout,
+  and the pilot's pytest options hold none (FACT, K18 in
+  `2026-11-27-slice-3-replay.md` and `pilots/pydantic.toml`). So the crash does
+  not need the coverage run at M, and is there at M, without the pull request's
+  change, as at the head (FACT); that coverage's C tracer causes it, as note
+  108 inferred, does not hold as it stands (INFERENCE). Whether the crash comes
+  from the replay or from pydantic's code at those commits, and whether the
+  CI's job crashed too, this count does not tell.
+
+### The standing failed tests of the 10 runs red
+
+Grouped by `classname`, with the number of tests in each group:
+
+- #749, 1: `tests.test_docs` (1): `test_docs_examples[docs/index.md:193-246]`
+- #767, 1: `tests.test_source_gcp_secret_manager.TestGoogleSecretManagerSettingsSource` (1): `test_secret_version_annotation_duplicate_alias_fail`
+- #822, 2: `tests.test_precedence_and_merging` (1): `test_init_kwargs_override_env_with_alias_and_extra_forbid`; `tests.test_settings` (1): `test_alias_resolution_init_source`
+- #852, 1: `tests.test_docs` (1): `test_docs_examples[docs/index.md:579-622]`
+- #862, 1: `tests.test_source_gcp_secret_manager.TestGoogleSecretManagerSettingsSource` (1): `test_secret_manager_mapping_getitem_access_error`
+- #882, 1: `tests.test_docs` (1): `test_docs_examples[docs/index.md:2823-2848]`
+- #884, 2: `tests.test_docs` (2): `test_docs_examples[docs/index.md:3189-3211]`, `test_docs_examples[docs/index.md:3220-3233]`
+- #924, 28: `tests.test_docs` (28): `test_docs_examples` for 28 examples of `docs/index.md`, from `docs/index.md:23-83` to `docs/index.md:3311-3343`
+- #940, 7: `tests.test_settings` (7): `test_env_file_depth_finds_parent`, `test_env_file_depth_from_init_kwarg`, `test_env_file_depth_init_kwarg_overrides_config`, `test_env_file_depth_nearest_wins`, `test_env_file_depth_nested_relative_path`, `test_multiple_env_file_depth`, `test_read_dotenv_vars_with_depth`
+- #953, 1: `tests.test_docs` (1): `test_docs_examples[docs/index.md:322-363]`
+
+34 of the 45 are examples of `docs/index.md`, which `tests/test_docs.py` runs
+(FACT).
+
+## What it says of note 108
+
+- Of the 22, 10 are red: pydantic-settings' #749, #767, #822, #852, #862,
+  #882, #884, #924, #940 and #953, with 45 failed tests that stand after the
+  rerun (FACT). With a coverage at M that the tool could use, they would be 10
+  more pull requests with a red run; whether the selection would have held
+  their failed tests, this count does not tell.
+- pydantic-settings' #793 is not red: its one failed test passed in the rerun.
+  The other 11 would be rejected anyway, pydantic's 7 since their full runs
+  crashed and wrote no JUnit, and pydantic-settings' 4 for their collection
+  errors (FACT). So a coverage run at M that worked would have added 10 pull
+  requests with a red run, all pydantic-settings', and no other (INFERENCE,
+  from the SPEC's rules).
+- The bound, by `clopper_pearson_upper` and rounded as the report rounds it,
+  with r = 10, c = 0 and p = 21 (FACT, 2026-11-29):
+
+  | Case | Missed | Out of | Bound |
+  |---|---|---|---|
+  | As the report gives it | 10 | 306 | 5.5% |
+  | A, the 10 red all caught | 10 | 316 | 5.3% |
+  | A, the 10 red all missed | 20 | 316 | 9.1% |
+  | B, with note 112's 5, all caught | 10 | 321 | 5.2% |
+  | B, with note 112's 5, all missed | 25 | 321 | 10.7% |
+  | C, the 21 and note 112's 5, all missed | 36 | 332 | 14.1% |
+
+  In A, no number of the 10 missed brings the bound to 10%: with all 10 missed
+  it is 9.06%. In B, it takes 14 of the 15 missed, a figure that the rule did
+  not ask for. C takes the 11 rejected anyway as red and missed too, which by
+  the SPEC they cannot be. Among the 306, 10 were missed (FACT).
+- No record and no figure changes: the Next bet's bound stays 5.5%, 10 missed
+  pull requests out of 306 with a red run. Whether a later slice runs the
+  coverage at M otherwise, which would give pydantic-settings' 10 their
+  records, or counts such a pull request as not replayed and says why, stays
+  the user's to decide (note 108). A coverage run at M that worked would not
+  give pydantic's 7 a record, since their full runs crashed too (INFERENCE).
+
+## Where the evidence is
+
+- `count_coverage_rejected_runs.py`, beside this note, reads only: the
+  records' copies beside this note, and the pilots' logs and the runs' JUnit
+  and rerun files in the replay's work directory,
+  `~/code/distiller-replay/slice-3/`. Run from the repository's root as its
+  docstring says, `evaluated` gives the check on the 372 and `rejected` makes
+  that check again and then gives the table of the 22 and the totals (FACT, run
+  on 2026-11-29). Its two outputs, from which the tables and lists were
+  written, are in the session's scratchpad, which may be gone.
+- The bounds come from `clopper_pearson_upper` in `src/distiller/report.py`,
+  run with `PYTHONPATH=src` on the counts above. Where pydantic's 7 runs
+  crashed comes from the output of their `full run` and `coverage at M` steps
+  in `pydantic.log`, read after the count.
