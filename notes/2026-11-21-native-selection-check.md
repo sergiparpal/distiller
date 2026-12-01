@@ -198,3 +198,30 @@ https://docs.gitlab.com/releases/19/gitlab-19-5-released/;
 https://docs.gitlab.com/releases/19/gitlab-19-6-released/;
 https://docs.gitlab.com/ci/testing/fail_fast_testing/;
 https://github.com/sarankumar1325/core.
+
+## Found later, 2026-12-01
+
+Checking an external review (`2026-12-01-external-review.md`), a subagent read
+CircleCI's reference for a test suite's configuration, whose metadata says it
+was last updated on 2026-11-25 (FACT, read as the Limits above say). Beside the
+selection by coverage, Smarter Testing takes two rules from that configuration:
+
+- `options` > `full-test-run-paths`: "When test selection is enabled, changes
+  to these file paths cause all test atoms to be selected and run", a floor as
+  the SPEC's is.
+- `options` > `test-selection-rules`, each a `test-atom` with an `include` of up
+  to 100 paths or globs: "Use test selection rules to extend the test selection
+  mechanism to cover non-source files"; with `include: true`, "the test atom is
+  always selected". A changed data file so selects the test atoms that a rule
+  names, rather than the whole suite.
+
+The page gives no date for either rule and names pytest only in an example of
+`--template=pytest` [VERIFY: whether these rules work with pytest, and since
+when]. It was read for these two rules alone: whether anything else above
+changed since 2026-11-21 was not checked. What it means (OPINION): beside
+coverage, CircleCI's selection has a floor, as the SPEC's selector does, and a
+declared map from paths to tests, which the SPEC's selector has not; the wedge
+above is a reason for each skipped test and a measured miss rate, which this
+page does not touch.
+
+Source: https://circleci.com/docs/reference/testsuite-configuration-reference/.
