@@ -97,6 +97,11 @@ Against the Next bet, as measured (FACT): the bound, 5.5%, is below 10%, over
 could not build the environment of 28 of the 506, 5.5%, below the 20% of its
 Kill signal. The bet's outcome, on 2026-12-10, is the user's to write.
 
+Added on 2026-12-01, for the outcome's draft, by `clopper_pearson_upper`: over
+the same 306 pull requests with a red run, 21 missed would give a bound of 9.7%
+and 22 would give 10.1%, so it would take 12 more misses than the replay's 10
+to reach 10% (FACT).
+
 Its line on savings, 46.9%, does not apply: Slice 3 gives no savings figure,
 since only the pull requests whose job failed were replayed (Non-goals).
 
@@ -181,3 +186,35 @@ with no column and import-only. The user classifies them after the outcome, as
 D-021 to D-023 did for the window (D-031): §13.2's share can be called marginal
 from 29 classified failed tests left out if none has a file dependency (D-023),
 and 70 are here.
+
+## Inherited failures, 2026-12-01
+
+Counted on 2026-12-01, as the user asked while the agent drafted the Next bet's
+outcome, reading only: the `done` entries of the nine logs in the work
+directory, the full runs' and reruns' JUnit files that it keeps for the 10 pull
+requests with an inherited failure, and #8515's JUnit file of its coverage run
+at M, all read with defusedxml, and the copies of the record files here;
+nothing ran (FACT).
+
+- The summary's 14 inherited failures are in 10 pull requests, all caught:
+  electricitymaps-contrib's #8515, #8719 and #8726, with 3, 2 and 2, and
+  pydantic's #12740, #12741, #12744, #12758, #12770, #12776 and #12786, with
+  one each, `tests/pydantic_core/validators/test_date.py::test_date_past_future_today`,
+  which fails at each of their heads with `assert True is False` (FACT).
+- In 9 of them, the full run holds, beside the inherited failures, 1 to 3
+  failed tests that did not fail at M; the rerun discards no failure, and the
+  selection left no failed test out, so each is caught by a failure that did
+  not fail at M too (FACT).
+- electricitymaps-contrib's #8515 is red from inherited failures alone (FACT).
+  Its full run has 3 failed tests, which the rerun does not discard, and the
+  same 3 failed in the coverage run at M, with the same exceptions, in the
+  `junit-m.xml` that the work directory keeps:
+  `electricitymap/contrib/parsers/tests/test_CA_ON.py::test_fetch_consumption_forecast`,
+  with `AssertionError: assert [- snapshot] == [+ received]`, and the two tests
+  of `test_JP_KN.py`, with `FileNotFoundError` for `tesseract`. The selection
+  picked the first and left the two out, electricitymaps-contrib's 2 of the 70
+  failed tests left out, so #8515 is caught by an inherited failure (FACT).
+- Without #8515, the Next bet's bound would be the same, 5.5%, 10 missed pull
+  requests out of 305, by `clopper_pearson_upper` (FACT). No record or figure
+  changes: an inherited failure counts as any other, as the SPEC's open
+  question on failures inherited from the base branch says.
