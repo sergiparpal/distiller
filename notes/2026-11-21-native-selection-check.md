@@ -225,3 +225,66 @@ above is a reason for each skipped test and a measured miss rate, which this
 page does not touch.
 
 Source: https://circleci.com/docs/reference/testsuite-configuration-reference/.
+
+## Checked again, 2026-12-02
+
+As note 102 of `TASKS.md` asks before the next bet is written and by
+2026-12-09, the agent read again what GitHub and GitLab had published, through
+two web searches and six fetches of its own, with `curl` and a script that
+prints a page's visible text (FACT, 2026-12-02). Nothing of the Distiller or of
+a pilot ran. The two searches found no announcement of either platform: one
+returned third-party guides and Marketplace actions that skip whole jobs, the
+other GitLab pages that say nothing of tests.
+
+- GitHub, the changelog: `github.blog/changelog/month/11-2026/`, the URL that
+  the check of 2026-11-22 read, now answers 301 and redirects to
+  `blog.github.com/changelog/2026/`, one index for the whole year, with no
+  month pages and no excerpts: it gives each entry's title, date and category
+  labels alone. That index holds 20 entries dated from 2026-11-20 to
+  2026-12-02, and none of its titles or labels, for any month of 2026, matches
+  "test selection", "affected test", "test impact", "test intelligence",
+  "smarter test", "which tests", or "skip" or "select" within twelve
+  characters of "test".
+- GitHub, the entries' own text: the changelog's feed,
+  `blog.github.com/changelog/feed/`, holds the 10 most recent entries whole, in
+  `content:encoded`, from 2026-11-24 to 2026-12-01, 3,383 words: no entry
+  announces, previews or mentions Actions, GitHub or Copilot selecting,
+  skipping or ordering tests by what a pull request changes. The only "select"
+  of the ten is "select Member", on how Copilot code review is billed.
+- The nearest entry of the window, "Code coverage uploads now flag invalid
+  report formats" (2026-11-23), was read whole: GitHub Code Quality's
+  `upload-code-coverage` action now fails an upload whose report is not
+  Cobertura XML, and processes a valid one more forgivingly. So GitHub reads a
+  coverage report per pull request and selects no test from it (FACT). The
+  other four entries of 2026-11-23, and the one of 2026-12-02,
+  "pull_request_target enforcement begins December 2", which the feed lacks,
+  were read as titles and labels alone; the five of 2026-11-20 the check of
+  2026-11-22 had read with their excerpts.
+- GitLab: `docs.gitlab.com/releases/19/` still gives 19.6, of 2026-11-19, as
+  the latest release, which the check of 2026-11-22 read, and 19.7 as upcoming.
+  19.7's page holds five features, more context in MCP tool responses,
+  Kubernetes 1.37, the Package Metadata Database moved to Cloudflare R2, richer
+  merge request reads with MCP, and reading wiki pages with MCP, and no match
+  of "test selection", "affected", "impact", "fail fast", "RSpec" or "changed
+  files".
+- GitLab, Fail fast testing: unchanged in substance, "Tier : Premium,
+  Ultimate", it "runs the test specs most relevant to your merge request
+  changes before the rest of the suite runs", for "Ruby on Rails projects that
+  use RSpec", which its prerequisites ask for. It names, as the reading of
+  2026-11-21 did not quote, the `Verify/FailFast` CI/CD template, which "uses
+  the test_file_finder ( tff ) gem , which maps changed files to their related
+  spec files", runs in the `.pre` stage by default, and asks for merged results
+  pipelines. The page carries no date, so whether those lines are new is
+  unknown [VERIFY].
+
+So nothing changed since 2026-11-22: on GitHub Actions and GitLab, neither
+gives affected-test selection away, and C6's fatal objection 1 does not hold. A
+bet written by 2026-12-09 can stand on this check, from pages read on
+2026-12-02.
+
+Sources: https://blog.github.com/changelog/2026/;
+https://blog.github.com/changelog/feed/;
+https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats/;
+https://docs.gitlab.com/releases/19/;
+https://docs.gitlab.com/releases/19/gitlab-19-7-released/;
+https://docs.gitlab.com/ci/testing/fail_fast_testing/.
