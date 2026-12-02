@@ -69,14 +69,17 @@ left out (`2026-11-27-slice-3-failed-tests-left-out.md`, FACT):
 `test_generated_files` is parametrized over `web/gen/*.py`, globbed when its
 module is collected, and #8424 adds `web/gen/status_codes.py`; and
 `test_tuya_spell` takes every quirk that `zhaquirks` registers when imported,
-and #4801 adds `zhaquirks/tuya/ts0726.py` [VERIFY: whether `zhaquirks` finds
-its quirks by listing its package]. None of them is classified here. C6 §6's
+and #4801 adds `zhaquirks/tuya/ts0726.py`; the test's module calls
+`zhaquirks.setup()` when pytest collects it, which imports every module that
+`pkgutil.walk_packages` lists in the package (read at #4801's head on
+2026-12-02). None of them is classified here. C6 §6's
 tracing is a hook on file opens, with a window per test (translated): it would
 see neither a listing nor what a module reads while pytest collects it, as note
 109 found for zha-device-handlers' quirks, and no trace at M can give a column
 to a file that M lacks (INFERENCE). D-005's audit of the first pilot counted the
 tests that list a directory holding a data file, beside those that read one.
-Notes 114 and 115.
+Notes 114 and 115; on 2026-12-02 D-034 settled note 114: a file that a pull
+request adds is never F.
 
 ### Precedents read (FACT)
 

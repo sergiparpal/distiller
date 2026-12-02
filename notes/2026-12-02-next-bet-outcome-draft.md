@@ -38,10 +38,9 @@ electricitymaps-contrib's #8515 is red from inherited failures alone, its three 
   the 478 whose environments were built: over the 506 of the nine CSVs, as
   `2026-11-27-slice-3-replay.md` and the Bet's draft count, the 28 are 5.5%,
   and over the 478, 5.9%, both below 20% (FACT). The draft follows the note.
-- The decision's number. D-033 is the next free one on 2026-12-02 (FACT). A
-  decision recorded before the outcome, such as the one that note 114 asks
-  for, would take it, unless the user keeps it free, as D-020 was kept for the
-  Bet's outcome.
+- The decision's number. D-033 is kept free for this outcome, as D-020 was
+  kept for the Bet's: note 114's decision, recorded on 2026-12-02 before the
+  outcome, took D-034 (FACT).
 - D-007, which the draft cites for the records kept as replayed, as Slice 3's
   non-goals and note 108 cite it: no decision says so for Slice 3's records
   alone, as D-017 does for the window's (FACT).
