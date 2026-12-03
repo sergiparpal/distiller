@@ -386,6 +386,76 @@ Pillow and tesseract pipeline, over fixture images, with `urlopen` mocked.
 Their row at M is `electricitymap/contrib/parsers/JP_KN.py` and the test file,
 and no changed path of #8515 has `JP_KN` in it.
 
+## The paths from each change to its failure, 2026-12-03
+
+As the user asked on 2026-12-03 (note 111 of `TASKS.md`): for each of the 70
+failed tests left out, the paths by which its pull request's change reaches
+its failure, read in the pilot's clone, so that the person who classifies them
+can do it from this note, without the reading of the clones that D-035 found
+it takes. D-021, D-022, D-034 and D-035 fixed the causes, D-032 the count and
+D-036 what each share leads to, all before this section. Like the rest of this
+note, it gives no cause and no inference about one: the classification is the
+user's (Non-goals), after the Next bet's outcome (D-031).
+
+The rule below was written, and committed, before any clone was opened for
+this section and before this note's sections on the runs were read. Before it,
+the agent had read only this note's opening paragraphs, its headings, the
+first four rows of its classification table and three of its lines, on #4801,
+#12840 and #8424, that a search for its headings printed, and what D-034 and
+`HANDOFF.md` say of those three pull requests.
+
+### The rule
+
+- What is read: for each record, the pilot's clone,
+  `~/code/distiller-pilots/<project>`, at the record's H, at its M and at the
+  merge-base, with `git show`, `git grep`, `git diff`, `git log`,
+  `git ls-tree`, `git cat-file`, `git rev-parse` and `git merge-base` alone,
+  at those commits and never in a working tree; this note's sections on the
+  runs; the report's rows, `2026-11-27-slice-3-report.txt`; and, for a
+  failure's message or traceback beyond what this note quotes, the run's
+  `junit.xml`, `rerun.xml` and `junit-m.xml` in the work directory. Nothing is
+  run, built or installed, nothing outside this repository is written, and no
+  other pull request's folder is read.
+- What is looked for, for each failed test left out, from its node id and the
+  frame where its failure's message or traceback puts it:
+  1. Files read while the test runs: each file that the test, its fixtures,
+     the `conftest.py` files above it or a helper that they call opens or
+     lists while the test runs, and how it finds the file: a fixed path, a
+     path built from the test's parameters, a directory listing, a glob or a
+     registry; whether the file is among the record's changed paths, and
+     whether M holds it.
+  2. Changed Python code that the test runs: each changed Python file whose
+     code the test runs while it runs, its own module included, through an
+     import or a call; which of the changed lines the reading shows it
+     reaches; and whether the file is in the test's row at M, only in other
+     tests' rows, import-only, or has no column, as the report and the record
+     give.
+  3. Changes that reach the test at import or collection: changed code that
+     runs, or changed files that are read, when the test's module or a module
+     that it imports is imported or collected, such as module-level
+     statements, class bodies, decorators, parametrizations, registries filled
+     at import and `conftest.py` hooks.
+  4. Native code: changed sources that are not Python and that the
+     environment's build compiles, such as Rust or C, and how the test reaches
+     the built module.
+  5. Other tests: what the failure's message or traceback shows of state that
+     another test left behind, such as a thread, a file or a global, and which
+     test, as far as the run's files show it.
+  6. Outcomes elsewhere, as this note gives them: whether the test failed
+     again in the rerun at H, and whether it failed at M.
+- How it is written: for each record, in this note's order, the paths that its
+  failed tests share, then those that only some of them have, each with the
+  file and the lines where it was read, at H unless it says M or the
+  merge-base. A path that the reading shows is FACT. Where reading alone
+  cannot tell whether a path is taken while the test runs, as for a branch on
+  a value known only then, the note says what the code shows and that the
+  reading does not settle it; a path that the reading suggests and does not
+  show is marked INFERENCE. Where no path of a kind is found, the note says
+  what was looked at.
+- What is not done: no cause is given or suggested, no path is called the main
+  one, the paths are not counted by kind, and the classification table below
+  stays empty.
+
 ## The classification
 
 For the user to fill, one row for each failed test left out of each record, as
