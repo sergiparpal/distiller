@@ -6,7 +6,9 @@ whose figures nobody has seen: what such a bet has to settle in its lines, the
 Hypothesis, the Appetite and the Kill signal, and in its slice's non-goals,
 each with the facts that bear on it and the agent's view, as
 `2026-11-24-next-bet-decisions.md` did for the Next bet. Nothing is decided
-here: the user takes the decisions and writes the bet.
+here: the user takes the decisions and writes the bet. The user made the
+eleven decisions on 2026-12-03, one by one, each as the agent's view: D-037
+records them.
 
 Read for this note: the SPEC's three bets, Slice 1's Inputs, Terms and Report,
 Slices 2 and 3, and the harness's manifest, data model and steps; D-005, D-007,
