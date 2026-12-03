@@ -13,7 +13,8 @@
       "Bash(.venv/bin/python -m pytest *)",
       "Bash(.venv/bin/ruff check *)",
       "Bash(git status *)",
-      "Bash(git diff *)"
+      "Bash(git diff *)",
+      "mcp__ccd_pr__set_monitor"
     ],
     "deny": [
       "Edit(/.venv/**)",
