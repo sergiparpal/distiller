@@ -386,6 +386,464 @@ Pillow and tesseract pipeline, over fixture images, with `urlopen` mocked.
 Their row at M is `electricitymap/contrib/parsers/JP_KN.py` and the test file,
 and no changed path of #8515 has `JP_KN` in it.
 
+## The paths from each change to its failure, 2026-12-03
+
+As the user asked on 2026-12-03 (note 111 of `TASKS.md`): for each of the 70
+failed tests left out, the paths by which its pull request's change reaches
+its failure, read in the pilot's clone, so that the person who classifies them
+can do it from this note, without the reading of the clones that D-035 found
+it takes. D-021, D-022, D-034 and D-035 fixed the causes, D-032 the count and
+D-036 what each share leads to, all before this section. Like the rest of this
+note, it gives no cause and no inference about one: the classification is the
+user's (Non-goals), after the Next bet's outcome (D-031).
+
+The rule below was written, and committed, before any clone was opened for
+this section and before this note's sections on the runs were read. Before it,
+the agent had read only this note's opening paragraphs, its headings, the
+first four rows of its classification table and three of its lines, on #4801,
+#12840 and #8424, that a search for its headings printed, and what D-034 and
+`HANDOFF.md` say of those three pull requests.
+
+### The rule
+
+- What is read: for each record, the pilot's clone,
+  `~/code/distiller-pilots/<project>`, at the record's H, at its M and at the
+  merge-base, with `git show`, `git grep`, `git diff`, `git log`,
+  `git ls-tree`, `git cat-file`, `git rev-parse` and `git merge-base` alone,
+  at those commits and never in a working tree; this note's sections on the
+  runs; the report's rows, `2026-11-27-slice-3-report.txt`; and, for a
+  failure's message or traceback beyond what this note quotes, the run's
+  `junit.xml`, `rerun.xml` and `junit-m.xml` in the work directory. Nothing is
+  run, built or installed, nothing outside this repository is written, and no
+  other pull request's folder is read.
+- What is looked for, for each failed test left out, from its node id and the
+  frame where its failure's message or traceback puts it:
+  1. Files read while the test runs: each file that the test, its fixtures,
+     the `conftest.py` files above it or a helper that they call opens or
+     lists while the test runs, and how it finds the file: a fixed path, a
+     path built from the test's parameters, a directory listing, a glob or a
+     registry; whether the file is among the record's changed paths, and
+     whether M holds it.
+  2. Changed Python code that the test runs: each changed Python file whose
+     code the test runs while it runs, its own module included, through an
+     import or a call; which of the changed lines the reading shows it
+     reaches; and whether the file is in the test's row at M, only in other
+     tests' rows, import-only, or has no column, as the report and the record
+     give.
+  3. Changes that reach the test at import or collection: changed code that
+     runs, or changed files that are read, when the test's module or a module
+     that it imports is imported or collected, such as module-level
+     statements, class bodies, decorators, parametrizations, registries filled
+     at import and `conftest.py` hooks.
+  4. Native code: changed sources that are not Python and that the
+     environment's build compiles, such as Rust or C, and how the test reaches
+     the built module.
+  5. Other tests: what the failure's message or traceback shows of state that
+     another test left behind, such as a thread, a file or a global, and which
+     test, as far as the run's files show it.
+  6. Outcomes elsewhere, as this note gives them: whether the test failed
+     again in the rerun at H, and whether it failed at M.
+- How it is written: for each record, in this note's order, the paths that its
+  failed tests share, then those that only some of them have, each with the
+  file and the lines where it was read, at H unless it says M or the
+  merge-base. A path that the reading shows is FACT. Where reading alone
+  cannot tell whether a path is taken while the test runs, as for a branch on
+  a value known only then, the note says what the code shows and that the
+  reading does not settle it; a path that the reading suggests and does not
+  show is marked INFERENCE. Where no path of a kind is found, the note says
+  what was looked at.
+- What is not done: no cause is given or suggested, no path is called the main
+  one, the paths are not counted by kind, and the classification table below
+  stays empty.
+
+Read on 2026-12-03. The numbers 1 to 6 below are the rule's kinds of path.
+Beyond what the rule lists, the agent also read two pilot configurations,
+`pilots/mitmproxy.toml` and `pilots/pydantic.toml`, for how their
+environments are built and their suites run.
+
+### Common to pydantic's records
+
+- pydantic builds each model's validator and serializer in
+  `complete_model_class`, in `pydantic/_internal/_model_construction.py`: it
+  cleans the core schema with `GenerateSchema.clean_schema` (line 683 at
+  #12294's head) and gives it to `create_schema_validator` and
+  `SchemaSerializer` (lines 696 and 706), which build objects of the extension
+  module `pydantic_core._pydantic_core`. A model that a test module defines at
+  its top level is built when the module is imported, at collection; one that
+  a test defines in its body is built while the test runs. Validating and
+  serializing then run that module's code.
+- `tests/test_docs.py` (lines 151, 165 and 189 at #12731's head):
+  `find_examples` reads each example from the file that its id names when the
+  module is collected, and the test runs the example's code with
+  `run_print_check`, which compares what the code prints with the example's
+  comments. None of the examples that fail below opens a file: `open(`,
+  `Path(`, `read_text` and `read_bytes` appear in none of them.
+- No failed test left out of pydantic's records imports a test module that its
+  pull request changed, of pydantic or of pydantic-core: a search of `tests/`
+  and `pydantic-core/tests/` at each head for imports of those modules found
+  none. No record changes a `conftest.py`.
+
+### zha-device-handlers #4801
+
+- 1: none. The only changed path, `zhaquirks/tuya/ts0726.py`, is a module,
+  which the test's module imports at collection (3).
+- 3: `tests/test_tuya_spells.py` calls `zhaquirks.setup()` at its top level
+  (line 27), which imports every module that `pkgutil.walk_packages` lists in
+  the package's directory (`zhaquirks/__init__.py`, lines 476 to 488),
+  `zhaquirks.tuya.ts0726` among them at H. Imported, `ts0726.py` defines
+  `TuyaTS0726OnOffCluster` (lines 43 to 68) and two quirks, `TuyaTS0726_1Gang`
+  and `TuyaTS0726_2Gang` (lines 71 and 129), both `EnchantedDevice`s whose
+  replacement puts that cluster on endpoint 1, and on endpoint 2 in the
+  2-gang. The test's module then builds `ENCHANTED_QUIRKS` at its top level
+  (lines 67 to 76), from every `EnchantedDevice` in zigpy's
+  `DEVICE_REGISTRY.registry_v1`. That zigpy registers a quirk class when it is
+  defined is zigpy's code, outside the clone, not read (INFERENCE). M does not
+  hold `ts0726.py`, so it has no column.
+- 2: the test builds a device from each quirk of `ENCHANTED_QUIRKS` (line 86)
+  and awaits its `apply_custom_configuration()` (line 91), with
+  `zigpy.zcl.Cluster.request` replaced by one `AsyncMock` (lines 81 to 83);
+  it then asserts that the mock was called as many times as the device has
+  spells enabled (line 104) and resets it (line 124).
+  `BaseEnchantedDevice.apply_custom_configuration`
+  (`zhaquirks/tuya/__init__.py`, lines 571 to 580) casts the spells and then
+  awaits `super().apply_custom_configuration()`, under the comment "also apply
+  custom configuration to clusters if defined"; the added
+  `TuyaTS0726OnOffCluster.apply_custom_configuration` (`ts0726.py`, lines 58
+  to 68) awaits `self.write_attributes({"operation_mode": 0})` before its own
+  `super()` call. The failure, `assert 2 == 1` at line 104, comes from a
+  device with one spell enabled whose mock counted two calls; the traceback
+  does not name the quirk. That zigpy's `BaseCustomDevice` calls
+  each cluster's `apply_custom_configuration`, and that `write_attributes`
+  sends its request through the mocked `Cluster.request`, is zigpy's code,
+  not read (INFERENCE).
+- 4: none: the changed path is Python.
+- 5: none: the mock is the test's own, and the traceback shows no other
+  test's state.
+- 6: failed again in the rerun; passed at M, where `ENCHANTED_QUIRKS` cannot
+  hold the TS0726 quirks.
+
+### zha-device-handlers #5200
+
+- 1: none. The only changed path, `zhaquirks/sonoff/s60zbtpf.py`, is a
+  module, which the tests' module imports at collection (3).
+- 3: `tests/test_sonoff_s60zbtpf.py` imports `zhaquirks.sonoff.s60zbtpf`
+  (line 10) and calls `zhaquirks.setup()` (line 16), both at its top level.
+  #5200's change runs then: the new class `SonoffEwelinkCluster` (lines 54 to
+  68 at H), and, in the chain that builds `s60_base_quirk` (lines 98 to 116),
+  `.replaces(SonoffS60OnOff)` and `.replaces(SonoffS60ElectricalMeasurement)`
+  (lines 101 and 102), `.replaces(SonoffEwelinkCluster, endpoint_id=1)` (103)
+  and `.switch(...)` (104 to 110). The comment above it (96 and 97) says that
+  the base "is only cloned from, never added to the registry itself". The two
+  quirks added to the registry clone it: the one for firmware before 0x2003
+  (lines 118 to 126), which adds the same two replacements itself, and the one
+  for 0x2003 and later (128 to 133), which adds none. `QuirkBuilder.clone`
+  (`zhaquirks/builder/builder.py`, lines 1132 to 1138) deep-copies the
+  builder, so at H the second quirk holds the base's replacements of the
+  OnOff and ElectricalMeasurement clusters; at M the base held neither.
+- 2: while the tests run, the fixture `zigpy_device_from_v2_quirk`
+  (`tests/conftest.py`, lines 167 to 238) builds a device that reports the
+  firmware version of the test's parameters and calls
+  `DEVICE_REGISTRY.resolve(raw_device)` (line 238), which picks among the
+  quirks registered at import; the test then asserts (line 57) that the OnOff
+  cluster is a `SonoffS60OnOff` exactly when the power fix applies, which its
+  parameters say it does not for 8195, `S60_POWER_FIX_FW_VERSION`, and 8196.
+  The reading shows no changed line that runs while the tests run: the added
+  class has no method, and the rest of the change is top-level code.
+  `SonoffS60OnOff._update_attribute` (lines 32 to 51), which #5200 does not
+  change, runs if an attribute of that cluster is updated, which the reading
+  does not settle. `s60zbtpf.py` has a column at M: the record lists it
+  neither as having no column nor as import-only, and both tests' row is
+  `zhaquirks/device.py` alone, so it is only in other tests' rows.
+- 4: none: the changed path is Python.
+- 5: none: the traceback shows no other test's state.
+- 6: both failed again in the rerun and passed at M.
+
+### pydantic #12294
+
+- 1: none. Of the 49 changed paths, 47 are Rust sources, one is a test module
+  of pydantic-core, and `pydantic/_internal/_generate_schema.py` is a module
+  (2, 3).
+- 3: the 9 tests of `tests/test_deprecated.py` use `SimpleModel`, defined at
+  the module's top level (line 664), and `test_model_eq_extra_forbid` uses
+  `ModelNoExtra`, made with `create_model` at the top level of
+  `tests/benchmarks/test_model_eq.py` (lines 3 to 7): both are built when
+  their module is imported, by `complete_model_class` (above). Its call to
+  `clean_schema` runs #12294's change to it (lines 704 to 713 at H): unless a
+  deferred discriminator was met, it no longer runs `finalize_schema`, and
+  wraps the schema in a `definitions_schema` when there are definitions; the
+  validator and serializer are then built from the Rust sources that #12294
+  changes, 47 files under `pydantic-core/src/validators/`, from its commit
+  "import definition inlining patch from `pydantic-core`".
+  `_generate_schema.py` has a column at M (the record's `no_column` holds the
+  other 48 paths and its `import_only` is empty), and none of the 10 tests'
+  rows at M holds it (the report).
+- 2 and 4: while they run, six of the tests make an instance,
+  `SimpleModel(x=1)` or `ModelNoExtra()`, which runs `BaseModel.__init__` and
+  with it the model's validator, an object of the extension module; the other
+  four look up `parse_obj`, `parse_file`, `construct` and `validate` on
+  `SimpleModel`, which `pydantic/main.py` defines on `BaseModel` at H (lines
+  1411, 1479, 1526 and 1648). The six end with `AttributeError: __init__` at
+  the test's own line: pytest leaves out the frame of `BaseModel.__init__`,
+  which sets `__tracebackhide__` (`main.py`, line 262), so the traceback does
+  not show where the error was raised. The four end in the metaclass's
+  `__getattr__` (`_model_construction.py`, lines 291 to 296), which raises
+  `AttributeError` for a name that the lookup on the class did not find, so
+  that `pytest.warns` reports `DID NOT WARN`. Why the lookups did not find
+  what `main.py` defines, the reading does not settle. The Rust diff, 969
+  lines added and 35 removed, has no line that names `__init__`, `getattr`,
+  `setattr` or `__dict__`. `test_model_eq_extra_forbid` also reports, at its
+  teardown, that its benchmark fixture was not used.
+- 5: the tracebacks show no other test's state. In the full run 94 tests
+  failed, in 20 modules; in the rerun of its failed tests 71 of 92 failed
+  again, these 10 among them.
+- 6: all 10 failed again in the rerun and passed at M.
+
+### pydantic #12731
+
+- 4: #12731 changes two lines of `TaggedUnionValidator`
+  (`pydantic-core/src/validators/union.rs`, lines 387 to 396 at H): when the
+  member that a tag selects fails, its error's outer location is the member
+  validator's name, `validator.get_name()`, where it was the tag. Each of the
+  21 tests validates, through a model, a `TypeAdapter`, `validate_call` or an
+  example, a schema that holds a tagged union, and each failure shows that
+  location. Of the 17 of `tests/test_discriminated_union.py`,
+  `tests/test_types.py` and `tests/test_validate_call.py`, 16 expect the tag
+  in an error's `loc` and get the member's name, such as
+  `('pet', 'Lizard', 'm')` for `('pet', 'lizard', 'm')`,
+  `('items', 0, 'B', 'b_field')`,
+  `('items', 0, 'function-after[check_b(), B]', 'b_field')`,
+  `('x', 'DiscriminatedModel', ...)` and `('dict[str,...]', 'a', ...)`, and
+  `test_generic` expects a message with `result.Success.data` and gets
+  `result.Success[str].data`; the 4 of
+  `tests/test_docs.py` print `pet.Dog.barks` for `pet.dog.barks`,
+  `pet.tagged-union[BlackCat,WhiteCat]` for `pet.cat`,
+  `x.DiscriminatedModel.x` for `x.model.x`, and
+  ``j.`dict[str,...]`.a`` for `j.dict.a`.
+- 1, 2 and 3: none. The other changed path,
+  `pydantic-core/tests/validators/test_tagged_union.py`, is a test module that
+  no failing test imports.
+- 5: none: the tracebacks show no other test's state.
+- 6: all 21 failed again in the rerun and passed at M.
+
+### pydantic #12831
+
+- 4: #12831 changes `TaggedUnionValidator` in `union.rs` (lines 361 to 406
+  at H): for a callable discriminator, `find_call_validator` gets
+  `use_tag_as_loc` false, and the selected member's error keeps its location
+  with no tag added. Both tests run an example that prints the error of a
+  union with a callable discriminator: `docs/concepts/unions.md:497-589`
+  prints `x.x.x` for `x.model.x.model.x`, and the docstring example
+  `pydantic/types.py:3194-3219` prints `j.a.b` for `j.dict.a.dict.b`.
+- 1, 2 and 3: none. The other changed paths are test modules,
+  `pydantic-core/tests/validators/test_tagged_union.py`,
+  `tests/test_discriminated_union.py` and `tests/test_types.py`, which
+  `tests/test_docs.py` does not import.
+- 5: none. 6: both failed again in the rerun and passed at M.
+
+### pydantic #12840
+
+- 1: `test_public_internal` (`tests/test_exports.py`, from line 33) lists
+  `pydantic/*.py` and `pydantic/experimental/*.py` with `Path.glob` while it
+  runs (lines 57 and 58), and executes each file not named `__init__.py` and
+  not starting with `_` whose module is not imported yet, with
+  `spec_from_file_location` and `exec_module` (lines 43 to 47), giving up
+  only at an `ImportError` (lines 48 and 49). At H the listing holds the two
+  files that #12840 adds, `pydantic/models.py` and `pydantic/pydantic.py`,
+  which M does not hold, so neither has a column.
+- 2: the traceback ends at `pydantic/models.py`, line 1,
+  `class ElegantClass(BaseModel):`, with `NameError: name 'BaseModel' is not
+  defined`: the file imports nothing, and a `NameError` is not an
+  `ImportError`. Whether the test reached `pydantic/pydantic.py`, which the
+  listing holds too, the traceback does not show.
+- 3: none: the listing is in the test's body.
+- 4: none: both files are Python. 5: none.
+- 6: failed again in the rerun and passed at M.
+
+### pydantic #12873
+
+- 2 and 3: each of the 13 tracebacks goes through `GenerateJsonSchema.__init__`
+  (`pydantic/json_schema.py`, line 301), which maps each value of
+  `CoreSchemaOrFieldType` to a method (`build_schema_type_to_method`, lines
+  326 to 348) and raises `TypeError` for a value whose `<value>_schema` method
+  `GenerateJsonSchema` lacks. `CoreSchemaOrFieldType` is built at the top
+  level of `json_schema.py` (line 69) from `core_schema.CoreSchemaType`, a
+  `Literal` to which #12873 adds `'return-as-is'` (line 4206 of
+  `pydantic-core/python/pydantic_core/core_schema.py` at H), at that module's
+  top level, which runs when it is imported. #12873 adds no
+  `return_as_is_schema` to `GenerateJsonSchema` and does not change
+  `json_schema.py`. The tests reach `GenerateJsonSchema.__init__` while they
+  run, from their own calls that generate a JSON schema, such as
+  `model_json_schema` and `TypeAdapter.json_schema`.
+  `pydantic-core/python/` is outside the pilot's coverage source, so
+  `core_schema.py`, and `pydantic_core/__init__.py`, where #12873 adds
+  `ReturnAsIs = Sentinel('ReturnAsIs')` at the top level, have no column.
+  `_generate_schema.py` imports `ReturnAsIs` (line 50) and gains, in
+  `match_type` (from line 1021), `if obj is ReturnAsIs: return
+  core_schema.return_as_is_schema()` (lines 1070 and 1071); the tracebacks do
+  not go through it. It has a column at M, and none of the 13 tests' rows
+  holds it (the report).
+- 4: the Rust change adds a serializer for `return-as-is` schemas
+  (`return_as_is.rs`, 60 lines, registered in `type_serializers/mod.rs` and
+  `shared.rs`); the tracebacks end in Python, in
+  `build_schema_type_to_method`.
+- 1: none: the changed paths are Python modules, Rust sources and test
+  modules of pydantic-core, which the tests do not open.
+- 5: none. 6: all 13 failed again in the rerun and passed at M.
+
+### pydantic #12944
+
+- 4: #12944 changes two Rust serializers: `GeneralFieldsSerializer`'s
+  `extract_dicts` (`pydantic-core/src/serializers/fields.rs`, from line 135
+  at H) now takes a `(main_dict, extra_dict)` tuple whatever its mode, and
+  `ModelSerializer` (`type_serializers/model.rs`, from line 249) now passes
+  the model's `__pydantic_extra__` along when the schema allows no extra but
+  the model holds some and is an instance of the expected class. The test
+  (`tests/test_serialize.py`, lines 45 to 57) defines, in its body, `Parent`
+  with no extra and `Child(Parent)` with `extra='allow'`, and dumps a `Model`
+  whose `inner: Parent` holds `Child(x=1, y=2)`: it gets
+  `{'inner': {'x': 1, 'y': 2}}` where it expects `{'inner': {'x': 1}}`.
+- 1, 2 and 3: none. The other changed paths are test modules,
+  `pydantic-core/tests/serializers/test_model.py` and `tests/test_main.py`,
+  which `tests/test_serialize.py` does not import.
+- 5: none. 6: failed again in the rerun and passed at M.
+
+### pydantic #13344
+
+- 4: #13344 changes the serializers of dicts, lists, sets and frozensets, and
+  tuples (`dict.rs`, `list.rs`, `set_frozenset.rs` and `tuple.rs`, under
+  `pydantic-core/src/serializers/type_serializers/`): each item that they
+  serialize gets the check level `SerCheck::None`.
+  `test_subclass_support_unions_with_forward_ref` (`tests/test_serialize.py`,
+  line 1221) gets `{'items': [{}, {}]}` where it expects
+  `{'items': [{'bar_id': 1}, {'bar_id': 3}]}`, and `test_union_compound_types`
+  (`tests/test_types.py`) ends with a `UserWarning` of serializer warnings,
+  `Expected 'str'` for `field_name='values', input_value=['pika']`, at the
+  serializer's call in `model_dump` (`pydantic/main.py`, line 503).
+- 1, 2 and 3: none. The other changed path, `tests/test_type_adapter.py`, is
+  a test module that neither failing test's module imports.
+- 5: none. 6: both failed again in the rerun and passed at M.
+
+### pydantic #13345 and #13346
+
+The two records have one head and one M, so one change and the same failures:
+what follows holds for each, 6 tests in each.
+
+- 4: they change the same four serializers of collections as #13344, giving
+  each item `SerCheck::None`, and add a flag, `in_collection`, to the
+  serialization state (`pydantic-core/src/serializers/extra.rs`), set for
+  each item of a dict, list, set, frozenset or tuple and cleared inside a
+  model or a dataclass (`model.rs`, `dataclass.rs`), and in
+  `type_serializers/union.rs` the condition `state.check == SerCheck::None`
+  becomes `state.check == SerCheck::None && !state.in_collection`; the flag's
+  comment says that it keeps inner unions from treating themselves as
+  top-level unions. The two
+  benchmarks of `tests/benchmarks/test_model_serialization.py`,
+  `test_root_model_dump_with_base_model[RB]` and `test_union_compound_types`
+  end with a `UserWarning` of serializer warnings in `model_dump` or
+  `model_dump_json` (`pydantic/main.py`, lines 503 and 570), such as
+  `Expected 'int'` for `input_value=2.2`;
+  `test_root_model_dump_with_base_model[BR]` gets `[{}, {}, {'value': 'abc'}]`
+  for `[1, 2, {'value': 'abc'}]`; and
+  `test_subclass_support_unions_with_forward_ref` gets `{'items': [{}, {}]}`,
+  as at #13344.
+- 1, 2 and 3: none. The other changed paths,
+  `pydantic-core/tests/serializers/test_union.py` and
+  `tests/test_type_adapter.py`, are test modules that no failing test's
+  module imports.
+- 5: none. 6: all 6 failed again in the rerun and passed at M, in both
+  records.
+
+### pydantic #13502 and #13506
+
+Both leave out the same test, the docstring example
+`pydantic/functional_serializers.py:96-144`, at their own heads, with one M.
+
+- 4: both change `SerializationCallable.__call__`, the `handler` that a wrap
+  serializer gets, in
+  `pydantic-core/src/serializers/type_serializers/function.rs`, whose
+  signature is `(value, index_key=None)` (lines 461 to 467 at #13502's
+  head). At #13502's head it raises `TypeError`, "`index_key` must be an
+  `int`, `str` or `None`", when `index_key` is neither an `int` nor a `str`
+  (lines 474 to 477); at #13506's head it raises "'index_key' is expected to
+  be an integer or a string, got ..." (lines 476 to 488). At M, any other
+  `index_key` went to the key filter. The example's `convert_to_utc` calls
+  `handler(value, info)` (line 109 of the file), so its `SerializationInfo`
+  is the `index_key`, and `model_dump` ends with
+  `PydanticSerializationError: Error calling function 'convert_to_utc':
+  TypeError: ...`.
+- 1: the test runs the example's code, which `find_examples` read from
+  `pydantic/functional_serializers.py` at collection; neither pull request
+  changes that file.
+- 2 and 3: none. The other changed paths,
+  `pydantic-core/tests/serializers/test_functions.py` (#13502) and
+  `tests/test_serialize.py` (both), are test modules that `tests/test_docs.py`
+  does not import.
+- 5: none. 6: failed again in the rerun and passed at M, in both records.
+
+### mitmproxy #8424
+
+- 1 and 3: `test_generated_files` is parametrized over `web/gen/*.py`, listed
+  with `Path.glob` when its module is collected
+  (`test/mitmproxy/tools/web/test_app.py`, line 39), and its ids,
+  `filename0` and on, follow the listing's order. `web/gen/` holds five `.py`
+  files at M and six at H, where #8424 adds `status_codes.py`, which M does
+  not hold; in the full run at H, `filename4` is `web/gen/status_codes.py`,
+  as the traceback's `filename` shows. Which file `filename4` was at M, the
+  run's files do not show.
+- 2: while the test runs, line 41 imports the file as
+  `web.gen.status_codes`; the import reads and compiles it, and the
+  compilation fails at line 18, `match = re.search(r"RESPONSES\s*=\s*\{(.*?)`,
+  whose string the line's end leaves open:
+  `SyntaxError: unterminated string literal`. No line of the file runs. The
+  test's next lines, which await the module's `make()` and read the file that
+  its `filename` names (lines 42 and 43), are not reached; the added module
+  defines neither `make` nor `filename`. `web/` is outside the pilot's
+  coverage source, `mitmproxy`.
+- 4: none. The other changed paths are TypeScript,
+  `web/src/js/statusCodes.ts`, which #8424 adds, and
+  `web/src/js/components/FlowView/HttpMessages.tsx`; the pilot's environment
+  is built by one `uv sync` (`pilots/mitmproxy.toml`), and the test reads
+  neither before it fails.
+- 5: none. 6: failed again in the rerun and passed at M.
+
+### electricitymaps-contrib #8515
+
+- 1: the tests read fixture images and `live_unten.html` from
+  `electricitymap/contrib/parsers/tests/mocks/JP-KN/`, through
+  `importlib.resources` (`test_JP_KN.py`, lines 12, 25, 26 and 70), and the
+  `snapshot` fixture's file for their module is
+  `__snapshots__/test_JP_KN.ambr`: none of them is among the 195 changed
+  paths. The changed snapshot files include `test_JP.ambr` and
+  `test_JP_KY.ambr`, other modules' files, and no changed path has `JP-KN`
+  or `JP_KN` in it. The two `conftest.py` files at H,
+  `electricitymap/contrib/parsers/tests/conftest.py` and
+  `electricitymap/contrib/capacity_parsers/tests/conftest.py`, are not among
+  them either.
+- 3: the tests' module imports `electricitymap.contrib.parsers.JP_KN` at its
+  top level (line 6), which imports `.JP` (`JP_KN.py`, line 16), which
+  imports `electricitymap.contrib.lib.models.event_lists` (`JP.py`, lines 13
+  to 16) and `electricitymap.contrib.lib.models.events` (line 17), unless
+  another module imported them first. Both are among #8515's changed paths,
+  with a column, and in neither test's row at M. Their changes are in the
+  bodies of their classes and include statements that run when the classes
+  are defined, at import: new base classes of list types, such as
+  `NonOverlappingEventList[TotalProduction]`, a field
+  `end_datetime: dt.datetime | None = None`, and the definitions of new
+  methods.
+- 2: while they run, the tests call `get_image_text` (`JP_KN.py`, lines 63
+  to 78), `extract_capacity` (81 to 92) and `extract_operation_percentage`
+  (95 to 110), and the reading shows no call from them into `JP.py`,
+  `event_lists.py` or `events.py`: `JP_KN.py` calls `JP`'s
+  `fetch_production` only in its own `fetch_production` (line 39). Both
+  tests fail in `get_image_text`, at line 77, `image_to_string(img,
+  lang=lang)`, where pytesseract starts the program `tesseract` with
+  `subprocess` and gets `FileNotFoundError: [Errno 2] No such file or
+  directory: 'tesseract'`.
+- 4: none: the changed paths are Python modules and snapshot files.
+- 5: none: the tracebacks show no other test's state.
+- 6: both failed again in the rerun, and failed at M with the same
+  `FileNotFoundError`.
+
 ## The classification
 
 For the user to fill, one row for each failed test left out of each record, as
@@ -493,4 +951,10 @@ classified, the user chose the second count, the 84 (D-032).
   tests' code at H, `git show`.
 - The work directory: each test's outcome and message in `junit.xml`,
   `rerun.xml` and `junit-m.xml`.
+- The paths from each change to its failure, 2026-12-03: the clones at each
+  record's H and M, with `git show`, `git grep`, `git diff`, `git log` and
+  `git ls-tree`; the failures' tracebacks in `junit.xml`, and the outcome
+  counts of `junit.xml` and `rerun.xml`; the report's rows; the records'
+  `no_column` and `import_only`; and `pilots/mitmproxy.toml` and
+  `pilots/pydantic.toml`.
 - The bounds: `clopper_pearson_upper` of `src/distiller/report.py`.
