@@ -8,7 +8,7 @@
 - `make test`: tests only.
 - `make test-red`: tests without tracebacks, which would show `src/`. In the tests phase, the only way to run them.
 - `PYTHONPATH=src .venv/bin/python -m distiller`: run the tool by hand.
-- `make protected REF=<commit>`: fails if the Bet, the non-goals or a [core] line of `docs/SPEC.md` differ from REF (HEAD by default). Run it after editing the SPEC.
+- `make protected REF=<commit>`: fails if the Bet, the non-goals or a [core] line of `docs/SPEC.md` differ from REF (HEAD by default). Run it after editing the SPEC: it passes, or, when the edit wrote a draft that I approved, its diff shows that draft alone.
 
 ## Where things are
 - Behaviour and acceptance criteria: `docs/SPEC.md`
@@ -19,7 +19,7 @@
 - Talk to me in Spanish; write files, code comments and commit messages in English.
 - Propose a plan before editing and wait for approval, unless the task fits in one sentence.
 - If the spec or the task is ambiguous, ask instead of assuming.
-- The Bet, the non-goals and the "then" of every [core] example in docs/SPEC.md are mine: never edit them.
+- The Bet, the non-goals and the "then" of every [core] example in docs/SPEC.md are mine. Write them only when I ask, copying word for word a draft that I approved, and change nothing else of them (D-038).
 - When an existing sentence of the SPEC says something different from what you are asked to write, report it instead of choosing.
 - Write code a beginner can follow: small functions with descriptive names, no clever one-liners and no custom metaprogramming (metaclasses, eval/exec, dynamic attributes, monkey-patching). Well-known libraries and framework idioms are fine. If the simple version is not enough for correctness, performance or security, propose the complex one, explain it in plain words and record it in DECISIONS.md.
 - You open, change and empty `.claude/phase` yourself, with Write (D-014), and hooks enforce each phase while it is open. Keep the cycle's order: open `tests <HEAD>` when a task's tests start; once I ask you to commit them, empty the phase, commit them before reading anything in `src/`, open `implement <that commit>` and implement in the same turn; empty the phase once `make verify` is green. Never leave `implement` to change a test, nor reopen `tests` for a task whose `src/` you have read. `tests <commit>`, where `<commit>` is the commit the phase starts from: write tests from `docs/SPEC.md` without reading `src/`; outside `tests/`, write only the stubs of a new module, from the technical sheet (its signatures, with bodies that raise `NotImplementedError`, as the walking skeleton did), and its import-linter contract, in `[tool.importlinter]` of the root `pyproject.toml`, which I review in the tests commit. In that phase no path that `TESTS_PHASE_PATHSPECS` in `.claude/hooks/phase.py` names may change, nor the rest of the root `pyproject.toml`: `scripts/`, the Makefile and the files that configure how the checks run, in every directory, `tests/` included. A signature missing from a module that already exists is mine to write before the phase: if you find one, stop with `.claude/blocked`. `implement <commit>`: make that commit's tests pass without changing, adding or removing any path that `FROZEN_DIRECTORIES`, `FROZEN_AT_ROOT` and `FROZEN_ANYWHERE` in `.claude/hooks/phase.py` name, the only list of them: `tests/`, `scripts/`, the Makefile and the files that configure how the checks run, some of them at any depth.
