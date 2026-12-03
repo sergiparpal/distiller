@@ -106,7 +106,10 @@ threshold; the first bet's 25% was the user's (FACT).
   head and conclusion (FACT), so each green pull request's head is known, to
   be fetched as the window's heads were, by `pull/<n>/head` or by its id
   (INFERENCE, that GitHub still gives them); GitHub drops the oldest runs
-  about a day a day (D-024).
+  about a day a day (D-024). Later that day, as the user asked, every run's
+  head in those files was fetched into its clone and kept by a ref
+  `refs/runs/<run id>`, but for 59 of python-sdk's, which GitHub would not
+  give (§6).
 - The harness. Its Terms choose for a pull request its latest run whose job
   failed, and its manifests hold red pull requests (FACT, Slice 2). A green
   pull request needs a rule for which of its runs is replayed; whether the
@@ -237,7 +240,8 @@ threshold; the first bet's 25% was the user's (FACT).
   111 (INFERENCE, from D-036).
 - A and B rest on pilots that nobody has measured, the five or a new search:
   the five's oldest runs go day by day, and no ref in their clones keeps their
-  green pull requests' heads (FACT).
+  green pull requests' heads (FACT); since later that day, `refs/runs/` keeps
+  every run's head but 59 of python-sdk's (§6).
 - Note 102 holds for a bet written by 2026-12-09.
 
 ## 5. The agent's view (OPINION)
@@ -256,3 +260,59 @@ B comes after A if A's savings are held down by unmeasured tests, which A
 shows on pilots that nobody chose for that. C and D wait for note 111. E goes
 with A wherever it changes which pull requests count, decided before the first
 record.
+
+## 6. The heads kept, 2026-12-03
+
+Later on 2026-12-03, as the user asked: the heads that the five files of
+other pull request runs name are now in their clones, each run's under a ref
+of its own, `refs/runs/<run id>`, but for 59 of python-sdk's, which GitHub
+would not give (FACT). So A or B can replay any other of those runs, whatever
+GitHub drops later (INFERENCE).
+
+A script in the session's scratchpad read each
+`pilot-search/<project>-pull-request-runs.json` and asked its clone, with
+`git cat-file --batch-check`, which heads it lacked, then fetched them from
+`origin` by commit id, in one call of `git fetch --stdin`. GitHub refused that
+call for python-sdk alone: there the script fetched `refs/pull/<n>/head` of
+the 1,146 pull requests whose heads were missing, and then the 1,000 heads
+still missing by commit id, splitting each refused call in halves down to one
+commit. It then created a ref for each run whose head the clone had, with
+`git update-ref --stdin`, and checked that each points at its run's head.
+`git fsck --connectivity-only` passed in all five clones. No tag or branch was
+fetched, no `refs/window/` ref changed, and nothing ran on any pilot (FACT).
+
+| Finalist | Runs | Heads | Missing before | Not given | Refs | `.git` before, after |
+|---|---|---|---|---|---|---|
+| EvoScientist | 2,525 | 2,354 | 2,097 | 0 | 2,525 | 57M, 101M |
+| python-sdk | 4,138 | 4,107 | 3,180 | 59 | 4,079 | 53M, 159M |
+| maigret | 535 | 534 | 505 | 0 | 535 | 36M, 59M |
+| gdsfactory | 1,159 | 1,149 | 559 | 0 | 1,159 | 60M, 75M |
+| wemake-python-styleguide | 488 | 485 | 417 | 0 | 488 | 19M, 24M |
+
+Heads: the distinct heads of the file's runs; missing before: those that the
+clone lacked; refs: those created under `refs/runs/`, one for each run whose
+head the clone has; sizes as `du -sh` gave them. Of the 6,758 heads missing,
+6,699 were fetched, and the 8,786 refs keep the heads of the 8,845 runs but
+59 (FACT).
+
+The 59 that GitHub would not give, each refused alone with `fatal: remote
+error: upload-pack: not our ref <id>`, are the heads of 59 of python-sdk's
+runs, started from 2026-01-16 to 2026-01-29: 44 successful, 14 failed and 1
+cancelled, in 14 pull requests (FACT). None is the head of its pull request's
+latest run, and each of the 14 keeps the heads of its other runs (FACT). Two
+are those of the CSV's rows that have no `refs/window/` ref, #1870's run
+21068951903 and #1892's run 21069462837 (FACT). That no ref of the repository
+reaches them any more, as after a force push, is likely (INFERENCE).
+
+On 2026-12-03 GitHub answered HTTP 404 for the oldest run in the files of
+gdsfactory, wemake-python-styleguide and maigret, 20167634561 of 2025-12-12,
+20289076543 of 2025-12-17 and 20539563912 of 2025-12-27, while its REST API
+still gave each one's head commit, now in its clone (FACT). maigret's run was
+gone 341 days after it started, fewer than the 345 to 350 days that
+`2026-11-21-new-pilot-search.md` inferred from urllib3's and poetry's runs
+(FACT).
+
+For the bet: a rule that replays each pull request at its latest run finds
+every head in the clones; one that draws among runs could draw one of
+python-sdk's 59, which it would count as not replayed, or leave out, by a rule
+fixed before any replay (INFERENCE).
