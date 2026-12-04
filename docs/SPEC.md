@@ -308,6 +308,33 @@ Terms: Slice 2's, but for the window: each pilot's window is what its CSV holds,
 #### Summary
 - The report is Slice 1's, over the nine pilots' record files together, as the Next bet counts its 200 pull requests over the nine.
 
+### Slice 4: Replaying a sample of four new pilots' pull requests offline, for the savings
+Slice 2's harness replays four new pilots, whose figures nobody had seen when the Bet after next was written, each in one job: a fixed random sample of 100 of each pilot's pull requests, green and red, for the savings, and, apart, the red pull requests of its CSV, for the miss rate (D-037). The tool does not change, and the harness changes only if the test that pins a manifest line whose job passed in the CI fails: Slice 1's report over each pilot's record file of its sample gives that pilot's savings, and the counts of its report over each pilot's record file of its CSV, added over the four, give the bound.
+
+- Supersedes: nothing of Slices 1 to 3. The harness keeps every rule of Slices 2 and 3.
+
+Inputs for one pilot's replay, as in Slice 3, with:
+- a pilot's configuration, `pilots/<project>.toml`, for each of the four: python-sdk, maigret, gdsfactory and wemake-python-styleguide. Each is written from `notes/pilot-search/pilots/<project>.toml`, which `notes/pilot-search/feasibility.py` read with `read_pilot`, and takes as `--deselect` options of its pytest the tests that D-024's rule deselected, kept in `notes/pilot-search/<project>-feasibility.json`, 28 in all, before the first record (D-037). Each one's commands build its environment through `uv tool run`, with uv 0.13.8 for python-sdk and gdsfactory and poetry 2.5.1 for maigret and wemake-python-styleguide, and name `/usr/bin/python3.12` (D-030). None has a floor configuration: the floor is the default patterns alone (D-037);
+- two manifests for each pilot, each replayed into a record file of its own, since a record file holds one manifest's replay: its sample's, `notes/slice-4/<project>-sample.csv`, which the draw writes in the columns of the window's manifest, and its CSV, `notes/pilot-search/<project>-red-runs.csv`, as it is;
+- the pilot's clone, `~/code/distiller-pilots/<project>`, in which the head of each run that the pilot's runs file names is kept at `refs/runs/<run id>`, but 59 of python-sdk's that GitHub would not give, none of them a pull request's latest finished run, and each CSV row's head at `refs/window/<run id>`, but for two of those 59;
+- the checkout of this repository that runs the tool, `~/code/distiller-tool`, at 6763be8, as for Slices 2 and 3: `src/distiller` has not changed since;
+- two work directories for the four, `~/code/distiller-replay/slice-4-sample/` for the samples and `~/code/distiller-replay/slice-4-red/` for the CSVs, each with each pilot's log and the summary of every log in it, and each pilot's record file in its `records/`.
+
+Terms: Slice 3's, with:
+- The sample of a pilot is 100 of its pull requests with a finished run, one whose conclusion is `success` or `failure`, as `notes/pilot-search/<project>-pull-request-runs.json` and `notes/pilot-search/<project>-red-runs.csv` list them: 1,364 of python-sdk's, 392 of maigret's, 501 of gdsfactory's and 270 of wemake-python-styleguide's. `notes/slice-4/draw.py` draws them, the bots' pull requests included, with a seed that it holds, committed before it first runs and before any record (D-037).
+- The run chosen for a pull request of the sample is its latest finished run, by the time GitHub created it, or, for each of maigret's 16 that only its CSV holds, the CSV's row. For a pull request of a CSV, the run chosen is Slice 2's, its latest run whose job failed.
+- Each pilot's window is what its runs file and its CSV hold.
+
+#### Replaying the sample
+- [core] Given the first line of python-sdk's sample manifest whose run ended in success, at its tested head, when it is replayed, then both of its environments are built, its full run writes its JUnit, and one record is appended to python-sdk's record file of the sample.
+- Given a manifest line whose job passed in the CI, when the manifest is read, then the line is kept, and `problems` finds no problem in it.
+- Given `notes/slice-4/draw.py` at the commit that holds its seed, when it runs again, then it writes the four sample manifests byte for byte as it did.
+
+#### Summary
+- Each pilot's savings are Slice 1's report over its record file of the sample alone, as the Bet after next counts them in each of the four.
+- The bound is `clopper_pearson_upper` of the k and n that Slice 1's report gives over each pilot's record file of its CSV, added over the four, as the Bet after next counts them together; with no pull request with a red run, there is no bound.
+- The environments not built are counted over both replays of the four together, a pull request whose run the tool rejected with the input `coverage` among them (D-037).
+
 ## Technical sheet
 A module that produces the "then" of a [core] example is core. A module with an irreversible effect that no [core] example observes means a missing example.
 
@@ -334,6 +361,7 @@ Option A of `notes/2026-10-10-architecture-options.md`, with D-001 and D-002 of 
 | K16 | Slice 2: urllib3's #5375 at its tested head, replayed |
 | K17 | Slice 2: a full run that ends in pytest's internal error, as poetry's #11226's did, evaluated |
 | K18 | Slice 3: pydantic's #14290 at its tested head, whose `required-version` the uv on the `PATH` does not meet, replayed |
+| K19 | Slice 4: the first line of python-sdk's sample whose run passed in the CI, replayed |
 
 ### Modules
 | Module | Does | Tier | [core] "then"s |
@@ -578,18 +606,18 @@ The package `replay`, in `src/` beside `distiller`, as D-011 chose; the user run
 #### Modules
 | Module | Does | Tier | [core] "then"s |
 |---|---|---|---|
-| `__main__` | `raise SystemExit(cli.main())` | core | K16, K17, K18 |
-| `cli` | argparse (`allow_abbrev=False`) into the command `run`; reads the pilot and runs `harness.replay` with each other path made absolute; prints the summary of a replay that returns 0, and turns an unexpected exception into one line and 1. Nothing else | core | K16, K17, K18 |
-| `pilot` | reads a pilot's configuration, with `tomllib` | core | K16, K17, K18 |
-| `manifest` | reads the window's CSV and checks its rows: numbers, numbers that two rows hold; lists the rows whose head is not in the clone | core | K16, K17, K18 |
-| `checkout` | whether a commit is in the clone, the base commit and M; adds and removes worktrees | core | K16, K17, K18 |
-| `steps` | `StepResult` and `ToolInputs`, which `environment`, `suite`, `tool` and `harness` share, and `text_of` and `step_result`, with which `environment`, `suite` and `tool` turn what a step printed into its `StepResult`; imports no other module of the package | core | K16, K17, K18 |
-| `environment` | builds a commit's environment, as the pilot's configuration says, with the plugins of Rule 4 | core | K16, K17, K18 |
-| `suite` | runs pytest inside bubblewrap, in the wrapper of Rule 6: the coverage at M, the full run and the rerun | core | K16, K17, K18 |
-| `tool` | runs the tool's `evaluate` as a process, from the checkout at a fixed commit | core | K16, K17, K18 |
-| `harness` | one pull request's steps, the log, the summary and starting again | core | K16, K17, K18 |
+| `__main__` | `raise SystemExit(cli.main())` | core | K16, K17, K18, K19 |
+| `cli` | argparse (`allow_abbrev=False`) into the command `run`; reads the pilot and runs `harness.replay` with each other path made absolute; prints the summary of a replay that returns 0, and turns an unexpected exception into one line and 1. Nothing else | core | K16, K17, K18, K19 |
+| `pilot` | reads a pilot's configuration, with `tomllib` | core | K16, K17, K18, K19 |
+| `manifest` | reads the window's CSV and checks its rows: numbers, numbers that two rows hold; lists the rows whose head is not in the clone | core | K16, K17, K18, K19 |
+| `checkout` | whether a commit is in the clone, the base commit and M; adds and removes worktrees | core | K16, K17, K18, K19 |
+| `steps` | `StepResult` and `ToolInputs`, which `environment`, `suite`, `tool` and `harness` share, and `text_of` and `step_result`, with which `environment`, `suite` and `tool` turn what a step printed into its `StepResult`; imports no other module of the package | core | K16, K17, K18, K19 |
+| `environment` | builds a commit's environment, as the pilot's configuration says, with the plugins of Rule 4 | core | K16, K17, K18, K19 |
+| `suite` | runs pytest inside bubblewrap, in the wrapper of Rule 6: the coverage at M, the full run and the rerun | core | K16, K17, K18, K19 |
+| `tool` | runs the tool's `evaluate` as a process, from the checkout at a fixed commit | core | K16, K17, K18, K19 |
+| `harness` | one pull request's steps, the log, the summary and starting again | core | K16, K17, K18, K19 |
 
-Every module is on the path from a manifest row to what K16, K17 and K18 observe. The summary is medium, as Slice 1's report is: the log and the records are kept, so a wrong count is fixed by writing it again.
+Every module is on the path from a manifest row to what K16, K17, K18 and K19 observe. The summary is medium, as Slice 1's report is: the log and the records are kept, so a wrong count is fixed by writing it again.
 
 #### Interfaces
 ```python
@@ -748,7 +776,7 @@ Checked on 2026-11-16 and 2026-11-17 (`notes/2026-11-16-bet-window-checks.md`): 
 
 Checked by Slice 3's replay, 2026-11-26 and 2026-11-27 (`notes/2026-11-27-slice-3-replay.md`): K18 holds, pydantic's #14290 building both of its environments with uv 0.11.23 on the `PATH`; and the summary's line for both pilots sums every pilot's log of the work directory, the nine of them.
 
-[VERIFY]: none.
+[VERIFY]: that a manifest line whose job passed in the CI is replayed as any other, as Slice 4's sample needs, which no test pinned on 2026-12-04; task 1 of Slice 4 pins it before the first record (D-037).
 
 ## Open questions
 - Failures inherited from the base branch. If the base branch was already red at the merge-base, the PR's run fails for reasons outside its diff and counts against the selector, and the rerun file reproduces them. Should a later slice read the base's results to set them apart? The same goes for a red run whose diff is empty: it is missed unless one of its failed tests is unmeasured.
