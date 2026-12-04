@@ -1,0 +1,50 @@
+# soxoj/maigret's job "build (3.12)", replayed with no network by Slice 4's
+# harness (D-037). The job installs libcairo2-dev, which no package of its lock
+# needs, then `poetry install --with dev`, here with poetry 2.5.1 as the poetry
+# pilot's, and runs `coverage run -m pytest --reruns 3 --reruns-delay 5 tests`;
+# pytest-rerunfailures is in the lock of every red head, and the path is given
+# as testpaths so that a rerun runs only its tests. Its lock holds no
+# pytest-timeout, which the harness adds.
+# D-024's rule deselected 9 tests, each of which failed in at least one of six
+# suite runs, two at each of three base commits, so whatever a pull request
+# changes (notes/pilot-search/maigret-feasibility.json): they are --deselect
+# options of pytest, fixed before the first record (D-037). No floor
+# configuration: the default patterns alone (D-037).
+project = "maigret"
+repository = "soxoj/maigret"
+base_branch = "main"
+job = "build (3.12)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "poetry==2.5.1", "poetry", "env", "use", "/usr/bin/python3.12"],
+    ["uv", "tool", "run", "--from", "poetry==2.5.1", "poetry", "install", "--with", "dev"],
+]
+pytest = [
+    "--reruns",
+    "3",
+    "--reruns-delay",
+    "5",
+    "-o",
+    "testpaths=tests",
+    "--deselect",
+    "tests/test_maigret.py::test_extract_ids_from_page",
+    "--deselect",
+    "tests/test_maigret.py::test_self_check_db",
+    "--deselect",
+    "tests/test_submit.py::test_check_features_manually_cloudflare",
+    "--deselect",
+    "tests/test_submit.py::test_check_features_manually_success",
+    "--deselect",
+    "tests/test_submit.py::test_detect_known_engine",
+    "--deselect",
+    "tests/test_submit.py::test_dialog_adds_site_negative",
+    "--deselect",
+    "tests/test_submit.py::test_dialog_adds_site_positive",
+    "--deselect",
+    "tests/test_submit.py::test_dialog_replace_site",
+    "--deselect",
+    "tests/test_twitter.py::test_twitter_graphql_probe_claimed_vs_unclaimed",
+]
+coverage_source = "maigret"
+seconds_per_test = 120
+adds_timeout_plugin = true
