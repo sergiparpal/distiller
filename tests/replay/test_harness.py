@@ -843,3 +843,105 @@ def test_k18s_environments_are_built_with_their_plugins_and_one_record_appended(
     assert all(entry["exit_code"] == 0 for entry in built)
     assert all("pip install" in entry["output"] for entry in built)
     assert [record["pr"] for record in records_of(replayed_k18.records)] == [14290]
+
+
+# K19's shape (Slice 4, D-037): a line of a pilot's sample whose run passed in
+# the CI, with the outcome that notes/slice-4/draw.py writes for a run that
+# succeeded, at a head that changes no test's outcome and that the clone keeps
+# by refs/runs/<run id> alone, as Slice 4's clones keep the sample's heads.
+K19_RUN = 1010
+K19_PULL_REQUEST = 1882
+
+
+@dataclass(frozen=True)
+class ReplayedK19:
+    """What the replay of K19's shape left."""
+
+    work: Path
+    records: Path
+    exit_code: int
+
+
+@pytest.fixture(scope="module")
+def replayed_k19(tmp_path_factory: pytest.TempPathFactory) -> Iterator[ReplayedK19]:
+    root = tmp_path_factory.mktemp("harness-k19")
+    with pytest.MonkeyPatch.context() as patch:
+        isolate(patch, root)
+        clone = root / "clone"
+        head = build_k19_clone(clone)
+        row = {
+            "project": "shop",
+            "pull_request": str(K19_PULL_REQUEST),
+            "run_id": str(K19_RUN),
+            "run_started": RUN_STARTED,
+            "head": head,
+            "job": "run succeeded",
+            "failed_steps": "",
+        }
+        manifest = write_manifest(root / "manifest.csv", [row])
+        work = root / "work"
+        work.mkdir()
+        records = root / "records" / "shop.jsonl"
+        records.parent.mkdir()
+        code = harness.replay(
+            PILOT,
+            manifest=str(manifest),
+            clone=str(clone),
+            work=str(work),
+            records=str(records),
+            tool=str(REPOSITORY),
+            only=None,
+        )
+        yield ReplayedK19(work=work, records=records, exit_code=code)
+
+
+def build_k19_clone(clone: Path) -> str:
+    """shop's clone, whose main passes every test, with the head of one pull
+    request that changes only the README, kept by its run's refs/runs/ ref
+    alone; return that head."""
+    clone.mkdir()
+    run_git(clone, "init", "--quiet", "--initial-branch=main")
+    main = commit_at(
+        clone,
+        "2026-03-01T10:00:00+00:00",
+        {
+            "pyproject.toml": PYPROJECT,
+            "uv.lock": BASE_LOCK,
+            "shop/__init__.py": "",
+            "shop/response.py": RESPONSE,
+            "shop/tax.py": TAX,
+            "test/test_response.py": RESPONSE_TESTS,
+            "test/test_tax.py": TAX_TESTS,
+        },
+    )
+    run_git(clone, "switch", "--quiet", "--detach", main)
+    head = commit_at(clone, "2026-03-03T10:00:00+00:00", {"README.md": "A shop.\n"})
+    run_git(clone, "update-ref", f"refs/runs/{K19_RUN}", head)
+    run_git(clone, "switch", "--quiet", "main")
+    return head
+
+
+def test_k19s_environments_are_built_its_full_run_writes_its_junit_and_one_record(
+    replayed_k19: ReplayedK19,
+) -> None:
+    # K19's shape: both of its environments are built, its full run writes its
+    # JUnit, and one record is appended to the pilot's record file.
+    steps = [entry for entry in log_of(replayed_k19.work) if entry["event"] == "step"]
+    built = [
+        entry
+        for entry in steps
+        if entry["step"] in ("environment at M", "environment at the head")
+    ]
+    (tool_step,) = [entry for entry in steps if entry["step"] == "tool"]
+    junit = cast("dict[str, Any]", tool_step["inputs"])["junit_file"]
+
+    assert replayed_k19.exit_code == 0
+    assert [entry["step"] for entry in built] == [
+        "environment at M",
+        "environment at the head",
+    ]
+    assert all(entry["exit_code"] == 0 for entry in built)
+    assert outcomes(junit)
+    assert [record["pr"] for record in records_of(replayed_k19.records)] == [
+        K19_PULL_REQUEST
+    ]
