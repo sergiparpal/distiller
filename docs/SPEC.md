@@ -776,7 +776,9 @@ Checked on 2026-11-16 and 2026-11-17 (`notes/2026-11-16-bet-window-checks.md`): 
 
 Checked by Slice 3's replay, 2026-11-26 and 2026-11-27 (`notes/2026-11-27-slice-3-replay.md`): K18 holds, pydantic's #14290 building both of its environments with uv 0.11.23 on the `PATH`; and the summary's line for both pilots sums every pilot's log of the work directory, the nine of them.
 
-[VERIFY]: that a manifest line whose job passed in the CI is replayed as any other, as Slice 4's sample needs, which no test pinned on 2026-12-04; task 1 of Slice 4 pins it before the first record (D-037).
+Checked by Slice 4's task 1, 2026-12-04 (6dcf213): a manifest line whose job passed in the CI is read, kept and replayed as any other, with its head kept by a `refs/runs/` ref alone, as K19's shape shows; and the four sample manifests have no problem.
+
+[VERIFY]: none.
 
 ## Open questions
 - Failures inherited from the base branch. If the base branch was already red at the merge-base, the PR's run fails for reasons outside its diff and counts against the selector, and the rerun file reproduces them. Should a later slice read the base's results to set them apart? The same goes for a red run whose diff is empty: it is missed unless one of its failed tests is unmeasured.

@@ -106,6 +106,22 @@ LINE_3720 = ManifestLine(
     ci_job="failed, steps no longer given",
 )
 
+# A row of Slice 4's sample whose run passed in the CI (D-037): K16's row, with
+# the outcome that notes/slice-4/draw.py writes for a run that succeeded.
+ROW_PASSED = {**ROW_5375, "job": "run succeeded", "failed_steps": ""}
+LINE_PASSED = ManifestLine(
+    project="urllib3",
+    pull_request=5375,
+    run=43640664881,
+    run_started="2026-11-14T21:02:34Z",
+    tested_head=K16_HEAD,
+    ci_job="run succeeded",
+)
+
+# Slice 4's sample manifests, in this repository, and their pilots.
+SAMPLES = Path(__file__).resolve().parents[2] / "notes" / "slice-4"
+SAMPLE_PROJECTS = ("python-sdk", "maigret", "gdsfactory", "wemake-python-styleguide")
+
 # A value of K16's row that the manifest cannot use, by what is wrong with it.
 WRONG_VALUES: dict[str, tuple[str, str]] = {
     "a run id that is empty": ("run_id", ""),
@@ -318,6 +334,39 @@ def test_a_row_with_a_value_that_the_manifest_cannot_use_is_refused(
     tmp_path: Path, column: str, value: str
 ) -> None:
     assert_refused(write_manifest(tmp_path, [{**ROW_5375, column: value}]))
+
+
+def test_a_row_whose_job_passed_reads_into_its_line_and_has_no_problem(
+    tmp_path: Path,
+) -> None:
+    # Replaying the sample 2 (Slice 4, D-037): a line whose job passed in the
+    # CI, as the draw writes a run that succeeded, is kept, and problems finds
+    # no problem in it.
+    path = write_manifest(tmp_path, [ROW_PASSED])
+
+    lines = manifest.read_manifest(path)
+
+    assert lines == [LINE_PASSED]
+    assert manifest.problems(lines, []) == []
+
+
+@pytest.mark.parametrize("project", SAMPLE_PROJECTS)
+def test_each_samples_manifest_holds_100_lines_of_its_pilot_with_no_problem(
+    project: str,
+) -> None:
+    lines = manifest.read_manifest(str(SAMPLES / f"{project}-sample.csv"))
+
+    assert [line.project for line in lines] == [project] * 100
+    assert any(line.ci_job == "run succeeded" for line in lines)
+    assert manifest.problems(lines, []) == []
+
+
+def test_k19s_line_is_python_sdks_first_whose_run_succeeded() -> None:
+    lines = manifest.read_manifest(str(SAMPLES / "python-sdk-sample.csv"))
+
+    first = next(line for line in lines if line.ci_job == "run succeeded")
+
+    assert (first.pull_request, first.run) == (1882, 21064091933)
 
 
 def test_lines_whose_numbers_are_their_own_have_no_problem() -> None:
