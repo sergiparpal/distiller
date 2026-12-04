@@ -19,6 +19,12 @@ examples. -->
 - Kill signal: at the end of the appetite, the bound is 10% or more; or the nine projects' replays together hold fewer than 200 pull requests with a red run; or the harness cannot rebuild the environment of more than 20% of the replayed pull requests.
 - Outcome: pending, decided on 2026-12-10.
 
+## Bet after next
+- Hypothesis: on four Python projects, modelcontextprotocol/python-sdk, soxoj/maigret, gdsfactory/gdsfactory and wemake-services/wemake-python-styleguide, each in the job that `notes/pilot-search/pilots/<project>.toml` names, an all-affected, file-level selector with the default floor alone would cut at least 25% of the full suite's test time in each of the four projects, over a fixed random sample of 100 of each project's pull requests with a run that ended in success or failure, as `notes/pilot-search/<project>-pull-request-runs.json` and `notes/pilot-search/<project>-red-runs.csv` list them, each replayed offline at the head of its latest such run, in an environment rebuilt from that head's own lock file; and, over the pull requests of the four projects' `notes/pilot-search/<project>-red-runs.csv`, each replayed in the same way at the head of its latest run whose job failed, it would leave out every failed test in so few of the pull requests with a red run that the one-sided 95% Clopper–Pearson upper bound of its miss rate, with the four projects' counts added together, is below 15%.
+- Appetite: 2 weeks, from 2026-12-03.
+- Kill signal: at the end of the appetite, the savings of any of the four projects are below 25%; or the bound is 15% or more, or there is none; or the harness cannot rebuild the environment of more than 20% of the replayed pull requests of the four together, a pull request whose run the tool rejects for its coverage at M counting as one not rebuilt.
+- Outcome: pending, decided on 2026-12-17.
+
 ## Previous bet
 - Hypothesis: on sergiparpal/adaptive-policy-compilation, an all-affected, file-level selector would cut at least 25% of the full suite's test time across its PRs.
 - Appetite: 3 weeks, ended 2026-10-31; renewed once, on 2026-10-31, with no scope cut, to 2026-11-14, after the agent subscription lapsed on 2026-10-26.
@@ -49,6 +55,12 @@ The whole product is described in `docs/C6-destilador-revisada.md` (in Spanish);
 - Slice 3 replays nine pilots and one job of each, on Linux with Python 3.12 alone.
 - Slice 3 gives no savings figure: only the pull requests whose job failed in the CI are replayed.
 - Slice 3 does not explain a red run of the CI that replays green, and no suite run reaches the network but the loopback, as in Slice 2.
+- In Slice 4 no pull request, sample, run, pilot, floor pattern or deselected test is chosen once a record exists (D-007): the sample is drawn by a script committed with its seed before any replay, the red pull requests are those of the four CSVs, and each pilot's deselected tests those of D-024's rule, all fixed before the first record (D-037).
+- In Slice 4 nothing in `distiller` changes, and the harness changes only if the test that pins a manifest line whose job passed in the CI fails, and then only for that.
+- Slice 4 replays four pilots and one job of each, on Linux with Python 3.12 alone.
+- Slice 4 gives no savings figure pooled over the pilots and no bound on the savings: each pilot's figure is the point figure of Slice 1's report over its sample alone, whose records never mix with those of the red pull requests.
+- Slice 4 leaves out no pull request for who opened it, and adds no floor pattern to the default ones.
+- Slice 4 does not explain a run of the CI that replays with another outcome, and no suite run reaches the network but the loopback, as in Slices 2 and 3.
 
 ## Constraints
 - Stack: Python 3.12+, as a command-line tool run as a CI step; `git` is called as a local binary.
