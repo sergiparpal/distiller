@@ -1,0 +1,77 @@
+=== python-sdk slice-4-sample started 2026-12-04T09:04:53Z
+python-sdk: replayed 100, not replayed 0, red 6, inherited failures 0
+both: replayed 100, not replayed 0, red 6, inherited failures 0
+=== python-sdk slice-4-sample ended 2026-12-04T10:49:10Z with exit 0
+=== maigret slice-4-sample started 2026-12-04T10:49:10Z
+maigret: replayed 99, not replayed 1, red 3, inherited failures 0
+maigret: not replayed, environment at the head not built: 1
+python-sdk: replayed 100, not replayed 0, red 6, inherited failures 0
+both: replayed 199, not replayed 1, red 9, inherited failures 0
+both: not replayed, environment at the head not built: 1
+=== maigret slice-4-sample ended 2026-12-04T12:22:24Z with exit 0
+=== gdsfactory slice-4-sample started 2026-12-04T12:22:24Z
+gdsfactory: replayed 65, not replayed 35, red 14, inherited failures 28
+gdsfactory: not replayed, environment at M not built: 35
+maigret: replayed 99, not replayed 1, red 3, inherited failures 0
+maigret: not replayed, environment at the head not built: 1
+python-sdk: replayed 100, not replayed 0, red 6, inherited failures 0
+both: replayed 264, not replayed 36, red 23, inherited failures 28
+both: not replayed, environment at M not built: 35
+both: not replayed, environment at the head not built: 1
+=== gdsfactory slice-4-sample ended 2026-12-04T14:57:13Z with exit 0
+=== wemake-python-styleguide slice-4-sample started 2026-12-04T14:57:13Z
+gdsfactory: replayed 65, not replayed 35, red 14, inherited failures 28
+gdsfactory: not replayed, environment at M not built: 35
+maigret: replayed 99, not replayed 1, red 3, inherited failures 0
+maigret: not replayed, environment at the head not built: 1
+python-sdk: replayed 100, not replayed 0, red 6, inherited failures 0
+wemake-python-styleguide: replayed 100, not replayed 0, red 0, inherited failures 0
+both: replayed 364, not replayed 36, red 23, inherited failures 28
+both: not replayed, environment at M not built: 35
+both: not replayed, environment at the head not built: 1
+=== wemake-python-styleguide slice-4-sample ended 2026-12-04T20:09:26Z with exit 0
+=== python-sdk slice-4-red started 2026-12-04T20:09:26Z
+python-sdk: replayed 290, not replayed 5, red 80, inherited failures 0
+python-sdk: not replayed, environment at the head not built: 3
+python-sdk: not replayed, head not in the clone: 2
+both: replayed 290, not replayed 5, red 80, inherited failures 0
+both: not replayed, environment at the head not built: 3
+both: not replayed, head not in the clone: 2
+=== python-sdk slice-4-red ended 2026-12-05T01:46:01Z with exit 0
+=== maigret slice-4-red started 2026-12-05T01:46:01Z
+maigret: replayed 23, not replayed 2, red 19, inherited failures 0
+maigret: not replayed, environment at the head not built: 2
+python-sdk: replayed 290, not replayed 5, red 80, inherited failures 0
+python-sdk: not replayed, environment at the head not built: 3
+python-sdk: not replayed, head not in the clone: 2
+both: replayed 313, not replayed 7, red 99, inherited failures 0
+both: not replayed, environment at the head not built: 5
+both: not replayed, head not in the clone: 2
+=== maigret slice-4-red ended 2026-12-05T02:51:15Z with exit 0
+=== gdsfactory slice-4-red started 2026-12-05T02:51:15Z
+gdsfactory: replayed 24, not replayed 1, red 17, inherited failures 0
+gdsfactory: not replayed, environment at the head not built: 1
+maigret: replayed 23, not replayed 2, red 19, inherited failures 0
+maigret: not replayed, environment at the head not built: 2
+python-sdk: replayed 290, not replayed 5, red 80, inherited failures 0
+python-sdk: not replayed, environment at the head not built: 3
+python-sdk: not replayed, head not in the clone: 2
+both: replayed 337, not replayed 8, red 116, inherited failures 0
+both: not replayed, environment at the head not built: 6
+both: not replayed, head not in the clone: 2
+=== gdsfactory slice-4-red ended 2026-12-05T03:57:11Z with exit 0
+=== wemake-python-styleguide slice-4-red started 2026-12-05T03:57:11Z
+=== wemake-python-styleguide slice-4-red started again 2026-12-05T10:12:45Z
+gdsfactory: replayed 24, not replayed 1, red 17, inherited failures 0
+gdsfactory: not replayed, environment at the head not built: 1
+maigret: replayed 23, not replayed 2, red 19, inherited failures 0
+maigret: not replayed, environment at the head not built: 2
+python-sdk: replayed 290, not replayed 5, red 80, inherited failures 0
+python-sdk: not replayed, environment at the head not built: 3
+python-sdk: not replayed, head not in the clone: 2
+wemake-python-styleguide: replayed 33, not replayed 3, red 4, inherited failures 0
+wemake-python-styleguide: not replayed, environment at the head not built: 3
+both: replayed 370, not replayed 11, red 120, inherited failures 0
+both: not replayed, environment at the head not built: 9
+both: not replayed, head not in the clone: 2
+=== wemake-python-styleguide slice-4-red ended 2026-12-05T10:48:20Z with exit 0
