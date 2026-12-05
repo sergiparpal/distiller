@@ -1,0 +1,17 @@
+Miss rate: 0 missed PRs out of 4 PRs with a red run (4 red runs), with a one-sided 95% Clopper-Pearson upper bound of 52.7%.
+Test time: savings of 69.4% of the full suite's time; this is an upper bound, because fixed per-run costs such as start-up and collection are not in the JUnit times.
+These figures belong to the all-affected selector, which picks every test that any rule picks over these rows; a selector that picks only some of them, such as a set cover over the same rows, misses at least as often.
+Evaluated PRs: floor rate of 17.9%: 5 PRs out of 28; no-column rate of 75%: 21 PRs out of 28.
+Tests: 0.2% of tests treated as unmeasured; 0% of the tests with a row were not in their run.
+Reruns: the failures of 0 red runs were not confirmed by a rerun; 0 failures were discarded as not reproduced: order-dependent failures can hide in that count.
+Failed tests left out of a selection, by run, whether or not the run was caught:
+  run "head":"0239d9be537d3c51d03ce4d3c68f51603f136d52","junit_sha256":"5fca8940e016c7cd7ed8657c914b6149dd64d4ffc44cc6ce8e72cef0219fc836" of PR 3642
+    paths with no column ["CHANGELOG.md","tests/test_visitors/test_tokenize/test_subscripts/test_redundant_trailing_slice.py","wemake_python_styleguide/visitors/tokenize/subscripts.py"]
+    import-only paths ["wemake_python_styleguide/presets/types/file_tokens.py"]
+    {"pair":["tests.test_checker.test_noqa","test_codes"],"node_id":"tests/test_checker/test_noqa.py::test_codes","row":["tests/test_checker/test_noqa.py"]}: its row has none of the diff's paths, and no other rule picked it
+    {"pair":["tests.test_checker.test_noqa","test_noqa_fixture_disabled[noqa.py-violations0-True]"],"node_id":"tests/test_checker/test_noqa.py::test_noqa_fixture_disabled[noqa.py-violations0-True]","row":["tests/conftest.py","tests/test_checker/test_noqa.py"]}: its row has none of the diff's paths, and no other rule picked it
+Conflicts, keys whose evaluated records differ, left out of every figure:
+  no conflict
+Rejected runs, left out of every figure, each counted under every reason and input it was rejected for:
+  4 runs rejected for collection-error with junit
+  1 run rejected for unusable-input with junit

@@ -1,0 +1,12 @@
+Miss rate: 0 missed PRs out of 0 PRs with a red run (0 red runs), with no bound.
+Test time: savings of 46.7% of the full suite's time; this is an upper bound, because fixed per-run costs such as start-up and collection are not in the JUnit times.
+These figures belong to the all-affected selector, which picks every test that any rule picks over these rows; a selector that picks only some of them, such as a set cover over the same rows, misses at least as often.
+Evaluated PRs: floor rate of 51%: 51 PRs out of 100; no-column rate of 43%: 43 PRs out of 100.
+Tests: 0.2% of tests treated as unmeasured; 0% of the tests with a row were not in their run.
+Reruns: the failures of 0 red runs were not confirmed by a rerun; 0 failures were discarded as not reproduced: order-dependent failures can hide in that count.
+Failed tests left out of a selection, by run, whether or not the run was caught:
+  no failed test left out
+Conflicts, keys whose evaluated records differ, left out of every figure:
+  no conflict
+Rejected runs, left out of every figure, each counted under every reason and input it was rejected for:
+  no rejected run

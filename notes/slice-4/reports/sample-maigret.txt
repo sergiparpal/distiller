@@ -1,0 +1,15 @@
+Miss rate: 1 missed PR out of 3 PRs with a red run (3 red runs), with a one-sided 95% Clopper-Pearson upper bound of 86.5%.
+Test time: savings of 56.7% of the full suite's time; this is an upper bound, because fixed per-run costs such as start-up and collection are not in the JUnit times.
+These figures belong to the all-affected selector, which picks every test that any rule picks over these rows; a selector that picks only some of them, such as a set cover over the same rows, misses at least as often.
+Evaluated PRs: floor rate of 36.4%: 36 PRs out of 99; no-column rate of 61.6%: 61 PRs out of 99.
+Tests: 9.9% of tests treated as unmeasured; 0% of the tests with a row were not in their run.
+Reruns: the failures of 0 red runs were not confirmed by a rerun; 0 failures were discarded as not reproduced: order-dependent failures can hide in that count.
+Failed tests left out of a selection, by run, whether or not the run was caught:
+  run "head":"f8f6aa0d75a597b26130ed59194079d9c2bc662d","junit_sha256":"bc1c39178ee3b55fa2a2e01ccb80f759348294a0893a8e3e9ad4604a1db17b2b" of PR 2894
+    paths with no column ["maigret/resources/data.json"]
+    import-only paths []
+    {"pair":["tests.test_data","test_tags_validity"],"node_id":"tests/test_data.py::test_tags_validity","row":["maigret/sites.py","maigret/utils.py"]}: its row has none of the diff's paths, and no other rule picked it
+Conflicts, keys whose evaluated records differ, left out of every figure:
+  no conflict
+Rejected runs, left out of every figure, each counted under every reason and input it was rejected for:
+  no rejected run
