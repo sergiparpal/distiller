@@ -288,3 +288,119 @@ https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-
 https://docs.gitlab.com/releases/19/;
 https://docs.gitlab.com/releases/19/gitlab-19-7-released/;
 https://docs.gitlab.com/ci/testing/fail_fast_testing/.
+
+## Checked again, 2026-12-05
+
+As note 102 of `TASKS.md` asks before the next bet is written and by
+2026-12-09, the agent read again what GitHub and GitLab had published, through
+two web searches and ten fetches of its own, with `curl` and a script that
+prints a page's visible text, as the check of 2026-12-02 did (FACT,
+2026-12-05). Nothing of the Distiller or of a pilot ran. The two searches found
+no announcement of either platform: one returned third-party repositories,
+issues and actions that select tests by a change, the other GitLab's own
+documentation on fail fast testing and on the pipelines of the GitLab project.
+
+- GitHub, the changelog: `github.blog/changelog/month/12-2026/` answers 200 at
+  `blog.github.com/changelog/2026/`, the one index per year that the check of
+  2026-12-02 found in place of the month pages. That index holds 19 entries of
+  December, 3 of 2026-12-01, 4 of 2026-12-02, 4 of 2026-12-03 and 8 of
+  2026-12-04; the 12 of the last two days are new since that check, and of the
+  4 of 2026-12-02 it named one. Over every month of 2026, none of its titles or
+  category labels matches "test selection", "affected test", "test impact",
+  "test intelligence", "smarter test", "which tests", or "skip" or "select"
+  within twelve characters of "test". The only title of 2026 that names tests
+  at all is "Changes to test merge commit generation for pull requests"
+  (2026-02-19), on the merge commit that a pull request gets.
+- GitHub, the entries' own text: the changelog's feed,
+  `blog.github.com/changelog/feed/`, holds the 10 most recent entries whole, in
+  `content:encoded`, from 2026-12-03 20:26Z to 2026-12-04 23:13Z, 3,561 words:
+  no entry announces, previews or mentions Actions, GitHub or Copilot
+  selecting, skipping or ordering tests by what a pull request changes. Every
+  "select" of the ten tells the reader to click something, as "select
+  Troubleshoot", and only two name tests: the VS Code release, "preview and
+  test applications", and the coverage view below.
+- The nearest entry, "Repository code coverage view is now in public preview"
+  (2026-12-04), was read whole: GitHub Code Quality gains a Code coverage view
+  per repository, from the Cobertura XML reports uploaded from the default
+  branch, with the current line coverage, a history of the last 30 days that
+  updates once a day, and a target that admins and maintainers set, "for
+  display only" and which "doesn't block merges"; it is in public preview on
+  Enterprise Cloud and Team, not on Enterprise Server. So GitHub reads a
+  repository's coverage and shows it over time, and selects no test from it
+  (FACT). With the entry of 2026-11-23 that the check of 2026-12-02 read,
+  GitHub's coverage work of these two weeks is reading reports and showing
+  them.
+- Two entries of December that the feed does not hold were read whole for what
+  their names promise. "Connect Azure DevOps, Trello, Cypress, and more to
+  Copilot" (2026-12-03) adds 17 GitHub-verified MCP connectors, of which
+  Cypress, "Inspect Cypress Cloud test results and failures", and BrowserStack,
+  "Access your test information", read what a suite already did, and none runs
+  or picks a test. "pull_request_target enforcement begins December 2"
+  (2026-12-02), the only entry of December labelled Actions, blocks that
+  trigger by default in affected public repositories unless a policy allows it,
+  and names no test; its "affected" are repositories, not tests.
+- Read as titles and category labels alone, as the check of 2026-12-02 read its
+  own gap: "SHA-256 Git repositories are now in public preview" of 2026-12-03,
+  and the three of 2026-12-02 on billing and usage reports.
+- GitLab: `docs.gitlab.com/releases/19/` still gives 19.6, of 2026-11-19, as
+  the latest release and 19.7 as upcoming, as it did on 2026-12-02. 19.7's page
+  now holds seven features, two more than the five of that check: "Fallback
+  values for CI/CD inputs", an interpolation that replaces an empty input with
+  another value, and "Search test results across pipeline jobs", which searches
+  a pipeline's test results "by part of a test name or class" from the Tests
+  tab, over every job or within one suite. The second names tests and searches
+  what a pipeline already ran; neither picks a test to run. None of the seven
+  matches "test selection", "affected", "impact", "fail fast", "RSpec",
+  "changed files" or "predictive".
+- GitLab, Fail fast testing: unchanged in substance from the reading of
+  2026-12-02, and word for word in the lines that it quoted: "Tier : Premium,
+  Ultimate", the specs "most relevant to your merge request changes" before the
+  rest of the suite, "For Ruby on Rails projects that use RSpec", the
+  `Verify/FailFast` template and the `test_file_finder` (tff) gem that "maps
+  changed files to their related spec files", the `.pre` stage by default, and
+  merged results pipelines among its prerequisites. The page still carries no
+  date [VERIFY].
+- GitLab, its own pipelines, found by the second search and read for this
+  question alone: `docs.gitlab.com/development/pipelines/`, "Pipelines for the
+  GitLab project", describes coverage-driven and heuristic test selection that
+  `gitlab-org/gitlab` runs on its own merge requests (FACT). A `detect-tests`
+  job in the prepare stage writes the backend and frontend tests to run "based
+  on the files that changed in the given MR", and "only those tests will be
+  executed"; the mapping comes from the `test_file_finder` gem with dynamic
+  strategies from the Crystalball gem, a static mapping kept in `tests.yml`,
+  and advanced mappings such as one that adds the Ruby files including a
+  changed feature flag. The page says, of the data it collects: "We collect
+  code coverage data from our test suites to power test selection, coverage
+  analytics, and flaky test analysis." A GitLab Duo system test selection, on
+  that project's tier-2 pipelines alone, merges an LLM's predicted system specs
+  with detect-tests' set, and when Duo "is not confident or fails" the full
+  system suite runs in a child pipeline. The page names test selection gaps to
+  report to a team, with a runbook for them, and says of some frontend assets
+  that "Predictive selection cannot trace these files". It carries no date, so
+  whether any of this is new is unknown [VERIFY].
+
+What that last bullet means (OPINION): it is how GitLab develops GitLab, in a
+development handbook, not a feature that GitLab's users get, which is Fail fast
+testing above; so by note 102's question, whether the platform gives
+affected-test selection away, this is not GitLab giving it away. It does show a
+large Rails monorepo running coverage-based selection in GitLab CI today, built
+by hand from open-source gems, scripts and labels, naming both a set of files
+that selection cannot trace and a channel for selection gaps, and publishing no
+miss rate: the wedge above, a reason for each skipped test and a measured rate,
+is untouched. Whether a project's own pipeline counts for C6's objection, which
+names the platforms, is the user's to say.
+
+So nothing changed since 2026-12-02 in what either platform gives its users: on
+GitHub Actions and GitLab, neither gives affected-test selection away, and C6's
+fatal objection 1 does not hold. A bet written by 2026-12-09 can stand on this
+check, from pages read on 2026-12-05.
+
+Sources: https://blog.github.com/changelog/2026/;
+https://blog.github.com/changelog/feed/;
+https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/;
+https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/;
+https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/;
+https://docs.gitlab.com/releases/19/;
+https://docs.gitlab.com/releases/19/gitlab-19-7-released/;
+https://docs.gitlab.com/ci/testing/fail_fast_testing/;
+https://docs.gitlab.com/development/pipelines/.
