@@ -7,7 +7,9 @@ Its words are the user's to change, and whether the bet passed or was killed
 is the user's to decide. Once the user approves it word for word, the agent
 writes it into `docs/SPEC.md` when the user asks (D-038). Nothing ran for it
 but `clopper_pearson_upper`, on the figures of
-`2026-12-05-slice-4-replay.md` and the reports in `slice-4/reports/`.
+`2026-12-05-slice-4-replay.md` and the reports in `slice-4/reports/`. On
+2026-12-06 the user chose, point by point, what the draft left open, each as
+the agent recommended, and the draft below holds those choices.
 
 Labels: **FACT**; **INFERENCE**; **OPINION**, the agent's view.
 
@@ -16,12 +18,13 @@ Labels: **FACT**; **INFERENCE**; **OPINION**, the agent's view.
 The Bet after next's Outcome line, with the draft as an HTML comment:
 
 ```
-- Outcome: pending, decided on 2026-12-17. <!-- draft: passed on 2026-12-17 (D-039). At the end of the appetite, the replay of the four pilots' samples gave each one's savings above 25%: python-sdk 59.6%, maigret 56.7%, gdsfactory 49.4% and wemake-python-styleguide 46.7%, each the point figure of Slice 1's report over its sample, an upper bound, since the JUnit times leave out start-up and collection. The replay of their CSVs gave a one-sided 95% Clopper–Pearson upper bound of 13.7% on the miss rate, 10 missed pull requests out of 120 with a red run, the four projects' counts added together, below 15%; and the environments of 47 of the 781 pull requests of the eight manifests could not be built, 6.0%, below 20%, with no run rejected for its coverage at M. The figures keep the records as replayed (Non-goals, D-007). The bound is near its limit: 12 misses among the 120 would make it 15.7%. 6 of the 10 misses are maigret's, out of its 19 pull requests with a red run, and each of the 6 changed `maigret/resources/data.json`, which no row holds, since the coverage measures the package's Python alone; without maigret's, the bound would be 8.8%, 4 missed out of 101. gdsfactory's savings rest on 65 of its 100 sampled pull requests: the other 35 had no `uv.lock` at M, which gdsfactory's main lacked from 2025-03-20 to 2026-04-28 (note 120). -->
+- Outcome: pending, decided on 2026-12-17. <!-- draft: passed on 2026-12-17 (D-039). At the end of the appetite, the replay of the four pilots' samples gave each one's savings above 25%: python-sdk 59.6%, maigret 56.7%, gdsfactory 49.4% and wemake-python-styleguide 46.7%, each the point figure of Slice 1's report over its sample, an upper bound, since the JUnit times leave out start-up and collection. The replay of their CSVs gave a one-sided 95% Clopper–Pearson upper bound of 13.7% on the miss rate, 10 missed pull requests out of 120 with a red run, the four projects' counts added together, below 15%; and 47 of the 781 pull requests of the eight manifests could not be replayed, 45 whose environments could not be built and 2 whose heads GitHub would not give, 6.0%, below 20%, with no run rejected for its coverage at M. The figures keep the records as replayed (Non-goals, D-007). The bound is near its limit: 12 misses among the 120 would make it 15.7%. 6 of the 10 misses are maigret's, out of its 19 pull requests with a red run, and each of the 6 changed `maigret/resources/data.json`, which no row holds, since the coverage measures the package's Python alone; without maigret's, the bound would be 8.8%, 4 missed out of 101. gdsfactory's savings rest on 65 of its 100 sampled pull requests: the other 35 had no `uv.lock` at M, which gdsfactory's main lacked from 2025-03-20 to 2026-04-28 (note 120). -->
 ```
 
 ## Optional sentences
 
-Each could go before the comment's `-->`; the draft above holds none of them.
+Each could go before the comment's `-->`. On 2026-12-06 the user chose none
+of them, as the agent recommended, so the draft above holds none.
 
 On the samples' error, which `2026-12-03-bet-after-next-decisions.md`, §3,
 gives as an inference, not a measure:
@@ -42,40 +45,59 @@ On the loop that stopped, which changed no figure:
 The replay of wemake-python-styleguide's CSV stopped at #3739 when the computer's WSL stopped, and went on from there once started again (note 121).
 ```
 
-## What the user decides
+## What the user chose, 2026-12-06
 
-Each point that the draft leaves to the user, with its facts and the agent's
-view.
+Each point that the draft of 2026-12-05 left to the user, with its facts, and
+what the user chose on 2026-12-06, each as the agent recommended. The third
+point was not in the draft of 2026-12-05: the agent found it on 2026-12-06,
+when it checked the draft's figures again.
 
 - Passed or killed. As the records stand, none of the Kill signal's three
   conditions holds: each pilot's savings are above 25%, the lowest 46.7%; the
-  bound, 13.7%, is below 15%, and there is one; and 47 of the 781 environments
-  were not built, 6.0%, not more than 20% (FACT). OPINION: passed, as the
-  draft says.
+  bound, 13.7%, is below 15%, and there is one; and 47 of the 781 pull
+  requests could not be replayed, 6.0%, not more than 20% (FACT). Chosen:
+  passed.
 - The share of environments not built. The Kill signal counts it over "the
   replayed pull requests of the four together": over the 781 pull requests of
   the eight manifests, whose replay was tried, the 47 are 6.0%, and over the
-  734 whose environments were built, 6.4%, both below 20% (FACT). OPINION:
-  over the 781, as the user chose for the Next bet's 506 on 2026-12-02.
+  734 that were replayed, 6.4%, both below 20% (FACT). Chosen: over the 781,
+  as the user chose for the Next bet's 506 on 2026-12-02.
+- The two heads not in the clone. 2 of the 47 are pull requests of
+  python-sdk's CSV whose heads GitHub would not give, `head not in the clone`
+  in the summary, so the harness built no environment for them, while the
+  draft of 2026-12-05 said that "the environments of 47" could not be built;
+  the other 45 are environments that the harness could not build, 35 at M and
+  10 at the head (FACT, `slice-4/run.out`). The 45 alone would be 5.8% of the
+  781 (FACT). Chosen: the 47 count, since without its head the harness cannot
+  rebuild a pull request's environment, which is what the Kill signal counts,
+  and that count is the more cautious one; the draft now says which 45 and
+  which 2.
 - The decision's number. D-039 is the next free one; D-020 and D-033 stay free
-  for the Bet's and the Next bet's outcomes (FACT). OPINION: D-039, kept free
+  for the Bet's and the Next bet's outcomes (FACT). Chosen: D-039, kept free
   until 2026-12-17.
 - maigret's misses. The draft says what each missed pull request changed and
   that no row holds that file, from the records' `no_column`, and calls no
   failure a file dependency, since a person classifies them (Non-goals)
-  (FACT). OPINION: keep the sentence, which says why the bound is near its
+  (FACT). Chosen: the sentence stays, since it says why the bound is near its
   limit without classifying anything.
 - gdsfactory's 65. Its savings figure is over the pull requests whose
   environments were built, as the report sums them; the draft says why 35 are
-  missing (FACT). OPINION: keep it, since it bears on that pilot's figure.
-- The optional sentences. The first is an inference, and on 2026-12-02 the
-  user reworded the Next bet's draft to what was measured; the second and the
-  third change no figure (FACT). OPINION: none of them.
+  missing (FACT). Chosen: the sentence stays, since it bears on that pilot's
+  figure.
+- The optional sentences. The first is an inference, and it gives the error
+  for 100 pull requests, while gdsfactory's savings rest on 65; on 2026-12-02
+  the user reworded the Next bet's draft to what was measured; the second and
+  the third change no figure (FACT). Chosen: none of them.
 
 ## Where each figure comes from
 
 Each bound below was computed again on 2026-12-05 with `clopper_pearson_upper`,
-as the report computes it, and matches the note it comes from (FACT).
+as the report computes it, and matches the note it comes from (FACT). On
+2026-12-06 the agent checked each figure again, the bounds with
+`clopper_pearson_upper` and the shares by exact division, the savings and the
+counts against the reports and `slice-4/run.out`, maigret's 6 against their
+records' `no_column` and gdsfactory's two commits against its clone's
+`git log`, and each matched (FACT).
 
 - The savings, 59.6%, 56.7%, 49.4% and 46.7%, and each sample's evaluated pull
   requests, 100, 99, 65 and 100: `slice-4/reports/sample-<project>.txt` and
@@ -84,10 +106,13 @@ as the report computes it, and matches the note it comes from (FACT).
   `slice-4/reports/red-<project>.txt`, 4 of 80, 6 of 19, 0 of 17 and 0 of 4,
   added; 11 misses give 14.7% and 12 give 15.7%; without maigret's, 4 of 101,
   8.8%: `2026-12-05-slice-4-replay.md`.
-- The 47 environments not built of 781, 35 of gdsfactory's sample at M, one of
-  maigret's sample at the head, 9 of the CSVs at the head and two heads not in
-  python-sdk's clone, and no run rejected with the input `coverage`: the
-  summaries in `slice-4/run.out`, the reports and `2026-12-05-slice-4-replay.md`.
+- The 47 pull requests not replayed of 781, 6.0%: 35 of gdsfactory's sample
+  whose environment at M was not built, one of maigret's sample and 9 of the
+  CSVs whose environment at the head was not built, and two heads not in
+  python-sdk's clone; the 45 environments not built alone, 5.8% of the 781;
+  the 47 over the 734 replayed, 6.4%; and no run rejected with the input
+  `coverage`: the summaries in `slice-4/run.out`, the reports and
+  `2026-12-05-slice-4-replay.md`.
 - maigret's 6 missed pull requests and `maigret/resources/data.json`: the
   records' `no_column` in `slice-4/records/red-maigret.jsonl`.
 - gdsfactory's `uv.lock`, removed on 2025-03-20 (99694e658) and added back on
