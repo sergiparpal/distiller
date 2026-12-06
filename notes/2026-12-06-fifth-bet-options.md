@@ -101,8 +101,8 @@ said under "Not offered" (INFERENCE).
   with no cause (FACT, `2026-12-05-slice-4-replay.md`):
   - maigret's 6 missed red pull requests all changed
     `maigret/resources/data.json`, which no row holds, since the coverage
-    measures the package's Python alone, and so did its sample's missed
-    #2894;
+    measures the package's Python alone, and one of them, #2894, was missed
+    in its sample too, at the same head (corrected on 2026-12-06);
   - three of python-sdk's 4 missed list paths with no column, all under
     `tests/`, as `tests/shared/test_auth.py` at #2019 and #3259;
   - the 3 missed of gdsfactory's sample list failed tests of `test_gds[...]`
