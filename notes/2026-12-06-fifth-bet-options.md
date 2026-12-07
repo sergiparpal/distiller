@@ -26,6 +26,13 @@ Distiller or of a pilot ran, and no record, work directory or clone was read.
 Each figure here is one that those documents give, but for the paces in §3F,
 worked out from that CSV.
 
+On 2026-12-07, as the user asked, the agent corrected the reason that §3F
+gives for F's first need, a project other than the user's own: it read as if
+D-024 had left the user's repositories out of the search for being the
+user's, while D-024 leaves them out since their figures have been seen. For
+that correction the agent also read note 80 of `TASKS.md` and
+`2026-11-16-pilot-candidates.md`.
+
 Labels: **FACT**; **INFERENCE**; **OPINION**, the agent's view.
 
 ## 1. Where C6's phases stand
@@ -207,8 +214,11 @@ in each; F is new. A, the savings, is done (D-037, §1).
   §10, translated); the first step toward regime (§1).
 - Needs:
   - a project other than the user's own that runs the step in its CI, which
-    only the user can ask for: Slice 1's pilot is one of the user's own
-    repositories, which D-024 left out of the search for that reason;
+    only the user can ask for: the user's own repositories give almost no red
+    pull requests (note 80, `2026-11-16-pilot-candidates.md`), and when the
+    first bet ran this shadow on one of them, Slice 1's pilot, no run was
+    red, so its miss rate was 0 out of 0, with no bound (D-007); and D-024
+    left them out of the search since their figures have been seen;
   - the tool packaged for such a project: Slice 1 runs from a checkout of
     this repository at a fixed commit, with `PYTHONPATH` set to its `src`
     (SPEC, Deployment);
