@@ -99,4 +99,7 @@ What the outcome's pull request changes, once the user has decided (OPINION):
   2026-12-09, 2026-12-10 and 2026-12-17" stops holding that day: whether that
   pull request changes it is the user's to choose. OPINION: change that line
   alone, to the two bets left, and leave the rest of the README until after
-  2026-12-17.
+  2026-12-17. That missed the item of "What is left" that begins "The three
+  outcomes above", which stops holding with that line. On 2026-12-07 the user
+  chose, as the agent recommended, that each outcome's pull request changes
+  both, and nothing else of the README.
