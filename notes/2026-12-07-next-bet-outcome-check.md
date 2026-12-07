@@ -101,6 +101,8 @@ What the outcome's pull request changes, once the user has decided (OPINION):
 - note 103 of `TASKS.md`, whose last item but note 111 is this outcome, to
   Resolved, and `HANDOFF.md`;
 - `README.md`'s Status line on the bets that wait, as for the Bet's outcome:
-  the user's to choose.
+  the user's to choose. On 2026-12-07 the user chose, for each outcome's pull
+  request, that line and the item of "What is left" that names the outcomes,
+  and nothing else of the README.
 
 Then note 111 starts: the user classifies the 70 (D-031).
