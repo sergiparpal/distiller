@@ -103,3 +103,14 @@ What the outcome's pull request changes, once the user has decided (OPINION):
   outcomes above", which stops holding with that line. On 2026-12-07 the user
   chose, as the agent recommended, that each outcome's pull request changes
   both, and nothing else of the README.
+
+On 2026-12-07 the user chose to decide the outcome that day, two days before
+the end of the appetite, rather than on 2026-12-09, as the agent had
+recommended. The Outcome line is the user's draft with its opening reworded
+for the earlier day, "passed on 2026-12-07 (D-020), two days before the end
+of the appetite, since no record could change by then (Non-goals, D-007)",
+which the user approved word for word. D-020, as `docs/DECISIONS.md` holds
+it, differs from the draft above in its title, the first sentence of its
+Context and a new last one, its Chosen and a new first sentence of its
+Rejected, which the user approved that day; its Consequences are the
+draft's.
