@@ -23,6 +23,11 @@ The Bet after next's Outcome line, with the draft as an HTML comment:
 - Outcome: pending, decided on 2026-12-17. <!-- draft: passed on 2026-12-17 (D-039). At the end of the appetite, the replay of the four pilots' samples gave each one's savings above 25%: python-sdk 59.6%, maigret 56.7%, gdsfactory 49.4% and wemake-python-styleguide 46.7%, each the point figure of Slice 1's report over its sample, an upper bound, since the JUnit times leave out start-up and collection. The replay of their CSVs gave a one-sided 95% Clopper–Pearson upper bound of 13.7% on the miss rate, 10 missed pull requests out of 120 with a red run, the four projects' counts added together, below 15%; and 47 of the 781 pull requests of the eight manifests could not be replayed, 45 whose environments could not be built and 2 whose heads GitHub would not give, 6.0%, below 20%, with no run rejected for its coverage at M. The figures keep the records as replayed (Non-goals, D-007). The bound is near its limit: 12 misses among the 120 would make it 15.7%. 6 of the 10 misses are maigret's, out of its 19 pull requests with a red run, and each of the 6 changed `maigret/resources/data.json`, which no row holds, since the coverage measures the package's Python alone; without maigret's, the bound would be 8.8%, 4 missed out of 101. gdsfactory's savings rest on 65 of its 100 sampled pull requests: the other 35 had no `uv.lock` at M, which gdsfactory's main lacked from 2025-03-20 to 2026-04-28 (note 120). -->
 ```
 
+On 2026-12-08 the user approved this draft word for word, with its opening
+reworded for the earlier day, and it is the Bet after next's Outcome line
+(D-039): `2026-12-08-bet-after-next-outcome-check.md` gives the reworded
+opening.
+
 ## Optional sentences
 
 Each could go before the comment's `-->`. On 2026-12-06 the user chose none
@@ -144,3 +149,11 @@ all that an outcome read from the Kill signal leaves to reject).
 - Rejected: moving the figures at the outcome, which Slice 4's non-goals rule out once a record exists (D-007). A floor pattern for `maigret/resources/data.json`, which would have selected every test of maigret's 6 missed pull requests, is the floor chosen per pilot that D-037 rejected before the first record (decision 6); and gdsfactory's 35 sampled pull requests with no `uv.lock` at M stay in its sample, not drawn again. None of the 10 misses is called a file dependency, since Slice 4's failed tests left out are not classified (D-040).
 - Consequences: on the four pilots, the all-affected selector with the default floor alone saves, by each sample's point figure, at least 46.7% of each one's full suite time, an upper bound, the first savings that a bet measured beyond Slice 1's pilot; and on their CSVs its miss rate has a one-sided 95% upper bound below 15%, by 1.3 percentage points, pooled: maigret's 6 misses out of 19 alone give a bound of 53%. Nothing is built because of the outcome: the bet after it is fixed by §13.2's share (D-041).
 ```
+
+On 2026-12-08 D-039 went into `docs/DECISIONS.md` as
+`2026-12-08-bet-after-next-outcome-check.md` gives it, which the user
+approved word for word that day. It differs from the draft above in its
+title, the first sentence of its Context, its sentence on the checks and a
+new last one, its Chosen and a new first sentence of its Rejected, for the
+earlier day, and in the last sentence of its Consequences, which names what
+D-042 picked.
