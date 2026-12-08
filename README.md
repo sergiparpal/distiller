@@ -10,7 +10,7 @@ Nothing is being developed now.
 
 The Bet behind Slice 1 was killed on 2026-11-14, at the end of its appetite (D-007). Its hypothesis was that, on sergiparpal/adaptive-policy-compilation, an all-affected, file-level selector would cut at least 25% of the full suite's test time across its pull requests. It cut 16.8%. The code stays here as what that Bet left.
 
-The Bet behind Slice 2 passed on 2026-12-07, two days before the end of its appetite (D-020). Two bets wait for their outcomes, decided on 2026-12-10 and 2026-12-17. `docs/SPEC.md` holds them.
+The Bet behind Slice 2 passed on 2026-12-07 (D-020), and the one behind Slice 3 on 2026-12-08 (D-033), each two days before the end of its appetite. One bet waits for its outcome, decided on 2026-12-17. `docs/SPEC.md` holds them.
 
 ## What was measured
 
@@ -40,7 +40,7 @@ Slices 2 and 3 give no savings figure: only the pull requests whose job had fail
 ## What is left
 
 - File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, is undecided. Where tests read files that coverage cannot see, the floor decides the figure instead. D-036 fixed what settles tracing: it stays in the design unless the share of failed tests left out that are file dependencies is marginal, and that share needs Slice 3's 70 classified first (note 111).
-- The two outcomes above, and the inputs that `TASKS.md` lists under `## Open`: six of them are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
+- The outcome above, and the inputs that `TASKS.md` lists under `## Open`: six of them are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
 
 ## Running it
 

@@ -21,6 +21,10 @@ The Next bet's Outcome line, with the draft as an HTML comment:
 - Outcome: pending, decided on 2026-12-10. <!-- draft: passed on 2026-12-10 (D-033). At the end of the appetite, the nine pilots' replay gave a one-sided 95% Clopper–Pearson upper bound of 5.5% on the miss rate, 10 missed pull requests out of 306 with a red run, below 10% and over more than 200; the environments of 28 of the 506 pull requests could not be built, 5.5%, below 20%. The figure keeps the records as replayed (Non-goals, D-007): 12 more misses among the 306, 22 in all, would make it 10.1%. It is pooled, as the bet asks: 7 of the 10 misses, and 64 of the 70 failed tests left out, are pydantic's, whose own bound would be 10.6%, 7 missed out of 121. The report treats 52.7% of the tests as unmeasured, so selected whatever the diff, 81.0% of zha-device-handlers' and 50.4% of pydantic's, which hold 211 of the 306: the bound is that of the all-affected selector as Slice 1 defines it, and no selector that would leave those tests out was measured (note 109). The 106 rejected runs count in no figure, and 15 of them hold failed tests that their reruns do not discard, 10 of the 22 rejected for the coverage at M and 5 of the 64 rejected for `collection-error` (notes 108 and 112): counted, they would give 5.2% if all were caught and 10.7% if all were missed, 10% or more only with 14 of the 15 missed. The 70 failed tests left out are classified after this outcome, with the window's 14 (D-031, D-032). The report's line on savings, 46.9%, is no figure of this bet: Slice 3 replays only the pull requests whose job failed (Non-goals). -->
 ```
 
+On 2026-12-08 the user approved this draft word for word, with its opening
+reworded for the earlier day, and it is the Next bet's Outcome line (D-033):
+`2026-12-07-next-bet-outcome-check.md` gives the reworded opening.
+
 ## Two optional sentences
 
 The agent drafted two sentences to go before the comment's `-->`. On
