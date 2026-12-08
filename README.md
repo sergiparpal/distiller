@@ -35,12 +35,12 @@ Slices 2 and 3 give no savings figure: only the pull requests whose job had fail
 - Savings beyond these projects. Five projects have a savings figure, each measured on its own pull requests and its own data files; another project would give another figure.
 - The miss rate where the tool measures nothing. In Slice 3's replay the report treated 52.7% of the tests as unmeasured, so selected whatever the diff: a test with no row in the coverage at M is never ruled out, which Slice 1 does on purpose, so a bound over such a suite says less about a selector that would leave those tests out (note 109).
 - The runs that count in no figure. The tool rejects a run whose inputs it cannot use, and some rejections come from the replay rather than from the pull request: of Slice 3's, 22 whose coverage at M failed, 10 of them red, and 64 whose JUnit held a collection error, 5 of them with failed tests that their rerun did not discard (notes 108 and 112). A failure that a selection would have let through there was never seen.
-- Why each failed test was left out. The share of failed tests left out that are file dependencies counts 84: the window's 14, classified by cause (D-023), and Slice 3's 70, gathered with the path from each change to its failure and not yet classified (note 111). Slice 4's selections left out 127 more, which are not classified: the share was fixed at the 84 before any of Slice 3's was classified, so they would decide nothing (D-032, D-040).
+- Why each failed test was left out, beyond the 84. The share of failed tests left out that are file dependencies counts 84, the window's 14 and Slice 3's 70, which a person classified by cause (D-023, D-042): none is a file dependency, a one-sided 95% upper bound of 3.5%, though the 84 come in bundles, such as one test's parametrizations, so the bound is narrower than they warrant. Slice 4's selections left out 127 more, which are not classified: the share was fixed at the 84 before any of Slice 3's was classified, so they would decide nothing (D-032, D-040).
 
 ## What is left
 
-- File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, is undecided. Where tests read files that coverage cannot see, the floor decides the figure instead. D-036 fixed what settles tracing: it stays in the design unless the share of failed tests left out that are file dependencies is marginal, and that share needs Slice 3's 70 classified first (note 111).
-- The outcome above, and the inputs that `TASKS.md` lists under `## Open`: six of them are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
+- The fifth bet. File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, stays unbuilt: the share of failed tests left out that are file dependencies is marginal, 0 of 84 (D-036, D-042), and where tests read files that coverage cannot see, the floor decides the figure instead. So the fifth bet is the shadow on a project's own CI, if the user finds such a project, and otherwise a column for test code, since 19 of the 84 failed through Python code that the coverage at M does not measure (D-041).
+- The outcome above, and the inputs that `TASKS.md` lists under `## Open`: five of them are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
 
 ## Running it
 
@@ -63,7 +63,7 @@ The harness runs on a workstation, not in CI. It needs bubblewrap, a clone of th
 ## Documents
 
 - `docs/SPEC.md`: the specification of the tool and the harness, with the four bets and the slices.
-- `docs/DECISIONS.md`: the decisions, D-001 to D-041.
+- `docs/DECISIONS.md`: the decisions, D-001 to D-042.
 - `TASKS.md`: the tasks, what is still open, and the notes from the pilots and the replays.
 - `notes/`: what each check and each replay found, with its figures and its sources.
 - `HANDOFF.md`: where the last session left things.
