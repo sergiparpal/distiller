@@ -106,3 +106,14 @@ What the outcome's pull request changes, once the user has decided (OPINION):
   and nothing else of the README.
 
 Then note 111 starts: the user classifies the 70 (D-031).
+
+On 2026-12-08 the user chose to decide the outcome that day, two days before
+the end of the appetite, as the agent recommended, since no figure could
+change by 2026-12-10 and note 111 waits on it. The Outcome line is the draft
+with its opening reworded for the earlier day, "passed on 2026-12-08 (D-033),
+two days before the end of the appetite, since no record could change by then
+(Non-goals, D-007)", which the user approved word for word. D-033, as
+`docs/DECISIONS.md` holds it, differs from the draft above in its title, the
+first sentence of its Context and a new last one, its Chosen and a new first
+sentence of its Rejected, which the user approved that day; its Consequences
+are the draft's.
