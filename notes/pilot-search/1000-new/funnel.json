@@ -1,0 +1,623 @@
+[
+ {
+  "repository": "42school/norminette",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 15
+  }
+ },
+ {
+  "repository": "ahmetoner/whisper-asr-webservice",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 2
+  }
+ },
+ {
+  "repository": "ahujasid/ableton-mcp",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "atilaahmettaner/tradingmcp",
+  "passed": false,
+  "stopped_at": "fewer than 20 pull requests with a failed run of the job's workflow",
+  "measured": {
+   "failed_pull_request_runs": 29,
+   "job": "test (3.12)",
+   "workflow": "Tests",
+   "failed_runs_of_the_workflow": 13,
+   "pull_requests_at_most": 10
+  }
+ },
+ {
+  "repository": "axnsan12/drf-yasg",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 12
+  }
+ },
+ {
+  "repository": "bojieli/ai-agent-book",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 290
+  }
+ },
+ {
+  "repository": "charent/ChatLM-mini-Chinese",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "crystaldba/postgres-mcp",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 54
+  }
+ },
+ {
+  "repository": "d4nj1/TLPUI",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "deepsense-ai/ragbits",
+  "passed": false,
+  "stopped_at": "median duration above 5 minutes",
+  "measured": {
+   "failed_pull_request_runs": 150,
+   "job": "packages / Run tests (3.12, source)",
+   "workflow": "Pull request checks",
+   "failed_runs_of_the_workflow": 150,
+   "pull_requests_at_most": 36,
+   "median_minutes": 6.42,
+   "successful_runs_timed": 10
+  }
+ },
+ {
+  "repository": "deluge-torrent/deluge",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 96
+  }
+ },
+ {
+  "repository": "docling-project/docling-graph",
+  "passed": false,
+  "stopped_at": "fewer than 20 pull requests with a failed run of the job's workflow",
+  "measured": {
+   "failed_pull_request_runs": 25,
+   "job": "Test Python 3.12",
+   "workflow": "CI",
+   "failed_runs_of_the_workflow": 13,
+   "pull_requests_at_most": 9
+  }
+ },
+ {
+  "repository": "dottxt-ai/outlines",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 413
+  }
+ },
+ {
+  "repository": "DrEAmSs59/CS2-insight-agent",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 2
+  }
+ },
+ {
+  "repository": "etesync/server",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "farridav/django-jazzmin",
+  "passed": false,
+  "stopped_at": "fewer than 20 pull requests with a failed run of the job's workflow",
+  "measured": {
+   "failed_pull_request_runs": 24,
+   "job": "build (3.12)",
+   "workflow": "Build",
+   "failed_runs_of_the_workflow": 19,
+   "pull_requests_at_most": 11
+  }
+ },
+ {
+  "repository": "ffroliva/gflow-cli",
+  "passed": false,
+  "stopped_at": "one author has more than a third of the red pull requests",
+  "measured": {
+   "failed_pull_request_runs": 663,
+   "job": "test (3.12)",
+   "workflow": "CI",
+   "failed_runs_of_the_workflow": 485,
+   "pull_requests_at_most": 289,
+   "median_minutes": 3.28,
+   "successful_runs_timed": 10,
+   "base_push_runs": 100,
+   "base_failed": 1,
+   "base_ran_at_least": 11,
+   "red_pull_requests": 94,
+   "authors": 12,
+   "most_by_one_author": 71,
+   "bot_authored": 5
+  }
+ },
+ {
+  "repository": "functime-org/functime",
+  "passed": false,
+  "stopped_at": "fewer than 20 pull requests with a failed run of the job's workflow",
+  "measured": {
+   "failed_pull_request_runs": 48,
+   "job": "test (3.12)",
+   "workflow": "Run Tests",
+   "failed_runs_of_the_workflow": 7,
+   "pull_requests_at_most": 3
+  }
+ },
+ {
+  "repository": "GetBindu/Bindu",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 249
+  }
+ },
+ {
+  "repository": "henriquesebastiao/downtify",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 130
+  }
+ },
+ {
+  "repository": "HG-ha/MTools",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "HisMax/RedInk",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 2
+  }
+ },
+ {
+  "repository": "HKUDS/ViMax",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "HSLix/LixAssistantLimbusCompany",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "hyperliquid-dex/hyperliquid-python-sdk",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 40
+  }
+ },
+ {
+  "repository": "jackwener/bilibili-cli",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 8
+  }
+ },
+ {
+  "repository": "jackwener/twitter-cli",
+  "passed": false,
+  "stopped_at": "the job failed in 10% or more of the base branch's push runs",
+  "measured": {
+   "failed_pull_request_runs": 30,
+   "job": "test (3.12)",
+   "workflow": "CI",
+   "failed_runs_of_the_workflow": 30,
+   "pull_requests_at_most": 24,
+   "median_minutes": 0.38,
+   "successful_runs_timed": 10,
+   "base_push_runs": 100,
+   "base_failed": 9,
+   "base_ran_at_least": 76
+  }
+ },
+ {
+  "repository": "jackwener/xiaohongshu-cli",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 7
+  }
+ },
+ {
+  "repository": "jeertmans/manim-slides",
+  "passed": false,
+  "stopped_at": "fewer than 20 red pull requests",
+  "measured": {
+   "failed_pull_request_runs": 342,
+   "job": "pytest (ubuntu-latest, 3.12)",
+   "workflow": "Tests",
+   "failed_runs_of_the_workflow": 208,
+   "pull_requests_at_most": 78,
+   "median_minutes": 3.57,
+   "successful_runs_timed": 10,
+   "base_push_runs": 73,
+   "base_failed": 3,
+   "base_ran_at_least": 31,
+   "red_pull_requests_at_most": 19
+  }
+ },
+ {
+  "repository": "Jingkang50/OpenOOD",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "jkwill87/mnamer",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 15
+  }
+ },
+ {
+  "repository": "JoMingyu/google-play-scraper",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 2
+  }
+ },
+ {
+  "repository": "MatrAIx-ai/MatrAIx-Persona-8B",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 43
+  }
+ },
+ {
+  "repository": "Mibayy/token-savior",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 8
+  }
+ },
+ {
+  "repository": "microsoft/FreeHand",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 95
+  }
+ },
+ {
+  "repository": "mistralai/timestral",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "mozilla-ai/otari",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 2500
+  }
+ },
+ {
+  "repository": "mpaepper/llm_agents",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "napalm-automation/napalm",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 26
+  }
+ },
+ {
+  "repository": "Nimbleway/webrouter",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 484
+  }
+ },
+ {
+  "repository": "NixOS/nixops",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 11
+  }
+ },
+ {
+  "repository": "open-net-worth-ai/open-net-worth",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 378
+  }
+ },
+ {
+  "repository": "open-webui/mcpo",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "opendatalab/labelU",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "overwirehq/claude-code-telegram",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 39
+  }
+ },
+ {
+  "repository": "PabloLec/RecoverPy",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 8
+  }
+ },
+ {
+  "repository": "ParthJadhav/Tkinter-Designer",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 1
+  }
+ },
+ {
+  "repository": "pdfminer/pdfminer.six",
+  "passed": false,
+  "stopped_at": "fewer than 20 pull requests with a failed run of the job's workflow",
+  "measured": {
+   "failed_pull_request_runs": 22,
+   "job": "Run tests (ubuntu-latest, 3.12)",
+   "workflow": "Continuous integration",
+   "failed_runs_of_the_workflow": 15,
+   "pull_requests_at_most": 14
+  }
+ },
+ {
+  "repository": "robert-mcdermott/ai-knowledge-graph",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "sanjeed5/awesome-cursor-rules-mdc",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "SirVer/ultisnips",
+  "passed": false,
+  "stopped_at": "fewer than 20 red pull requests",
+  "measured": {
+   "failed_pull_request_runs": 40,
+   "job": "Vim git / Python 3.12-bookworm",
+   "workflow": ".github/workflows/main.yml",
+   "failed_runs_of_the_workflow": 40,
+   "pull_requests_at_most": 28,
+   "median_minutes": 4.71,
+   "successful_runs_timed": 10,
+   "base_push_runs": 97,
+   "base_failed": 0,
+   "base_ran_at_least": 2,
+   "red_pull_requests_at_most": 19
+  }
+ },
+ {
+  "repository": "smithyhq/sqladmin",
+  "passed": false,
+  "stopped_at": "median duration above 5 minutes",
+  "measured": {
+   "failed_pull_request_runs": 79,
+   "job": "Python 3.12 / SQLAlchemy 1.4",
+   "workflow": "Test Suite",
+   "failed_runs_of_the_workflow": 79,
+   "pull_requests_at_most": 29,
+   "median_minutes": 5.15,
+   "successful_runs_timed": 10
+  }
+ },
+ {
+  "repository": "sngyai/Sequoia-X",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "sous-labs/songe",
+  "passed": false,
+  "stopped_at": "no push run of the job's workflow on the default branch",
+  "measured": {
+   "failed_pull_request_runs": 70,
+   "job": "ubuntu-latest / Python 3.12",
+   "workflow": "CI",
+   "failed_runs_of_the_workflow": 70,
+   "pull_requests_at_most": 50,
+   "median_minutes": 2.54,
+   "successful_runs_timed": 10,
+   "base_push_runs": 0
+  }
+ },
+ {
+  "repository": "speechbrain/speechbrain",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 168
+  }
+ },
+ {
+  "repository": "spiral-project/ihatemoney",
+  "passed": false,
+  "stopped_at": "fewer than 20 red pull requests",
+  "measured": {
+   "failed_pull_request_runs": 40,
+   "job": "test (3.12, normal, sqlite)",
+   "workflow": "CI",
+   "failed_runs_of_the_workflow": 36,
+   "pull_requests_at_most": 21,
+   "median_minutes": 0.98,
+   "successful_runs_timed": 10,
+   "base_push_runs": 37,
+   "base_failed": 2,
+   "base_ran_at_least": 21,
+   "red_pull_requests_at_most": 19
+  }
+ },
+ {
+  "repository": "stared/livelossplot",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 10
+  }
+ },
+ {
+  "repository": "stephenschoettler/hermes-lcm",
+  "passed": false,
+  "stopped_at": "fewer than 20 red pull requests",
+  "measured": {
+   "failed_pull_request_runs": 300,
+   "job": "test (3.12)",
+   "workflow": "CI",
+   "failed_runs_of_the_workflow": 300,
+   "pull_requests_at_most": 171,
+   "median_minutes": 2.34,
+   "successful_runs_timed": 10,
+   "base_push_runs": 100,
+   "base_failed": 0,
+   "base_ran_at_least": 1,
+   "red_pull_requests_at_most": 19
+  }
+ },
+ {
+  "repository": "testcontainers/testcontainers-python",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 229
+  }
+ },
+ {
+  "repository": "thu-ml/tianshou",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 43
+  }
+ },
+ {
+  "repository": "trallnag/prometheus-fastapi-instrumentator",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 35
+  }
+ },
+ {
+  "repository": "tsileo/microblog.pub",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 0
+  }
+ },
+ {
+  "repository": "Usagi-org/ai-goofish-monitor",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 3
+  }
+ },
+ {
+  "repository": "WangYihang/GitHacker",
+  "passed": false,
+  "stopped_at": "fewer than 20 failed pull request runs",
+  "measured": {
+   "failed_pull_request_runs": 5
+  }
+ },
+ {
+  "repository": "whitecircle/halo",
+  "passed": false,
+  "stopped_at": "no Linux CPython 3.12 job with a test step",
+  "measured": {
+   "failed_pull_request_runs": 111
+  }
+ }
+]
