@@ -1,0 +1,52 @@
+project,pull_request,run_id,run_started,head,job,failed_steps
+academic-commercialization-agent,30,32742746184,2026-08-24T15:05:40Z,f7ec528c8706edc753875875ba80015758f19c15,failed in another step,Enforce measured coverage floor
+academic-commercialization-agent,82,33406354738,2026-08-31T15:04:45Z,9f388b1493748e9b8578acc63063859f23563049,failed in another step,Enforce measured coverage floor
+academic-commercialization-agent,168,35687852167,2026-09-22T04:41:44Z,181c19f6f911e077162b67c0707be1d7da61e54c,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,169,35714860457,2026-09-22T10:14:12Z,d34bfc52e6e7825b3dd2a491e0f6b32bf9f39eb1,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,171,35824920173,2026-09-23T06:02:13Z,72bab410631875c62563358b80f570e89a77deff,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,187,36732549748,2026-09-30T14:53:38Z,73f720485e59e64e0bf553816401aaad86d1ae0f,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,194,37926892454,2026-10-09T11:57:00Z,180fc64ed62d29c3bcaffe00f6f2b59d87869ead,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,213,39132487284,2026-10-18T13:39:15Z,be65d04d74781f5783305dd6ea784c6d01f3bb2a,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,229,39378920770,2026-10-20T06:10:57Z,bce8e1fac12826e53a6b46d7e74ed4aa38e8c046,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,230,39381970432,2026-10-20T06:42:42Z,9642bed79213a746afe671432b3af4f42591f357,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,238,39393024852,2026-10-20T08:23:16Z,9a19b7ce5fa00252306dd3e4dbe722a9204e950b,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,313,41178714046,2026-10-31T06:58:26Z,bea7b263f6e4f1987f4e6434cc5cf0b5f790727d,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,314,41178716967,2026-10-31T06:58:29Z,a653fb269c19847beb58cc8b0fc58b964d89417f,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,318,41565952499,2026-11-03T02:24:50Z,f7eb1b6a85293d07f2124359fe37b0ca0f2cf493,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,319,41764593106,2026-11-04T03:02:44Z,8da9d45667cd09a703c6ea0a6a8031c2c89f6bb0,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,325,41979114394,2026-11-05T06:14:42Z,24e2865f594a44ce851412d06e922951ee896bfb,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,331,42108622033,2026-11-05T23:59:34Z,f45210f32ecb27c05a7e735de754e8fe1f11e0af,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,344,42335022383,2026-11-07T03:39:50Z,74731e5dc98874e3bfb08120ba48e1a5a4b43601,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,355,42449915535,2026-11-08T05:13:24Z,98936cc604714133253f0250a7b67beb91e1ab92,failed in a test step,Require the tested matrix and canonical coverage to pass
+academic-commercialization-agent,403,43594892045,2026-11-14T12:27:10Z,95dae1532f8d786f28a0e92f80633489936136bd,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,410,43711511551,2026-11-15T11:58:56Z,bd00219200a94440a92173c2df43a49e035183dd,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,502,45438880360,2026-11-24T16:35:20Z,2e2c01c9dd90a3318dfdf2a373bd1a659065c40d,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,509,45986918789,2026-11-27T11:01:01Z,b1adfd7bc06885d68d3280d7e95d551779fcedd7,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,511,46015383654,2026-11-27T14:22:44Z,568d6e88242cbc20bdae486eb9bf7277afa7ef78,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,522,46149478767,2026-11-28T13:24:39Z,2e42fe9b1f1226982adc52314c370c03da820596,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,544,46217967989,2026-11-29T02:55:04Z,6179a9b6bcb46613e3681335d47bd1e1833286ae,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,573,46255497739,2026-11-29T11:05:26Z,88120172431523a672ac55e5b58fec03bca5cb1e,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,621,46413067010,2026-11-30T11:51:05Z,c22003b3654a882cff0bea35f3e02f9958c9304a,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,631,46501445479,2026-11-30T20:00:46Z,4e38c3d9aa2b7aef169d7f1c290a35df5f05c195,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,674,47110138556,2026-12-03T12:53:51Z,4a1fa9e4610ac043006825fcc84372093d654ea3,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,685,47167140846,2026-12-03T17:51:20Z,5dcafd69225afb2388a3e7df8d154f2e106a9c60,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,737,47478560783,2026-12-05T04:25:23Z,e8f32c2e95f53c279365e321276e8a96b384e14a,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,744,47501140172,2026-12-05T08:50:25Z,a936658f73384a09146c83f051b187413c32f32e,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,753,47511510351,2026-12-05T10:51:40Z,a4e483d9811da6e72660db12909b70413185a561,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,752,47511609868,2026-12-05T10:52:53Z,08c4b40851b5e861ae0e9d3dde0a651b449755a1,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,772,47528524660,2026-12-05T14:05:17Z,e5829db2bb103cafbd813067d16231b5101b6f56,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,776,47558839041,2026-12-05T19:18:38Z,deb0064b9008d3a464e5e69d953fbdc54cb6cb33,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,778,47572440597,2026-12-05T21:39:40Z,539b815e1363b9c39095705c661dc0bd5437c3ab,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,780,47600183462,2026-12-06T02:49:39Z,37bee2153844db79de41c20bdfa43d8792e28e80,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,793,47609823578,2026-12-06T04:46:17Z,ab7c1ef9ae2f452ee533ec953b8ad8b4a9554dff,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,795,47612835138,2026-12-06T05:23:20Z,6117e74ad0f3068d54fb9167e148f1f7ecee8c21,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,796,47613085884,2026-12-06T05:26:22Z,0b9cb6fa9352641767e5ab8caa559dd62433087c,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,779,47615341363,2026-12-06T05:55:09Z,f3dd41b5bb5a4bce07f071c8811b1a06fbfb2e6e,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,798,47615451599,2026-12-06T05:56:35Z,586d094a8a7ade6b8a80eea4864d1c5fa59a16c9,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,723,47674881294,2026-12-06T16:44:36Z,fd33cd2a0647fb4615ba6620bf3ee8543f9138be,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,830,47790119285,2026-12-07T09:27:22Z,0df4cf0567929b66af0f06b8bc827d99ed4ecb5a,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,846,47824080222,2026-12-07T12:49:41Z,1a86dcef53d169ca78fda9e51702a2d8be091392,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,849,47843231019,2026-12-07T14:33:03Z,c4838a4e713cc3e4a206601bf27270beb5179a85,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,851,47863283886,2026-12-07T16:11:19Z,8b67a99e56b44650c87bc4368a07b656fbc7e24f,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,900,48203896249,2026-12-09T01:19:53Z,77ec29df0f5b1d2110580e3ecc312b05b5ca0738,failed in a test step,Require the tested matrix to pass
+academic-commercialization-agent,906,48236790044,2026-12-09T05:32:27Z,b55875ebb332aa7eac65f19ee1b0c8f0df7ea566,failed in a test step,Require the tested matrix to pass
