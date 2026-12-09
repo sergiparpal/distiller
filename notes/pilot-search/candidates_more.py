@@ -14,6 +14,13 @@ running. The files of every repository left are then read one by one with the
 queries of candidates.py, and the files criterion is D-024's, as add_files
 measures it.
 
+The names that a search leaves out go to excluded.txt, one per line, and
+candidates.json keeps their count: in a JSON list, on 2026-12-09, gitleaks's
+generic-api-key rule read a public repository name holding "api", followed by
+the next name in the list, as a key and its value. Each of those names is in
+an earlier search's file already, so a later search that leaves out these
+searches' repositories needs only their candidates.
+
 Run from the repository's root, once for each search:
     .venv/bin/python notes/pilot-search/candidates_more.py --stars-from 1000
     --out notes/pilot-search/1000-new
@@ -118,6 +125,13 @@ def already_read_repositories() -> set[str]:
     return names
 
 
+def write_results(out: Path, summary: dict[str, Any], excluded: list[str]) -> None:
+    names = "".join(f"{name}\n" for name in excluded)
+    (out / "excluded.txt").write_text(names, encoding="utf-8")
+    text = json.dumps(summary, indent=1) + "\n"
+    (out / "candidates.json").write_text(text, encoding="utf-8")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--stars-from", type=int, required=True)
@@ -146,14 +160,13 @@ def main() -> None:
         "search": star_query(arguments.stars_from, arguments.stars_to),
         "star_ranges": ranges,
         "found_by_search": len(found),
-        "excluded": sorted(excluded),
+        "excluded": len(excluded),
         "with_a_lock_file": sum(1 for e in candidates if has_a_lock_file(e)),
         "passing": sum(1 for e in candidates if e["passes"]),
         "calls": github.calls,
         "candidates": candidates,
     }
-    path = arguments.out / "candidates.json"
-    path.write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
+    write_results(arguments.out, summary, sorted(excluded))
     log(f"{summary['passing']} candidates pass the files; {github.calls} calls")
 
 
