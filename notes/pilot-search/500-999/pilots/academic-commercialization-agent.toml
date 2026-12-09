@@ -10,9 +10,13 @@
 # --tb=short --durations=40` with coverage, serially: the options that only
 # print or measure are left out, and the path is given as testpaths so that a
 # rerun runs only its tests. Its lock holds no pytest-timeout at any red head,
-# which the harness adds. Its web contract tests skip where node is missing,
-# as its workflow says; this machine's node is under the home, which the
-# suite's sandbox hides.
+# which the harness adds.
+# Its web tests run its pages' JavaScript with Node, which the cell's runner
+# has, and at its later commits they fail without it. This machine's Node,
+# v24.15.0, is under the home, which the suite's sandbox hides, so a copy of
+# it goes in the environment's bin, which each suite run puts first on its
+# PATH: the checks' first pass, with none, failed 1,429 tests at the newest
+# base commit for want of Node (D-045).
 # uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
 # uv command here, with the system's Python 3.12: an interpreter that uv
 # installs lives under the home, which the suite's sandbox hides (2026-11-22).
@@ -23,6 +27,7 @@ job = "pytest (ubuntu-latest, py3.12)"
 python = "3.12"
 environment = [
     ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--python", "/usr/bin/python3.12"],
+    ["cp", "/home/sergi/.nvm/versions/node/v24.15.0/bin/node", ".venv/bin/node"],
 ]
 pytest = ["-o", "testpaths=tests"]
 coverage_source = "academic_agent"
