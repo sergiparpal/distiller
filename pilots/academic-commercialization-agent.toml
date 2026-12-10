@@ -1,0 +1,183 @@
+# shuxiachai/academic-commercialization-agent, replayed with no network by
+# Slice 5's harness (D-043). D-024's rule picks its job "coverage floor
+# (Ubuntu, py3.12)", which runs no test: it requires the workflow's test matrix
+# to pass. As the user chose on 2026-12-09 (D-044), this configuration is
+# written from the matrix's ubuntu-latest and Python 3.12 cell, named "pytest
+# (ubuntu-latest, py3.12)" until it was split in five parts, "pytest
+# (ubuntu-latest, py3.12, part <n> of 5)", here run as one: with ACA_TEST_SHARD
+# unset, its tests/conftest.py keeps every test. The cell runs `uv sync
+# --python 3.12`, here with `--frozen`, then `uv run pytest tests/ -v
+# --tb=short --durations=40` with coverage, serially: the options that only
+# print or measure are left out, and the path is given as testpaths so that a
+# rerun runs only its tests. Its lock holds no pytest-timeout at any red head,
+# which the harness adds.
+# Its web tests run its pages' JavaScript with Node, which the cell's runner
+# has, and at its later commits they fail without it. This machine's Node,
+# v24.15.0, is under the home, which the suite's sandbox hides, so a copy of
+# it goes in the environment's bin, which each suite run puts first on its
+# PATH: the checks' first pass, with none, failed 1,429 tests at the newest
+# base commit for want of Node (D-045).
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+# D-024's rule deselected 68 tests, each of which failed in at least one of six
+# suite runs, two at each of three base commits, so whatever a pull request
+# changes
+# (notes/pilot-search/500-999/academic-commercialization-agent-feasibility.json):
+# they are --deselect options of pytest, fixed before the first record (D-043).
+# The coverage at M measures all of the repository's Python, with
+# coverage_source ".", and not its package alone, src/academic_agent, which the
+# paired evaluation's copy keeps (D-043, D-047). No floor configuration: the
+# default patterns alone (D-043).
+project = "academic-commercialization-agent"
+repository = "shuxiachai/academic-commercialization-agent"
+base_branch = "main"
+job = "pytest (ubuntu-latest, py3.12)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--python", "/usr/bin/python3.12"],
+    ["cp", "/home/sergi/.nvm/versions/node/v24.15.0/bin/node", ".venv/bin/node"],
+]
+pytest = [
+    "-o",
+    "testpaths=tests",
+    "--deselect",
+    "tests/test_benchmark_attempt_records.py::test_each_provider_attempt_is_kept_in_meta_with_its_agent",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_batch_id_cannot_escape_its_root[../archive]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_batch_id_cannot_escape_its_root[..]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_batch_id_cannot_escape_its_root[a/b]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_batch_id_cannot_escape_its_root[a\\\\b]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_batch_id_cannot_escape_its_root[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_batch_resume_is_explicit_and_checks_selected_cases",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_changed_execution_identity_blocks_before_kickoff[code]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_changed_execution_identity_blocks_before_kickoff[dependencies]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_changed_execution_identity_blocks_before_kickoff[endpoint]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_changed_execution_identity_blocks_before_kickoff[fixture]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_changed_execution_identity_blocks_before_kickoff[model]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_changed_execution_identity_blocks_before_kickoff[settings]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_cli_force_cannot_reopen_existing_batch",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_cli_routes_force_to_fresh_batch_and_resume_excludes_old_cost",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_manifest_never_persists_credentials_and_new_batch_preserves_prior",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_missing_later_fixture_blocks_batch_before_any_paid_unit",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_new_batch_summary_carries_identity_and_does_not_modify_results",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_occupied_invalid_result_is_never_overwritten_or_automatically_retried[failed]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_occupied_invalid_result_is_never_overwritten_or_automatically_retried[force]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_occupied_invalid_result_is_never_overwritten_or_automatically_retried[legacy]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_occupied_invalid_result_is_never_overwritten_or_automatically_retried[missing]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_occupied_invalid_result_is_never_overwritten_or_automatically_retried[modified]",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_source_bytes_and_raw_fixture_bytes_change_the_real_identity",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_success_is_reused_without_second_kickoff_and_without_byte_changes",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_summary_rejects_foreign_batch_before_publishing_csv",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_unaccepted_direct_unit_fails_before_paid_calls",
+    "--deselect",
+    "tests/test_benchmark_identity.py::test_worker_rejects_manifest_changed_after_acceptance",
+    "--deselect",
+    "tests/test_benchmark_openalex_guard.py::test_a_refused_run_is_recorded_and_never_scored",
+    "--deselect",
+    "tests/test_benchmark_openalex_guard.py::test_a_semantic_scholar_refusal_alone_still_runs",
+    "--deselect",
+    "tests/test_benchmark_openalex_guard.py::test_the_serial_batch_stops_at_the_first_refusal",
+    "--deselect",
+    "tests/test_public_docs.py::PublicDocumentationNavigationTests::test_every_docs_markdown_file_is_linked_from_another_markdown_file",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_ascii_expansion_and_whole_packet_limit",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_forged_binding_fields_rejected[code_identity]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_forged_binding_fields_rejected[live_authorization]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_forged_binding_fields_rejected[packet_sha256]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_forged_binding_fields_rejected[prepared]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_forged_binding_fields_rejected[raw_input_sha256]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_raw_bytes_projection_order_dates_and_sandbox_alias",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_raw_drift_invalidates_even_unchanged_projection[metadata]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_raw_drift_invalidates_even_unchanged_projection[report]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_raw_drift_invalidates_even_unchanged_projection[sources]",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_reference_and_script_rebinding_never_changes_preview_or_review",
+    "--deselect",
+    "tests/test_saved_source_real_eval.py::test_write_once_private_freeze_and_no_path_leaks",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_actual_post_get_wire_accounting_and_baseline",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_baseline_unavailable_is_not_an_empty_set_or_automatic_pass[asset_drift]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_baseline_unavailable_is_not_an_empty_set_or_automatic_pass[missing_node]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_baseline_unavailable_is_not_an_empty_set_or_automatic_pass[missing_state]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_delivery_defects_fail_at_the_real_http_seam[changed_result]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_delivery_defects_fail_at_the_real_http_seam[dropped_cost]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_delivery_defects_fail_at_the_real_http_seam[get_redispatch]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_guard_failure_after_case_cleanup_prevents_aggregate_pass",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_guard_failure_survives_adapter_catch_and_stops_all_later_cases[missing_mock-mock_transport_missing]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_guard_failure_survives_adapter_catch_and_stops_all_later_cases[network-network_denied]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_guard_failure_survives_adapter_catch_and_stops_all_later_cases[swallowed_assertion-deliberate_guard_failure]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_guard_failure_survives_adapter_catch_and_stops_all_later_cases[wire-wire_mismatch]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_late_swallowed_guard_failure_fails_its_case_and_stops[1-after_case]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_late_swallowed_guard_failure_fails_its_case_and_stops[1-client_exit]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_late_swallowed_guard_failure_fails_its_case_and_stops[1-get]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_late_swallowed_guard_failure_fails_its_case_and_stops[4-after_case]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_late_swallowed_guard_failure_fails_its_case_and_stops[4-client_exit]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_late_swallowed_guard_failure_fails_its_case_and_stops[4-get]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_no_execution_options_or_credential_inheritance",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_parent_rejects_inconsistent_child_success[baseline]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_parent_rejects_inconsistent_child_success[case]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_parent_rejects_inconsistent_child_success[count]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_parent_rejects_inconsistent_child_success[guard]",
+    "--deselect",
+    "tests/test_saved_source_real_rehearsal.py::test_rebound_reference_does_not_control_scripted_execution",
+]
+coverage_source = "."
+seconds_per_test = 120
+adds_timeout_plugin = true

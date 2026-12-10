@@ -1,0 +1,34 @@
+# EvoScientist/EvoScientist's job "pytest (ubuntu-latest, 3.12)", replayed with
+# no network by Slice 5's harness (D-043). The job runs `uv sync --dev --extra
+# all-channels`, here with `--frozen`, then `uv run pytest -v -n 4 --dist
+# worksteal`: pytest-xdist is in the lock of 22 of its 53 red heads, so its
+# options are left out. Its pyproject's timeout of 60 s gives way to the
+# harness's 120; pytest-timeout is in the lock of every red head.
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+# D-024's rule deselected 2 tests, each of which failed in at least one of six
+# suite runs, two at each of three base commits, so whatever a pull request
+# changes (notes/pilot-search/EvoScientist-feasibility.json): they are
+# --deselect options of pytest, fixed before the first record (D-043). The
+# coverage at M measures all of the repository's Python, with coverage_source
+# ".", and not its package alone, EvoScientist, which the paired evaluation's
+# copy keeps (D-043, D-047). No floor configuration: the default patterns alone
+# (D-043).
+project = "EvoScientist"
+repository = "EvoScientist/EvoScientist"
+base_branch = "main"
+job = "pytest (ubuntu-latest, 3.12)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--python", "/usr/bin/python3.12", "--dev", "--extra", "all-channels"],
+]
+pytest = [
+    "--deselect",
+    "tests/test_agent_shell.py::test_agent_gitconfig_overrides_the_shipped_settings",
+    "--deselect",
+    "tests/test_agent_shell.py::test_system_git_config_resolves",
+]
+coverage_source = "."
+seconds_per_test = 120
+adds_timeout_plugin = false
