@@ -3,7 +3,7 @@ import sys
 import sysconfig
 import xml.etree.ElementTree as ET
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any, cast
 
@@ -548,6 +548,104 @@ def test_the_coverage_at_m_runs_under_ctrace_and_keeps_the_failures_at_m(
         "test.test_shop::test_core": "passed",
     }
     assert result.failed == ("test/test_shop.py::test_fails_at_m",)
+
+
+# Slice 5 (D-043): a pilot whose coverage_source is ".", so that the coverage at
+# M measures all of the repository's Python, its tests among it, and not its
+# package alone. The tests of BESIDE_TESTS also import a module that lies in the
+# work directory beside the worktree, as no pilot's tests do: a run that did not
+# start from the worktree's root would measure it too.
+BESIDE = "def double(amount):\n    return amount * 2\n"
+BESIDE_PYPROJECT = '[tool.pytest.ini_options]\npythonpath = [".", "../beside"]\n'
+BESIDE_TESTS = """\
+from pathlib import Path
+
+from beside_the_worktree import double
+
+from shop import tax
+
+
+def test_tax():
+    assert tax(100) == 21
+
+
+def test_double():
+    assert double(2) == 4
+
+
+def test_runs_from_the_worktrees_root():
+    assert Path.cwd().resolve() == Path(__file__).resolve().parents[1]
+"""
+# The pytest settings, with the coverage settings that genai-prices' and
+# kitaru's pyproject.toml hold: their package alone as the source.
+SOURCE_PYPROJECT = PYPROJECT + '\n[tool.coverage.run]\nsource = ["shop"]\n'
+TAX_TESTS = """\
+from shop import tax
+
+
+def test_tax():
+    assert tax(100) == 21
+"""
+
+
+def coverage_at_m_with_the_source_dot(project: Project) -> Path:
+    """Record the project's coverage at M with the coverage source ".", its
+    JUnit in junit-m.xml; return its coverage file."""
+    coverage_file = project.work / "coverage-m"
+    suite.record_coverage(
+        replace(pilot_with(), coverage_source="."),
+        str(project.worktree),
+        str(project.work),
+        str(coverage_file),
+        str(project.work / "junit-m.xml"),
+    )
+    return coverage_file
+
+
+def files_measured_in(coverage_file: Path) -> set[Path]:
+    data = CoverageData(basename=str(coverage_file))
+    data.read()
+    return {Path(name) for name in data.measured_files()}
+
+
+def test_a_source_of_dot_measures_the_worktrees_python_and_no_others(
+    project: Project,
+) -> None:
+    # Replaying with the repository's Python as the column 2: the suite runs
+    # from the root of M's worktree, so that --cov=. measures that worktree's
+    # Python, the package and the tests, and not the module beside it.
+    beside = project.work / "beside" / "beside_the_worktree.py"
+    beside.parent.mkdir()
+    beside.write_text(BESIDE, encoding="utf-8")
+    project.write(
+        {"pyproject.toml": BESIDE_PYPROJECT, "test/test_shop.py": BESIDE_TESTS}
+    )
+
+    measured = files_measured_in(coverage_at_m_with_the_source_dot(project))
+
+    assert outcomes(project.work / "junit-m.xml") == {
+        "test.test_shop::test_tax": "passed",
+        "test.test_shop::test_double": "passed",
+        "test.test_shop::test_runs_from_the_worktrees_root": "passed",
+    }
+    assert project.worktree / "shop" / "__init__.py" in measured
+    assert project.worktree / "test" / "test_shop.py" in measured
+    assert beside not in measured
+    assert all(path.is_relative_to(project.worktree) for path in measured), measured
+
+
+def test_a_source_of_dot_measures_the_tests_that_the_projects_settings_leave_out(
+    project: Project,
+) -> None:
+    # Replaying with the repository's Python as the column 3: --cov=. takes the
+    # place of the source that the project's own coverage settings give, its
+    # package alone, so that its tests' files are measured too.
+    project.write({"pyproject.toml": SOURCE_PYPROJECT, "test/test_shop.py": TAX_TESTS})
+
+    measured = files_measured_in(coverage_at_m_with_the_source_dot(project))
+
+    assert project.worktree / "shop" / "__init__.py" in measured
+    assert project.worktree / "test" / "test_shop.py" in measured
 
 
 # Each kind of run, on the sandbox's tests.
