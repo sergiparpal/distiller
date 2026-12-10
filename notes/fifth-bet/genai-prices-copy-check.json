@@ -1,0 +1,157 @@
+{
+ "project": "genai-prices",
+ "package": "packages/python/genai_prices",
+ "deselected": 0,
+ "ms": [
+  {
+   "pull_request": 307,
+   "run_id": "22911933823",
+   "head": "5965ef17a4614302e5fe7915ad676cc4d85258c6",
+   "base": "51a5b277dd05ec3f3bb606667636c64d95b35d59",
+   "m": "51a5b277dd05ec3f3bb606667636c64d95b35d59",
+   "recordings": {
+    "A1": {
+     "source": "genai_prices",
+     "build": 0,
+     "build_seconds": 3,
+     "exit_code": 1,
+     "seconds": 1,
+     "failed": []
+    },
+    "B": {
+     "source": ".",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 1,
+     "seconds": 1,
+     "failed": []
+    },
+    "A2": {
+     "source": "genai_prices",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 1,
+     "seconds": 1,
+     "failed": []
+    }
+   },
+   "failed": {
+    "A1": true,
+    "B": true,
+    "A2": true
+   },
+   "verdict": "not checked: A1 and A2 failed"
+  },
+  {
+   "pull_request": 1036,
+   "run_id": "47739197486",
+   "head": "4bce1f3048bf2369c7a58057ee1ba6fa9834bec0",
+   "base": "f0bee55443a5000d1813bb680b0663eed82f94ab",
+   "m": "1f837bcd5a6b5f72ce709ec2846922c7007e96a1",
+   "recordings": {
+    "A1": {
+     "source": "genai_prices",
+     "build": 0,
+     "build_seconds": 3,
+     "exit_code": 0,
+     "seconds": 312,
+     "failed": []
+    },
+    "B": {
+     "source": ".",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 1,
+     "seconds": 317,
+     "failed": []
+    },
+    "A2": {
+     "source": "genai_prices",
+     "build": 0,
+     "build_seconds": 2,
+     "exit_code": 0,
+     "seconds": 263,
+     "failed": []
+    }
+   },
+   "failed": {
+    "A1": false,
+    "B": false,
+    "A2": false
+   },
+   "purged_files": 138,
+   "terms": {
+    "A1": {
+     "measured_files": 11,
+     "tests_with_row": 2773,
+     "columns": 9,
+     "import_only": 2
+    },
+    "A2": {
+     "measured_files": 11,
+     "tests_with_row": 2773,
+     "columns": 9,
+     "import_only": 2
+    },
+    "copy": {
+     "measured_files": 149,
+     "tests_with_row": 2773,
+     "columns": 9,
+     "import_only": 2
+    }
+   },
+   "between": {
+    "copy and A1": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "copy and A2": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "A2 and A1": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    }
+   },
+   "apart": {
+    "tests": 0,
+    "test_examples": [],
+    "columns": 0,
+    "column_examples": [],
+    "import_only": 0,
+    "import_only_examples": []
+   },
+   "tool": {
+    "records": {
+     "A1": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"4bce1f3048bf2369c7a58057ee1ba6fa9834bec0\",\"junit_sha256\":\"a49ab796b27f70b0fa5d65026171858121ff1e5bc8c4834f3b1f3a6a1c80985f\",\"pr\":1036,\"verdict\":\"green\",\"merge_base\":\"1f837bcd5a6b5f72ce709ec2846922c7007e96a1\",\"coverage_commit\":\"1f837bcd5a6b5f72ce709ec2846922c7007e96a1\",\"selected_ms\":0,\"full_ms\":289998,\"tests\":2773,\"unmeasured\":0,\"tests_with_row\":2773,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"README.md\",\"packages/go/internal/data/prices.json\",\"packages/js/src/data.ts\",\"packages/rust/data/prices.json\",\"prices/new_data/v2/data.json\",\"prices/new_data/v2/data_slim.json\",\"prices/providers/lunomi.yml\"],\"import_only\":[\"packages/python/genai_prices/data.py\"]}\n"
+     },
+     "A2": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"4bce1f3048bf2369c7a58057ee1ba6fa9834bec0\",\"junit_sha256\":\"a49ab796b27f70b0fa5d65026171858121ff1e5bc8c4834f3b1f3a6a1c80985f\",\"pr\":1036,\"verdict\":\"green\",\"merge_base\":\"1f837bcd5a6b5f72ce709ec2846922c7007e96a1\",\"coverage_commit\":\"1f837bcd5a6b5f72ce709ec2846922c7007e96a1\",\"selected_ms\":0,\"full_ms\":289998,\"tests\":2773,\"unmeasured\":0,\"tests_with_row\":2773,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"README.md\",\"packages/go/internal/data/prices.json\",\"packages/js/src/data.ts\",\"packages/rust/data/prices.json\",\"prices/new_data/v2/data.json\",\"prices/new_data/v2/data_slim.json\",\"prices/providers/lunomi.yml\"],\"import_only\":[\"packages/python/genai_prices/data.py\"]}\n"
+     },
+     "copy": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"4bce1f3048bf2369c7a58057ee1ba6fa9834bec0\",\"junit_sha256\":\"a49ab796b27f70b0fa5d65026171858121ff1e5bc8c4834f3b1f3a6a1c80985f\",\"pr\":1036,\"verdict\":\"green\",\"merge_base\":\"1f837bcd5a6b5f72ce709ec2846922c7007e96a1\",\"coverage_commit\":\"1f837bcd5a6b5f72ce709ec2846922c7007e96a1\",\"selected_ms\":0,\"full_ms\":289998,\"tests\":2773,\"unmeasured\":0,\"tests_with_row\":2773,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"README.md\",\"packages/go/internal/data/prices.json\",\"packages/js/src/data.ts\",\"packages/rust/data/prices.json\",\"prices/new_data/v2/data.json\",\"prices/new_data/v2/data_slim.json\",\"prices/providers/lunomi.yml\"],\"import_only\":[\"packages/python/genai_prices/data.py\"]}\n"
+     }
+    },
+    "copy_apart": false
+   },
+   "verdict": "holds"
+  }
+ ]
+}

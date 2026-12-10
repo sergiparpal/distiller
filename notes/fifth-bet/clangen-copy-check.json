@@ -1,0 +1,274 @@
+{
+ "project": "clangen",
+ "package": "scripts",
+ "deselected": 4,
+ "ms": [
+  {
+   "pull_request": 4793,
+   "run_id": "30680451680",
+   "head": "bdfbce20c66d9f91f97c6083d2005b54967f9632",
+   "base": "1a3824301912491bcc375d6eb3404b1fff2eb51f",
+   "m": "1a3824301912491bcc375d6eb3404b1fff2eb51f",
+   "recordings": {
+    "A1": {
+     "source": "scripts",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 1,
+     "seconds": 20,
+     "failed": [
+      "tests/test_events.py::TestEvents::test_bulk_skip"
+     ]
+    },
+    "B": {
+     "source": ".",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 43,
+     "failed": []
+    },
+    "A2": {
+     "source": "scripts",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 46,
+     "failed": []
+    }
+   },
+   "failed": {
+    "A1": false,
+    "B": false,
+    "A2": false
+   },
+   "purged_files": 23,
+   "terms": {
+    "A1": {
+     "measured_files": 108,
+     "tests_with_row": 126,
+     "columns": 63,
+     "import_only": 31
+    },
+    "A2": {
+     "measured_files": 108,
+     "tests_with_row": 126,
+     "columns": 65,
+     "import_only": 29
+    },
+    "copy": {
+     "measured_files": 117,
+     "tests_with_row": 126,
+     "columns": 65,
+     "import_only": 29
+    }
+   },
+   "between": {
+    "copy and A1": {
+     "tests": 2,
+     "test_examples": [
+      "tests/test_events.py::TestEvents::test_bulk_skip",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_status_assignment"
+     ],
+     "columns": 2,
+     "column_examples": [
+      "scripts/events_module/future/future_event.py",
+      "scripts/events_module/future/prep_and_trigger.py"
+     ],
+     "import_only": 2,
+     "import_only_examples": [
+      "scripts/events_module/future/future_event.py",
+      "scripts/events_module/future/prep_and_trigger.py"
+     ]
+    },
+    "copy and A2": {
+     "tests": 2,
+     "test_examples": [
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_age_assignment",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_backstory_assignment"
+     ],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "A2 and A1": {
+     "tests": 4,
+     "test_examples": [
+      "tests/test_events.py::TestEvents::test_bulk_skip",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_age_assignment",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_backstory_assignment",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_status_assignment"
+     ],
+     "columns": 2,
+     "column_examples": [
+      "scripts/events_module/future/future_event.py",
+      "scripts/events_module/future/prep_and_trigger.py"
+     ],
+     "import_only": 2,
+     "import_only_examples": [
+      "scripts/events_module/future/future_event.py",
+      "scripts/events_module/future/prep_and_trigger.py"
+     ]
+    }
+   },
+   "apart": {
+    "tests": 0,
+    "test_examples": [],
+    "columns": 0,
+    "column_examples": [],
+    "import_only": 0,
+    "import_only_examples": []
+   },
+   "tool": {
+    "records": {
+     "A1": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"bdfbce20c66d9f91f97c6083d2005b54967f9632\",\"junit_sha256\":\"48187e3e6e3c84274692689d13d2080dad19288177ea0489c3ff5831c7e3e2c1\",\"pr\":4793,\"verdict\":\"caught\",\"merge_base\":\"1a3824301912491bcc375d6eb3404b1fff2eb51f\",\"coverage_commit\":\"1a3824301912491bcc375d6eb3404b1fff2eb51f\",\"selected_ms\":15043,\"full_ms\":16814,\"tests\":130,\"unmeasured\":4,\"tests_with_row\":126,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"resources/game_config.toml\",\"resources/lang/en/conditions/pregnancy.en.json\",\"resources/lang/en/conditions/pregnancy.json\",\"resources/lang/en/events/relationship_events/breakup_mates.json\",\"scripts/ui/windows/relationship_log.py\",\"tests/test_pronouns.py\"],\"import_only\":[]}\n"
+     },
+     "A2": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"bdfbce20c66d9f91f97c6083d2005b54967f9632\",\"junit_sha256\":\"48187e3e6e3c84274692689d13d2080dad19288177ea0489c3ff5831c7e3e2c1\",\"pr\":4793,\"verdict\":\"caught\",\"merge_base\":\"1a3824301912491bcc375d6eb3404b1fff2eb51f\",\"coverage_commit\":\"1a3824301912491bcc375d6eb3404b1fff2eb51f\",\"selected_ms\":15043,\"full_ms\":16814,\"tests\":130,\"unmeasured\":4,\"tests_with_row\":126,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"resources/game_config.toml\",\"resources/lang/en/conditions/pregnancy.en.json\",\"resources/lang/en/conditions/pregnancy.json\",\"resources/lang/en/events/relationship_events/breakup_mates.json\",\"scripts/ui/windows/relationship_log.py\",\"tests/test_pronouns.py\"],\"import_only\":[]}\n"
+     },
+     "copy": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"bdfbce20c66d9f91f97c6083d2005b54967f9632\",\"junit_sha256\":\"48187e3e6e3c84274692689d13d2080dad19288177ea0489c3ff5831c7e3e2c1\",\"pr\":4793,\"verdict\":\"caught\",\"merge_base\":\"1a3824301912491bcc375d6eb3404b1fff2eb51f\",\"coverage_commit\":\"1a3824301912491bcc375d6eb3404b1fff2eb51f\",\"selected_ms\":15043,\"full_ms\":16814,\"tests\":130,\"unmeasured\":4,\"tests_with_row\":126,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"resources/game_config.toml\",\"resources/lang/en/conditions/pregnancy.en.json\",\"resources/lang/en/conditions/pregnancy.json\",\"resources/lang/en/events/relationship_events/breakup_mates.json\",\"scripts/ui/windows/relationship_log.py\",\"tests/test_pronouns.py\"],\"import_only\":[]}\n"
+     }
+    },
+    "copy_apart": false
+   },
+   "verdict": "holds"
+  },
+  {
+   "pull_request": 6473,
+   "run_id": "46212251142",
+   "head": "6c052ee4419f841c46302618ca7d18a0fdc7499e",
+   "base": "60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4",
+   "m": "60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4",
+   "recordings": {
+    "A1": {
+     "source": "scripts",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 20,
+     "failed": []
+    },
+    "B": {
+     "source": ".",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 19,
+     "failed": []
+    },
+    "A2": {
+     "source": "scripts",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 19,
+     "failed": []
+    }
+   },
+   "failed": {
+    "A1": false,
+    "B": false,
+    "A2": false
+   },
+   "purged_files": 26,
+   "terms": {
+    "A1": {
+     "measured_files": 141,
+     "tests_with_row": 173,
+     "columns": 76,
+     "import_only": 48
+    },
+    "A2": {
+     "measured_files": 141,
+     "tests_with_row": 173,
+     "columns": 76,
+     "import_only": 48
+    },
+    "copy": {
+     "measured_files": 150,
+     "tests_with_row": 173,
+     "columns": 76,
+     "import_only": 48
+    }
+   },
+   "between": {
+    "copy and A1": {
+     "tests": 5,
+     "test_examples": [
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_age_assignment",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_litter_creation",
+      "tests/test_patrols.py::TestInvolvedCats::test_new_cat_found",
+      "tests/test_patrols.py::TestOutcomeExecution::test_random_herb_supply_change",
+      "tests/test_relation_events.py::CanHaveKits::test_cat_not_working_pregnancy"
+     ],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "copy and A2": {
+     "tests": 4,
+     "test_examples": [
+      "tests/test_conditions.py::TestTemporaryCondition::test_state_change",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_backstory_assignment",
+      "tests/test_patrols.py::TestInvolvedCats::test_new_cat_found",
+      "tests/test_relation_events.py::CanHaveKits::test_cat_not_working_pregnancy"
+     ],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "A2 and A1": {
+     "tests": 5,
+     "test_examples": [
+      "tests/test_conditions.py::TestTemporaryCondition::test_state_change",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_age_assignment",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_backstory_assignment",
+      "tests/test_new_cat_creation.py::TestNewCatCreation::test_litter_creation",
+      "tests/test_patrols.py::TestOutcomeExecution::test_random_herb_supply_change"
+     ],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    }
+   },
+   "apart": {
+    "tests": 2,
+    "test_examples": [
+     "tests/test_patrols.py::TestInvolvedCats::test_new_cat_found",
+     "tests/test_relation_events.py::CanHaveKits::test_cat_not_working_pregnancy"
+    ],
+    "columns": 0,
+    "column_examples": [],
+    "import_only": 0,
+    "import_only_examples": []
+   },
+   "tool": {
+    "records": {
+     "A1": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"6c052ee4419f841c46302618ca7d18a0fdc7499e\",\"junit_sha256\":\"27a27037ad9bcaccbe72be43fff3e2734a99d4b4b8974ec8d0116d2128e71b41\",\"pr\":6473,\"verdict\":\"green\",\"merge_base\":\"60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4\",\"coverage_commit\":\"60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4\",\"selected_ms\":4,\"full_ms\":17008,\"tests\":177,\"unmeasured\":4,\"tests_with_row\":173,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"resources/images/patrol_art/backgrounds/bch_ship.png\",\"resources/images/patrol_art/cat_sprites/dst_hunt_heat_ApAp.png\",\"resources/images/patrol_art/cat_sprites/fst_train_branchfall_Rg.png\",\"resources/images/patrol_art/cat_sprites/gen_LB_snowpatrol_ApAp.png\",\"resources/images/patrol_art/cat_sprites/gen_ambush_WrRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dog_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dogscent_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dogscent_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_flashflood_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_otherclan_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_roguerunaway_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_smalldog_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_twocathostile_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_eek_Wr2.PNG\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_snow_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_snow_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_fail_Ap.PNG\",\"resources/images/patrol_art/cat_sprites/gen_hunt_funrun_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApAp.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApLn.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApWr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_WrAp.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_WrWr.png\",\"resources/images/patrol_art/cat_sprites/gen_scared_Rg.png\",\"resources/images/patrol_art/cat_sprites/mtn_train_LB_snowcrunching_WrAp.png\",\"resources/images/patrol_art/cat_sprites/pln_hunt_gonetwolegtrap1_snow_Ap.png\",\"resources/lang/en/patrols/beach/border/any.json\",\"resources/lang/en/patrols/beach/border/greenleaf.json\",\"resources/lang/en/patrols/beach/border/leaf-fall.json\",\"resources/lang/en/patrols/beach/border/newleaf.json\",\"resources/lang/en/patrols/beach/hunting/any.json\",\"resources/lang/en/patrols/beach/hunting/newleaf.json\",\"resources/lang/en/patrols/desert/border/any.json\",\"resources/lang/en/patrols/forest/border/any.json\",\"resources/lang/en/patrols/forest/border/greenleaf.json\",\"resources/lang/en/patrols/forest/border/leaf-fall.json\",\"resources/lang/en/patrols/general/border.json\",\"resources/lang/en/patrols/mountainous/border/any.json\",\"resources/lang/en/patrols/mountainous/border/greenleaf.json\",\"resources/lang/en/patrols/mountainous/border/leaf-fall.json\",\"resources/lang/en/patrols/plains/border/any.json\",\"resources/lang/en/patrols/plains/border/greenleaf.json\",\"resources/lang/en/patrols/plains/border/leaf-bare.json\",\"resources/lang/en/patrols/plains/border/leaf-fall.json\",\"resources/lang/en/patrols/plains/border/newleaf.json\",\"resources/lang/en/patrols/wetlands/border/any.json\"],\"import_only\":[]}\n"
+     },
+     "A2": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"6c052ee4419f841c46302618ca7d18a0fdc7499e\",\"junit_sha256\":\"27a27037ad9bcaccbe72be43fff3e2734a99d4b4b8974ec8d0116d2128e71b41\",\"pr\":6473,\"verdict\":\"green\",\"merge_base\":\"60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4\",\"coverage_commit\":\"60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4\",\"selected_ms\":4,\"full_ms\":17008,\"tests\":177,\"unmeasured\":4,\"tests_with_row\":173,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"resources/images/patrol_art/backgrounds/bch_ship.png\",\"resources/images/patrol_art/cat_sprites/dst_hunt_heat_ApAp.png\",\"resources/images/patrol_art/cat_sprites/fst_train_branchfall_Rg.png\",\"resources/images/patrol_art/cat_sprites/gen_LB_snowpatrol_ApAp.png\",\"resources/images/patrol_art/cat_sprites/gen_ambush_WrRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dog_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dogscent_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dogscent_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_flashflood_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_otherclan_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_roguerunaway_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_smalldog_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_twocathostile_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_eek_Wr2.PNG\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_snow_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_snow_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_fail_Ap.PNG\",\"resources/images/patrol_art/cat_sprites/gen_hunt_funrun_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApAp.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApLn.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApWr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_WrAp.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_WrWr.png\",\"resources/images/patrol_art/cat_sprites/gen_scared_Rg.png\",\"resources/images/patrol_art/cat_sprites/mtn_train_LB_snowcrunching_WrAp.png\",\"resources/images/patrol_art/cat_sprites/pln_hunt_gonetwolegtrap1_snow_Ap.png\",\"resources/lang/en/patrols/beach/border/any.json\",\"resources/lang/en/patrols/beach/border/greenleaf.json\",\"resources/lang/en/patrols/beach/border/leaf-fall.json\",\"resources/lang/en/patrols/beach/border/newleaf.json\",\"resources/lang/en/patrols/beach/hunting/any.json\",\"resources/lang/en/patrols/beach/hunting/newleaf.json\",\"resources/lang/en/patrols/desert/border/any.json\",\"resources/lang/en/patrols/forest/border/any.json\",\"resources/lang/en/patrols/forest/border/greenleaf.json\",\"resources/lang/en/patrols/forest/border/leaf-fall.json\",\"resources/lang/en/patrols/general/border.json\",\"resources/lang/en/patrols/mountainous/border/any.json\",\"resources/lang/en/patrols/mountainous/border/greenleaf.json\",\"resources/lang/en/patrols/mountainous/border/leaf-fall.json\",\"resources/lang/en/patrols/plains/border/any.json\",\"resources/lang/en/patrols/plains/border/greenleaf.json\",\"resources/lang/en/patrols/plains/border/leaf-bare.json\",\"resources/lang/en/patrols/plains/border/leaf-fall.json\",\"resources/lang/en/patrols/plains/border/newleaf.json\",\"resources/lang/en/patrols/wetlands/border/any.json\"],\"import_only\":[]}\n"
+     },
+     "copy": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"6c052ee4419f841c46302618ca7d18a0fdc7499e\",\"junit_sha256\":\"27a27037ad9bcaccbe72be43fff3e2734a99d4b4b8974ec8d0116d2128e71b41\",\"pr\":6473,\"verdict\":\"green\",\"merge_base\":\"60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4\",\"coverage_commit\":\"60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4\",\"selected_ms\":4,\"full_ms\":17008,\"tests\":177,\"unmeasured\":4,\"tests_with_row\":173,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"resources/images/patrol_art/backgrounds/bch_ship.png\",\"resources/images/patrol_art/cat_sprites/dst_hunt_heat_ApAp.png\",\"resources/images/patrol_art/cat_sprites/fst_train_branchfall_Rg.png\",\"resources/images/patrol_art/cat_sprites/gen_LB_snowpatrol_ApAp.png\",\"resources/images/patrol_art/cat_sprites/gen_ambush_WrRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dog_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dogscent_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_dogscent_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_flashflood_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_otherclan_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_roguerunaway_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_smalldog_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_bord_twocathostile_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_eek_Wr2.PNG\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_snow_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_burrow_snow_Wr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_fail_Ap.PNG\",\"resources/images/patrol_art/cat_sprites/gen_hunt_funrun_RgRg.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_Ap.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApAp.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApLn.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_ApWr.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_WrAp.png\",\"resources/images/patrol_art/cat_sprites/gen_hunt_heat_WrWr.png\",\"resources/images/patrol_art/cat_sprites/gen_scared_Rg.png\",\"resources/images/patrol_art/cat_sprites/mtn_train_LB_snowcrunching_WrAp.png\",\"resources/images/patrol_art/cat_sprites/pln_hunt_gonetwolegtrap1_snow_Ap.png\",\"resources/lang/en/patrols/beach/border/any.json\",\"resources/lang/en/patrols/beach/border/greenleaf.json\",\"resources/lang/en/patrols/beach/border/leaf-fall.json\",\"resources/lang/en/patrols/beach/border/newleaf.json\",\"resources/lang/en/patrols/beach/hunting/any.json\",\"resources/lang/en/patrols/beach/hunting/newleaf.json\",\"resources/lang/en/patrols/desert/border/any.json\",\"resources/lang/en/patrols/forest/border/any.json\",\"resources/lang/en/patrols/forest/border/greenleaf.json\",\"resources/lang/en/patrols/forest/border/leaf-fall.json\",\"resources/lang/en/patrols/general/border.json\",\"resources/lang/en/patrols/mountainous/border/any.json\",\"resources/lang/en/patrols/mountainous/border/greenleaf.json\",\"resources/lang/en/patrols/mountainous/border/leaf-fall.json\",\"resources/lang/en/patrols/plains/border/any.json\",\"resources/lang/en/patrols/plains/border/greenleaf.json\",\"resources/lang/en/patrols/plains/border/leaf-bare.json\",\"resources/lang/en/patrols/plains/border/leaf-fall.json\",\"resources/lang/en/patrols/plains/border/newleaf.json\",\"resources/lang/en/patrols/wetlands/border/any.json\"],\"import_only\":[]}\n"
+     }
+    },
+    "copy_apart": false
+   },
+   "verdict": "does not hold"
+  }
+ ]
+}

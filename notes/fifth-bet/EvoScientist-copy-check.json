@@ -1,0 +1,267 @@
+{
+ "project": "EvoScientist",
+ "package": "EvoScientist",
+ "deselected": 2,
+ "ms": [
+  {
+   "pull_request": 271,
+   "run_id": "27200844631",
+   "head": "c0274a14c3e4e3c57bce7b14a08ab3d5f1920fb5",
+   "base": "4b6a969df2387e69ce67f68443a2ec3a44568171",
+   "m": "8bb1d6c0e3a11af9203c2b7d4dfc42a66b975210",
+   "recordings": {
+    "A1": {
+     "source": "EvoScientist",
+     "build": 0,
+     "build_seconds": 3,
+     "exit_code": 0,
+     "seconds": 59,
+     "failed": []
+    },
+    "B": {
+     "source": ".",
+     "build": 0,
+     "build_seconds": 2,
+     "exit_code": 0,
+     "seconds": 58,
+     "failed": []
+    },
+    "A2": {
+     "source": "EvoScientist",
+     "build": 0,
+     "build_seconds": 2,
+     "exit_code": 0,
+     "seconds": 53,
+     "failed": []
+    }
+   },
+   "failed": {
+    "A1": false,
+    "B": false,
+    "A2": false
+   },
+   "purged_files": 97,
+   "terms": {
+    "A1": {
+     "measured_files": 199,
+     "tests_with_row": 2244,
+     "columns": 132,
+     "import_only": 41
+    },
+    "A2": {
+     "measured_files": 199,
+     "tests_with_row": 2244,
+     "columns": 132,
+     "import_only": 41
+    },
+    "copy": {
+     "measured_files": 296,
+     "tests_with_row": 2244,
+     "columns": 132,
+     "import_only": 41
+    }
+   },
+   "between": {
+    "copy and A1": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "copy and A2": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "A2 and A1": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    }
+   },
+   "apart": {
+    "tests": 0,
+    "test_examples": [],
+    "columns": 0,
+    "column_examples": [],
+    "import_only": 0,
+    "import_only_examples": []
+   },
+   "tool": {
+    "records": {
+     "A1": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"c0274a14c3e4e3c57bce7b14a08ab3d5f1920fb5\",\"junit_sha256\":\"8cbaa7bbc55c46f04a6084e2be05f7dd938960b1b8169228cd9e585867fc93d3\",\"pr\":271,\"verdict\":\"green\",\"merge_base\":\"8bb1d6c0e3a11af9203c2b7d4dfc42a66b975210\",\"coverage_commit\":\"8bb1d6c0e3a11af9203c2b7d4dfc42a66b975210\",\"selected_ms\":9751,\"full_ms\":38642,\"tests\":2330,\"unmeasured\":86,\"tests_with_row\":2244,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\".github/workflows/test.yml\",\"tests/test_backends.py\",\"tests/test_background.py\",\"tests/test_background_middleware.py\",\"tests/test_file_mentions.py\",\"tests/test_mcp_client.py\",\"tests/test_sessions.py\"],\"import_only\":[]}\n"
+     },
+     "A2": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"c0274a14c3e4e3c57bce7b14a08ab3d5f1920fb5\",\"junit_sha256\":\"8cbaa7bbc55c46f04a6084e2be05f7dd938960b1b8169228cd9e585867fc93d3\",\"pr\":271,\"verdict\":\"green\",\"merge_base\":\"8bb1d6c0e3a11af9203c2b7d4dfc42a66b975210\",\"coverage_commit\":\"8bb1d6c0e3a11af9203c2b7d4dfc42a66b975210\",\"selected_ms\":9751,\"full_ms\":38642,\"tests\":2330,\"unmeasured\":86,\"tests_with_row\":2244,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\".github/workflows/test.yml\",\"tests/test_backends.py\",\"tests/test_background.py\",\"tests/test_background_middleware.py\",\"tests/test_file_mentions.py\",\"tests/test_mcp_client.py\",\"tests/test_sessions.py\"],\"import_only\":[]}\n"
+     },
+     "copy": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"c0274a14c3e4e3c57bce7b14a08ab3d5f1920fb5\",\"junit_sha256\":\"8cbaa7bbc55c46f04a6084e2be05f7dd938960b1b8169228cd9e585867fc93d3\",\"pr\":271,\"verdict\":\"green\",\"merge_base\":\"8bb1d6c0e3a11af9203c2b7d4dfc42a66b975210\",\"coverage_commit\":\"8bb1d6c0e3a11af9203c2b7d4dfc42a66b975210\",\"selected_ms\":9751,\"full_ms\":38642,\"tests\":2330,\"unmeasured\":86,\"tests_with_row\":2244,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\".github/workflows/test.yml\",\"tests/test_backends.py\",\"tests/test_background.py\",\"tests/test_background_middleware.py\",\"tests/test_file_mentions.py\",\"tests/test_mcp_client.py\",\"tests/test_sessions.py\"],\"import_only\":[]}\n"
+     }
+    },
+    "copy_apart": false
+   },
+   "verdict": "holds"
+  },
+  {
+   "pull_request": 872,
+   "run_id": "44784690008",
+   "head": "c243a2b8694de49c464a445c56ee4cefd4ba9fe0",
+   "base": "7ae773e7038930b1706d6e25f475caa3979a997f",
+   "m": "7ae773e7038930b1706d6e25f475caa3979a997f",
+   "recordings": {
+    "A1": {
+     "source": "EvoScientist",
+     "build": 0,
+     "build_seconds": 2,
+     "exit_code": 0,
+     "seconds": 524,
+     "failed": []
+    },
+    "B": {
+     "source": ".",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 489,
+     "failed": []
+    },
+    "A2": {
+     "source": "EvoScientist",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 458,
+     "failed": []
+    }
+   },
+   "failed": {
+    "A1": false,
+    "B": false,
+    "A2": false
+   },
+   "purged_files": 291,
+   "terms": {
+    "A1": {
+     "measured_files": 329,
+     "tests_with_row": 11170,
+     "columns": 269,
+     "import_only": 43
+    },
+    "A2": {
+     "measured_files": 329,
+     "tests_with_row": 11170,
+     "columns": 269,
+     "import_only": 43
+    },
+    "copy": {
+     "measured_files": 620,
+     "tests_with_row": 11170,
+     "columns": 269,
+     "import_only": 43
+    }
+   },
+   "between": {
+    "copy and A1": {
+     "tests": 13,
+     "test_examples": [
+      "tests/test_autoskills_api.py::test_the_finder_ignores_a_cron_run_and_finds_a_manual_one",
+      "tests/test_cli_deploy_json.py::test_a_long_stdin_line_without_newline_is_dropped",
+      "tests/test_declined_close_real_loops.py::test_the_tui_marks_both_sub_agent_commands_when_the_first_is_declined[0.05]",
+      "tests/test_declined_close_real_loops.py::test_the_tui_marks_both_sub_agent_commands_when_the_first_is_declined[0.0]",
+      "tests/test_goal_requests_graph.py::TestCreate::test_a_second_request_replaces_a_parked_review",
+      "tests/test_memory_worker_guardrails.py::test_worker_index_fills_by_time_alone[subagent]",
+      "tests/test_profile_memory_middleware.py::test_sync_subagent_site_does_not_pass_profile_bootstrap",
+      "tests/test_provider_keys.py::TestTimeouts::test_google_timeout_is_in_milliseconds",
+      "tests/test_schedule_command.py::test_add_parses_quoted_cron_and_prompt",
+      "tests/test_tool_selector_middleware.py::test_forced_tool_choice_rejection_in_error_body_switches_to_auto"
+     ],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "copy and A2": {
+     "tests": 10,
+     "test_examples": [
+      "tests/test_autoskills_api.py::test_the_finder_ignores_a_cron_run_and_finds_a_manual_one",
+      "tests/test_discord_channel.py::TestDiscordChannel::test_start_raises_without_token_or_library",
+      "tests/test_goal_requests_graph.py::TestCreate::test_a_second_request_replaces_a_parked_review",
+      "tests/test_model_fallback.py::test_fallback_construction_error_keeps_original_exception[async]",
+      "tests/test_models_routed_key.py::test_explicit_key_used_without_env",
+      "tests/test_proactive_mode_middleware.py::test_compiled_deep_agent_calls_the_model_without_tools_on_a_proactive_run",
+      "tests/test_schedule_command.py::test_run_with_matching_prefix_fires_matched_prompt",
+      "tests/test_tool_selector_middleware.py::test_deepseek_selector_uses_copy_settings[deepseek]",
+      "tests/test_tool_selector_middleware.py::test_forced_tool_choice_rejection_in_error_body_switches_to_auto",
+      "tests/test_tui_skill_pin.py::test_commands_typos_and_case_go_to_the_command_handler"
+     ],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "A2 and A1": {
+     "tests": 15,
+     "test_examples": [
+      "tests/test_cli_deploy_json.py::test_a_long_stdin_line_without_newline_is_dropped",
+      "tests/test_declined_close_real_loops.py::test_the_tui_marks_both_sub_agent_commands_when_the_first_is_declined[0.05]",
+      "tests/test_declined_close_real_loops.py::test_the_tui_marks_both_sub_agent_commands_when_the_first_is_declined[0.0]",
+      "tests/test_discord_channel.py::TestDiscordChannel::test_start_raises_without_token_or_library",
+      "tests/test_memory_worker_guardrails.py::test_worker_index_fills_by_time_alone[subagent]",
+      "tests/test_model_fallback.py::test_fallback_construction_error_keeps_original_exception[async]",
+      "tests/test_models_routed_key.py::test_explicit_key_used_without_env",
+      "tests/test_proactive_mode_middleware.py::test_compiled_deep_agent_calls_the_model_without_tools_on_a_proactive_run",
+      "tests/test_profile_memory_middleware.py::test_sync_subagent_site_does_not_pass_profile_bootstrap",
+      "tests/test_provider_keys.py::TestTimeouts::test_google_timeout_is_in_milliseconds"
+     ],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    }
+   },
+   "apart": {
+    "tests": 4,
+    "test_examples": [
+     "tests/test_autoskills_api.py::test_the_finder_ignores_a_cron_run_and_finds_a_manual_one",
+     "tests/test_goal_requests_graph.py::TestCreate::test_a_second_request_replaces_a_parked_review",
+     "tests/test_tool_selector_middleware.py::test_forced_tool_choice_rejection_in_error_body_switches_to_auto",
+     "tests/test_tui_skill_pin.py::test_commands_typos_and_case_go_to_the_command_handler"
+    ],
+    "columns": 0,
+    "column_examples": [],
+    "import_only": 0,
+    "import_only_examples": []
+   },
+   "tool": {
+    "records": {
+     "A1": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"c243a2b8694de49c464a445c56ee4cefd4ba9fe0\",\"junit_sha256\":\"71751b531217b43ed3e527bc308f5d20b888d41358436f8981a69688bd92a768\",\"pr\":872,\"verdict\":\"green\",\"merge_base\":\"7ae773e7038930b1706d6e25f475caa3979a997f\",\"coverage_commit\":\"7ae773e7038930b1706d6e25f475caa3979a997f\",\"selected_ms\":262769,\"full_ms\":461558,\"tests\":11221,\"unmeasured\":51,\"tests_with_row\":11170,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"tests/test_backends.py\"],\"import_only\":[]}\n"
+     },
+     "A2": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"c243a2b8694de49c464a445c56ee4cefd4ba9fe0\",\"junit_sha256\":\"71751b531217b43ed3e527bc308f5d20b888d41358436f8981a69688bd92a768\",\"pr\":872,\"verdict\":\"green\",\"merge_base\":\"7ae773e7038930b1706d6e25f475caa3979a997f\",\"coverage_commit\":\"7ae773e7038930b1706d6e25f475caa3979a997f\",\"selected_ms\":262769,\"full_ms\":461558,\"tests\":11221,\"unmeasured\":51,\"tests_with_row\":11170,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"tests/test_backends.py\"],\"import_only\":[]}\n"
+     },
+     "copy": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"c243a2b8694de49c464a445c56ee4cefd4ba9fe0\",\"junit_sha256\":\"71751b531217b43ed3e527bc308f5d20b888d41358436f8981a69688bd92a768\",\"pr\":872,\"verdict\":\"green\",\"merge_base\":\"7ae773e7038930b1706d6e25f475caa3979a997f\",\"coverage_commit\":\"7ae773e7038930b1706d6e25f475caa3979a997f\",\"selected_ms\":262769,\"full_ms\":461558,\"tests\":11221,\"unmeasured\":51,\"tests_with_row\":11170,\"tests_with_row_not_in_run\":0,\"floor_matched\":false,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"tests/test_backends.py\"],\"import_only\":[]}\n"
+     }
+    },
+    "copy_apart": false
+   },
+   "verdict": "does not hold"
+  }
+ ]
+}
