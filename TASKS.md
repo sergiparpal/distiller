@@ -26,7 +26,7 @@ Claims not verified yet, and behaviour to check again when a tool is upgraded.
 
 ### To do
 Work agreed and not yet done.
-- **Note 125.** The fifth bet, the one after the Bet after next. On 2026-12-08 the share over D-032's 84 picked it by D-041's map (D-042): with 0 F, a marginal share, it is F, the shadow on a project's own CI, if the user finds such a project; if not, D, a column for test code, since the 84 hold 19 C, 4 or more, with E, the harness's silent rejections (notes 107, 108, 112 and 120), fixed before its first record (`notes/2026-12-06-fifth-bet-options.md`). F needs a project other than the user's own, which only the user can look for; at python-sdk's paces, one appetite of it gives the savings and whether the step runs end to end, and the miss rate takes months (INFERENCE, §3F of that note). D needs pilots whose figures nobody has seen: EvoScientist, and likely a new search whose candidates and criteria are fixed before any candidate's CI is read, which reads GitHub, so it runs by 2026-12-29, the day the agent's `GH_TOKEN` expires (D-026), or with a new token. The bet is written after 2026-12-09, so note 102's check is taken again before it, and its own decisions, such as its pilots, thresholds and appetite, are taken one by one when it comes, as D-031 and D-037 took theirs (D-041). On 2026-12-09 the user said that there is no project for F, so the fifth bet is D. The same day, as the user asked, `notes/2026-12-09-fifth-bet-decisions.md` laid out the twelve decisions that D has to settle, each with its facts and the agent's view: first, which column, since only #5097's 3 of the 19 C are test code, 13 are #12873's, through Python of pydantic-core that the pilot's coverage leaves out, and 3 go through a module that the pull request adds, which no column at M reaches; then what the column does to the tests that it gives a row, unmeasured and always selected today. The same day the user took them, ten one by one, each as the agent's view, the other two following from those (D-043): the repository's Python as the column, `coverage_source = "."`, with each pull request evaluated with the package's column too; EvoScientist and every finalist of a new search by D-024's criteria over the band of 500 to 999 stars that passes D-024's checks, made precise before any CI is read; D-037's three thresholds on the selector with the column, its ceiling of 20% of environments not built among them, which the list had left out; E fixed as the note's views; and 3 weeks. On 2026-12-09 the search over 500 to 999 stars gave one finalist, academic-commercialization-agent, whose job requires its test cells and runs none; the user took it as a candidate pilot from its Linux 3.12 cell and chose two more searches over new candidates, D-024's query as it stands and the band of 250 to 499 stars (D-044); its checks, run again with this machine's Node copied into its environment (D-045), passed D-043's rule. The search at `stars:>=1000` gave no finalist and the one over 250 to 499 stars five, whose checks ran on 2026-12-10: clangen, genai-prices and kitaru passed D-043's rule, and avd and dqx did not, failing 12 and 4 of their 15 builds where their red heads lack `uv.lock` (`notes/2026-12-09-pilot-search-500-999.md`). So the pilots are EvoScientist, academic-commercialization-agent, clangen, genai-prices and kitaru. The same day the user chose that kitaru's and genai-prices' environments get Node, as D-045 gave it, and this machine jq, which the user installed with apt (D-046); their checks ran again, and both pass D-043's rule, kitaru with 2 tests deselected where it had 9, and genai-prices with none where it had 30. On 2026-12-10, as the user approved, the check of the paired evaluation's copy ran by rules committed before it (`notes/2026-12-10-paired-copy-check.md`), at the Ms of each pilot's oldest and newest rows. At the 4 Ms where two recordings with the package's column were alike, the copy of a recording with `.`, cut to the package's files, was alike them, each test's row, the columns and the import-only files, and the tool's records were one line at each of the 7 Ms compared; but at EvoScientist's #872 and clangen's #6473, where the two recordings with the package differed in 15 and 5 tests' rows, the copy gave 4 and 2 tests a row that neither gave. So by those rules the copy does not hold, and D-043's decision 3 takes two replays, by a rule that could not tell the copy from that variation between recordings (INFERENCE). Three Ms were not checked, for causes of the pilots' own, which note 127 logs. Slice 4's 370 kept inputs, evaluated again, gave the replay's records byte for byte. The same day the user chose the copy, the agent's view (D-047). The same day, for note 127, a count with git gave some 228 of the 800 pull requests replayed, 28.6%, among the environments not built under D-043's rules, for causes of the pilots' own that git finds at M (INFERENCE), and the user chose, the agent's view, that the draw keeps out, before it draws, the pull requests whose M has one, as note 120's rule does for the lock file (D-048). On 2026-12-10 note 102's check was taken again, and nothing had changed in what GitHub Actions or GitLab gives its users. The same day the user approved, word for word, the agent's draft of the bet and of Slice 5's seven non-goals, and the agent wrote them into `docs/SPEC.md` (D-038): `## Fifth bet`, after `## Bet after next`, with its appetite of 3 weeks from 2026-12-10 and its outcome on 2026-12-31. Left: Slice 5, whose text the agent writes into the SPEC next, its Terms, examples and tasks, then its cycles, its pilots' configurations, the draw and the replays.
+- **Note 125.** The fifth bet, the one after the Bet after next. On 2026-12-08 the share over D-032's 84 picked it by D-041's map (D-042): with 0 F, a marginal share, it is F, the shadow on a project's own CI, if the user finds such a project; if not, D, a column for test code, since the 84 hold 19 C, 4 or more, with E, the harness's silent rejections (notes 107, 108, 112 and 120), fixed before its first record (`notes/2026-12-06-fifth-bet-options.md`). F needs a project other than the user's own, which only the user can look for; at python-sdk's paces, one appetite of it gives the savings and whether the step runs end to end, and the miss rate takes months (INFERENCE, §3F of that note). D needs pilots whose figures nobody has seen: EvoScientist, and likely a new search whose candidates and criteria are fixed before any candidate's CI is read, which reads GitHub, so it runs by 2026-12-29, the day the agent's `GH_TOKEN` expires (D-026), or with a new token. The bet is written after 2026-12-09, so note 102's check is taken again before it, and its own decisions, such as its pilots, thresholds and appetite, are taken one by one when it comes, as D-031 and D-037 took theirs (D-041). On 2026-12-09 the user said that there is no project for F, so the fifth bet is D. The same day, as the user asked, `notes/2026-12-09-fifth-bet-decisions.md` laid out the twelve decisions that D has to settle, each with its facts and the agent's view: first, which column, since only #5097's 3 of the 19 C are test code, 13 are #12873's, through Python of pydantic-core that the pilot's coverage leaves out, and 3 go through a module that the pull request adds, which no column at M reaches; then what the column does to the tests that it gives a row, unmeasured and always selected today. The same day the user took them, ten one by one, each as the agent's view, the other two following from those (D-043): the repository's Python as the column, `coverage_source = "."`, with each pull request evaluated with the package's column too; EvoScientist and every finalist of a new search by D-024's criteria over the band of 500 to 999 stars that passes D-024's checks, made precise before any CI is read; D-037's three thresholds on the selector with the column, its ceiling of 20% of environments not built among them, which the list had left out; E fixed as the note's views; and 3 weeks. On 2026-12-09 the search over 500 to 999 stars gave one finalist, academic-commercialization-agent, whose job requires its test cells and runs none; the user took it as a candidate pilot from its Linux 3.12 cell and chose two more searches over new candidates, D-024's query as it stands and the band of 250 to 499 stars (D-044); its checks, run again with this machine's Node copied into its environment (D-045), passed D-043's rule. The search at `stars:>=1000` gave no finalist and the one over 250 to 499 stars five, whose checks ran on 2026-12-10: clangen, genai-prices and kitaru passed D-043's rule, and avd and dqx did not, failing 12 and 4 of their 15 builds where their red heads lack `uv.lock` (`notes/2026-12-09-pilot-search-500-999.md`). So the pilots are EvoScientist, academic-commercialization-agent, clangen, genai-prices and kitaru. The same day the user chose that kitaru's and genai-prices' environments get Node, as D-045 gave it, and this machine jq, which the user installed with apt (D-046); their checks ran again, and both pass D-043's rule, kitaru with 2 tests deselected where it had 9, and genai-prices with none where it had 30. On 2026-12-10, as the user approved, the check of the paired evaluation's copy ran by rules committed before it (`notes/2026-12-10-paired-copy-check.md`), at the Ms of each pilot's oldest and newest rows. At the 4 Ms where two recordings with the package's column were alike, the copy of a recording with `.`, cut to the package's files, was alike them, each test's row, the columns and the import-only files, and the tool's records were one line at each of the 7 Ms compared; but at EvoScientist's #872 and clangen's #6473, where the two recordings with the package differed in 15 and 5 tests' rows, the copy gave 4 and 2 tests a row that neither gave. So by those rules the copy does not hold, and D-043's decision 3 takes two replays, by a rule that could not tell the copy from that variation between recordings (INFERENCE). Three Ms were not checked, for causes of the pilots' own, which note 127 logs. Slice 4's 370 kept inputs, evaluated again, gave the replay's records byte for byte. The same day the user chose the copy, the agent's view (D-047). The same day, for note 127, a count with git gave some 228 of the 800 pull requests replayed, 28.6%, among the environments not built under D-043's rules, for causes of the pilots' own that git finds at M (INFERENCE), and the user chose, the agent's view, that the draw keeps out, before it draws, the pull requests whose M has one, as note 120's rule does for the lock file (D-048). On 2026-12-10 note 102's check was taken again, and nothing had changed in what GitHub Actions or GitLab gives its users. The same day the user approved, word for word, the agent's draft of the bet and of Slice 5's seven non-goals, and the agent wrote them into `docs/SPEC.md` (D-038): `## Fifth bet`, after `## Bet after next`, with its appetite of 3 weeks from 2026-12-10 and its outcome on 2026-12-31. The same day, as the user approved its plan, the agent wrote Slice 5 into the SPEC, its Inputs, Terms, examples and Summary and the harness's changes in the technical sheet, with K20 and K21, [core], whose thens the user approved word for word (D-038), and its tasks under `## Slice 5`. Left: Slice 5's tasks 0 to 6, the user writing `suite.check_interpreter`'s signature before task 2's tests phase.
 
 ## Behaviour no test pins
 
@@ -878,3 +878,93 @@ Each line has the one task that covers it.
 | Summary 1 | 2 | |
 | Summary 2 | 2 | |
 | Summary 3 | 2 | |
+
+## Slice 5
+
+A task 0 outside the cycle, four tasks of four cycles, as in Slices 1 to 4 (a tests session, which cannot read `src/`, then, if a test fails, an implement session, with the tests frozen), and two tasks outside the cycle, the paired evaluation's script and the replays, for the Fifth bet of `docs/SPEC.md`, whose choices D-043, D-047 and D-048 fixed. The fields read as Slice 2's, and `<folder>` as in Slice 5's Inputs in the SPEC. Written on 2026-12-10, with Slice 5's text in the SPEC, whose K20 and K21 the user approved word for word that day (D-038).
+
+K20's given names a line of EvoScientist's sample, and K21's the shape of pydantic-settings' 15 runs of Slice 3, which no test of the suite can hold with no network and no clone: their tests use fixture pilots of the same shapes, one whose `coverage_source` is `.` and one whose coverage run at M leaves no coverage file. Task 6 runs K20 itself on the user's machine, as the slice's acceptance, before the five pilots' replays.
+
+The appetite ends on 2026-12-31: tasks 0 to 5 by 2026-12-15 leave the replays, some 48 hours of steps for EvoScientist's sample and CSV at step 3's pace and some 3 to 5 hours for each other pilot's at Slice 4's (D-043, INFERENCE), the reports and the note for the days after (OPINION).
+
+### 0. The five pilot configurations and the draw (outside the cycle)
+- **Does**: `pilots/<project>.toml` for each of the five, from `<folder>/pilots/<project>.toml`, with `coverage_source = "."` and the tests that D-024's rule deselected, from `<folder>/<project>-feasibility.json`, added to its `pytest` options as `--deselect` pairs, 76 in all, each file read with `read_pilot` and its deselections compared with the JSON's; then `notes/slice-5/draw.py`, which takes each pilot's pull requests with a finished run by Slice 4's rule, keeps out those that D-043's decision 8 and D-048 name, found with git as `notes/fifth-bet/count_causes.py` finds them, draws 100 of the rest with the seed that it holds, and writes each one's run chosen into `notes/slice-5/<project>-sample.csv`, in the columns of the window's manifest, the script committed before it first runs; then the draw, run twice to check that the second run writes the same bytes, and its five manifests committed. All before any record (D-043, D-048).
+- **By**: the agent. No tests phase: the files are configuration and a script of `notes/`, which no test reads, as in Slice 4's task 0.
+- **Done**:
+
+### 1. A pilot whose coverage source is `.`
+- **Closes**: D-043's [VERIFY] that the harness runs each suite from the root of its worktree, so that a `coverage_source` of `.` measures that worktree, which no test pinned on 2026-12-10.
+- **Covers**: K20, in a fixture pilot of its shape; Replaying with the repository's Python as the column 2 and 3.
+- **Constrained by**: none.
+- **Modules**: `suite`, `harness`.
+- **Stubs**: none: both modules are there, and their signatures do not change. A signature that the tests need and a module lacks is the user's to write before the phase.
+- **Contract**: none new.
+- **Tests**:
+- **Done**: if the tests pass as written, as Slice 4's task 1's did, no implement phase follows and the harness does not change.
+
+### 2. An environment whose interpreter the sandbox hides
+- **Closes**: note 107, as D-043's decision 8 fixed it.
+- **Covers**: Rejecting no pull request in silence 4; `suite.check_interpreter`; the steps `interpreter at M` and `interpreter at the head`; the reasons `interpreter at M hidden by the sandbox` and `interpreter at the head hidden by the sandbox`; Rule 5's last sentence.
+- **Constrained by**: none.
+- **Modules**: `suite`, `harness`.
+- **Stubs**: `suite.check_interpreter(pilot: Pilot, worktree: str, work: str) -> StepResult`, a signature that `suite`, a module that is there, lacks: the user writes it, with a body that raises `NotImplementedError`, before the phase.
+- **Contract**: none new: `suite` already imports `subprocess`.
+- **Tests**:
+- **Done**:
+
+### 3. A coverage at M that fails
+- **Closes**: note 108, as D-043's decision 8 and D-048 fixed it.
+- **Covers**: K21, in a fixture pilot of its shape; Rejecting no pull request in silence 2 and 3; the reason `coverage at M not recorded`.
+- **Constrained by**: none.
+- **Modules**: `harness`.
+- **Stubs**: none: `harness` is there, and its signatures do not change.
+- **Contract**: none new.
+- **Tests**:
+- **Done**:
+
+### 4. The runs rejected for collection errors, in the summary
+- **Closes**: note 112, as D-043's decision 8 fixed it: Slice 1's rule stays, and the summary counts the runs that it rejects.
+- **Covers**: Rejecting no pull request in silence 5 and 6; the `done` entry's `reason`; the summary's line `<name>: rejected, collection-error: <n>`.
+- **Constrained by**: none.
+- **Modules**: `harness`.
+- **Stubs**: none: `harness` is there, and its signatures do not change.
+- **Contract**: none new.
+- **Tests**:
+- **Done**:
+
+### 5. The paired evaluation's script (outside the cycle)
+- **Does**: `notes/slice-5/evaluate_package.py`, which reads each pull request's kept inputs from a work directory's logs, makes the package's column of its coverage at M with `notes/fifth-bet/package_copy.py`, and runs the tool's `evaluate` from `~/code/distiller-tool` with the same inputs and that copy, into its pilot's record file of the package's column under the work directory's `records-package/`; checked on a scratch copy of Slice 4's kept inputs, whose records it gives again byte for byte when it is given no copy, as `notes/fifth-bet/evaluate_again.py` gave them; committed before the first record (D-043, decision 3; D-047).
+- **By**: the agent. No tests phase: a script of `notes/`, which no test reads, as `notes/fifth-bet/check_copy.py` was.
+- **Done**:
+
+### 6. The five pilots replayed (outside the cycle)
+- **Does**: K20 itself, the first line of EvoScientist's sample manifest whose run ended in success, replayed with `--only` into EvoScientist's record file of the sample, as the slice's acceptance; then the five samples, each from its manifest into its record file under `~/code/distiller-replay/slice-5-sample/`, and the five CSVs, each into its record file under `~/code/distiller-replay/slice-5-red/`; the paired evaluation over both; Slice 1's report over each record file; the bound, `clopper_pearson_upper` of the k and n of the five CSVs' reports added; the environments not built over both, with the runs rejected with the input `coverage` and the pull requests not replayed for a hidden interpreter or a coverage at M that fails among them; and a note with the summaries, the reports and copies of the record files, for the outcome on 2026-12-31.
+- **By**: the agent runs K20; the user runs the replays from a terminal, or asks the agent to run them from a loop detached from its session; the agent reads their logs, the summaries and the reports.
+- **Done**:
+
+### Coverage of Slice 5
+Each line has the one task that covers it.
+
+| Item | Task | Constrains |
+|---|---|---|
+| K20 | 1 | |
+| K21 | 3 | |
+| Replaying with the repository's Python as the column 2 | 1 | |
+| Replaying with the repository's Python as the column 3 | 1 | |
+| Rejecting no pull request in silence 2 | 3 | |
+| Rejecting no pull request in silence 3 | 3 | |
+| Rejecting no pull request in silence 4 | 2 | |
+| Rejecting no pull request in silence 5 | 4 | |
+| Rejecting no pull request in silence 6 | 4 | |
+| The draw and the paired evaluation 1 | 0 | |
+| The draw and the paired evaluation 2 | 0 | |
+| The draw and the paired evaluation 3 | 5 | |
+| The draw and the paired evaluation 4 | 5 | |
+| The five configurations | 0 | |
+| The sample's manifests | 0 | |
+| `suite.check_interpreter` | 2 | |
+| Summary 1 | 6 | |
+| Summary 2 | 6 | |
+| Summary 3 | 6 | |
+| Summary 4 | 4 | |
+| Summary 5 | 6 | |
