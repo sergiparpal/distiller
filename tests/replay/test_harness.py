@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any, cast
 
 import pytest
+from coverage import CoverageData
 
 from replay import harness, tool
 from replay.pilot import Pilot
@@ -944,4 +945,106 @@ def test_k19s_environments_are_built_its_full_run_writes_its_junit_and_one_recor
     assert outcomes(junit)
     assert [record["pr"] for record in records_of(replayed_k19.records)] == [
         K19_PULL_REQUEST
+    ]
+
+
+# K20's shape (Slice 5, D-043): K19's line, a pull request of a pilot's sample
+# whose run passed in the CI, replayed with the coverage source ".", so that the
+# coverage at M measures the files of M's worktree outside the package, the
+# tests' own among them. Its number is the fixture's own, as 9001 to 9005 are.
+K20_RUN = 1011
+K20_PULL_REQUEST = 9006
+K20_PILOT = replace(PILOT, coverage_source=".")
+
+
+@dataclass(frozen=True)
+class ReplayedK20:
+    """What the replay of K20's shape left."""
+
+    work: Path
+    records: Path
+    exit_code: int
+
+
+@pytest.fixture(scope="module")
+def replayed_k20(tmp_path_factory: pytest.TempPathFactory) -> Iterator[ReplayedK20]:
+    root = tmp_path_factory.mktemp("harness-k20")
+    with pytest.MonkeyPatch.context() as patch:
+        isolate(patch, root)
+        clone = root / "clone"
+        head = build_k20_clone(clone)
+        row = {
+            "project": "shop",
+            "pull_request": str(K20_PULL_REQUEST),
+            "run_id": str(K20_RUN),
+            "run_started": RUN_STARTED,
+            "head": head,
+            "job": "run succeeded",
+            "failed_steps": "",
+        }
+        manifest = write_manifest(root / "manifest.csv", [row])
+        work = root / "work"
+        work.mkdir()
+        records = root / "records" / "shop.jsonl"
+        records.parent.mkdir()
+        code = harness.replay(
+            K20_PILOT,
+            manifest=str(manifest),
+            clone=str(clone),
+            work=str(work),
+            records=str(records),
+            tool=str(REPOSITORY),
+            only=None,
+        )
+        yield ReplayedK20(work=work, records=records, exit_code=code)
+
+
+def build_k20_clone(clone: Path) -> str:
+    """shop's clone, whose main passes every test, with the head of one pull
+    request that changes only the README, kept by its run's refs/runs/ ref
+    alone; return that head."""
+    clone.mkdir()
+    run_git(clone, "init", "--quiet", "--initial-branch=main")
+    main = commit_at(
+        clone,
+        "2026-03-01T10:00:00+00:00",
+        {
+            "pyproject.toml": PYPROJECT,
+            "uv.lock": BASE_LOCK,
+            "shop/__init__.py": "",
+            "shop/response.py": RESPONSE,
+            "shop/tax.py": TAX,
+            "test/test_response.py": RESPONSE_TESTS,
+            "test/test_tax.py": TAX_TESTS,
+        },
+    )
+    run_git(clone, "switch", "--quiet", "--detach", main)
+    head = commit_at(clone, "2026-03-03T10:00:00+00:00", {"README.md": "A shop.\n"})
+    run_git(clone, "update-ref", f"refs/runs/{K20_RUN}", head)
+    run_git(clone, "switch", "--quiet", "main")
+    return head
+
+
+def test_k20s_coverage_at_m_measures_files_outside_the_package_and_one_record(
+    replayed_k20: ReplayedK20,
+) -> None:
+    # K20's shape: the coverage at M measures files of M's worktree outside the
+    # package, the tests' own in test/, and one record is appended to the
+    # pilot's record file.
+    (tool_step,) = [
+        entry
+        for entry in log_of(replayed_k20.work)
+        if entry["event"] == "step" and entry["step"] == "tool"
+    ]
+    coverage_file = cast("dict[str, Any]", tool_step["inputs"])["coverage_file"]
+    data = CoverageData(basename=coverage_file)
+    data.read()
+    measured = {Path(name) for name in data.measured_files()}
+    files_in_test = {path.name for path in measured if path.parent.name == "test"}
+
+    assert replayed_k20.exit_code == 0
+    assert all(path.is_relative_to(replayed_k20.work) for path in measured), measured
+    assert files_in_test == {"test_response.py", "test_tax.py"}
+    assert [record["pr"] for record in records_of(replayed_k20.records)] == [
+        K20_PULL_REQUEST
     ]
