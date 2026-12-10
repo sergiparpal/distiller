@@ -7,6 +7,13 @@
 # missing. The job adds no pytest option in a pull request's run. Its lock
 # holds no pytest-timeout at any red head, which the harness adds, and
 # pytest-xdist at 6 of its 30.
+# Some of its scripts' tests run Node or jq, which the job's runner has, or
+# skip themselves without them: the checks' first pass, with neither, failed 7
+# tests of tests/scripts/test_typescript_packages.py at its newest base commit
+# for want of Node. This machine's Node, v24.15.0, is under the home, which
+# the suite's sandbox hides, so a copy of it goes in the environment's bin,
+# which each suite run puts first on its PATH; jq is in /usr/bin, which the
+# user installed with apt (D-046).
 # uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
 # uv command here, with the system's Python 3.12: an interpreter that uv
 # installs lives under the home, which the suite's sandbox hides (2026-11-22).
@@ -17,6 +24,7 @@ job = "test (py312-cli)"
 python = "3.12"
 environment = [
     ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--extra", "server", "--extra", "otel", "--extra", "cli", "--extra", "worker", "--python", "/usr/bin/python3.12"],
+    ["cp", "/home/sergi/.nvm/versions/node/v24.15.0/bin/node", ".venv/bin/node"],
 ]
 pytest = ["-o", "testpaths=tests/cli tests/scripts"]
 coverage_source = "kitaru"

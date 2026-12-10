@@ -6,6 +6,13 @@
 # left out. Its lock holds no pytest-timeout at any red head, which the
 # harness adds with the user's own uv, 0.11.23 on 2026-12-09, while 26 of its
 # 48 red heads ask in their pyproject for uv 0.12.1 or newer.
+# Some of its tests run shell commands that call jq or Node, which the job's
+# runner has: the checks' first pass, with neither, failed 30 tests at its
+# newest base commit, 20 of them for want of jq and 2 for want of Node. This
+# machine's Node, v24.15.0, is under the home, which the suite's sandbox
+# hides, so a copy of it goes in the environment's bin, which each suite run
+# puts first on its PATH; jq is in /usr/bin, which the user installed with
+# apt (D-046).
 # uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
 # uv command here, with the system's Python 3.12: an interpreter that uv
 # installs lives under the home, which the suite's sandbox hides (2026-11-22).
@@ -16,6 +23,7 @@ job = "test py3.12"
 python = "3.12"
 environment = [
     ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--all-packages", "--all-extras", "--python", "/usr/bin/python3.12"],
+    ["cp", "/home/sergi/.nvm/versions/node/v24.15.0/bin/node", ".venv/bin/node"],
 ]
 pytest = []
 coverage_source = "genai_prices"
