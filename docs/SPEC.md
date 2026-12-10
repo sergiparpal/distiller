@@ -348,6 +348,52 @@ Terms: Slice 3's, with:
 - The bound is `clopper_pearson_upper` of the k and n that Slice 1's report gives over each pilot's record file of its CSV, added over the four, as the Bet after next counts them together; with no pull request with a red run, there is no bound.
 - The environments not built are counted over both replays of the four together, a pull request whose run the tool rejected with the input `coverage` among them (D-037).
 
+### Slice 5: Replaying a sample of five more pilots' pull requests offline, with all of each one's Python as the column
+Slice 2's harness replays five pilots that no slice has replayed, EvoScientist, academic-commercialization-agent, clangen, genai-prices and kitaru, each in one job, with the coverage at M recorded over all of the repository's Python, `--cov=.`, and not over its package alone (D-043): a fixed random sample of 100 of each pilot's pull requests, green and red, for the savings, and, apart, the red pull requests of its CSV, for the miss rate, as in Slice 4. Three changes go into the harness first, so that it rejects no pull request in silence (D-043, decision 8): it checks that each environment's interpreter runs inside the suites' sandbox (note 107), it counts a pull request whose coverage at M fails as not replayed, with its reason (note 108), and its summary counts the runs that the tool rejects for collection errors (note 112). The tool does not change: Slice 1's report over each pilot's record file of its sample gives that pilot's savings, and the counts of its report over each pilot's record file of its CSV, added over the five, give the bound. Beside them, with no threshold, each pull request's kept inputs are evaluated again with the copy of its coverage at M that keeps its pilot's package alone (D-047).
+
+- Supersedes: of Slice 2, the Term of a pull request not replayed, which gains two causes, an environment whose interpreter is hidden and a coverage at M that fails, and the log's `done` entry and the summary, which gain those causes and the runs that the tool rejected for collection errors. The harness keeps every other rule of Slices 2 to 4.
+
+Inputs for one pilot's replay, as in Slice 4, with `<folder>` standing for `notes/pilot-search` for EvoScientist, `notes/pilot-search/500-999` for academic-commercialization-agent, and `notes/pilot-search/250-499` for clangen, genai-prices and kitaru:
+- a pilot's configuration, `pilots/<project>.toml`, for each of the five. Each is written from `<folder>/pilots/<project>.toml`, with `coverage_source = "."` in place of its package (D-043), and takes as `--deselect` options of its pytest the tests that D-024's rule deselected, kept in `<folder>/<project>-feasibility.json`, 76 in all: 2 of EvoScientist's, 68 of academic-commercialization-agent's, 4 of clangen's, none of genai-prices' and 2 of kitaru's, before the first record (D-043, D-046). Each one's commands build its environment through `uv tool run`, with uv 0.13.8, and name `/usr/bin/python3.12` (D-030); academic-commercialization-agent's, genai-prices' and kitaru's copy this machine's Node into it (D-045, D-046). None has a floor configuration: the floor is the default patterns alone (D-043);
+- two manifests for each pilot, each replayed into a record file of its own: its sample's, `notes/slice-5/<project>-sample.csv`, which the draw writes in the columns of the window's manifest, and its CSV, `<folder>/<project>-red-runs.csv`, as it is: 53 rows of EvoScientist's, 51 of academic-commercialization-agent's, 118 of clangen's, 48 of genai-prices' and 30 of kitaru's, 300 in all;
+- the pilot's clone, `~/code/distiller-pilots/<project>`, in which the head of each run that `<folder>/<project>-pull-request-runs.json` names is kept at `refs/runs/<run id>`, and each CSV row's head at `refs/window/<run id>`;
+- the checkout of this repository that runs the tool, `~/code/distiller-tool`, at 6763be8, as for Slices 2 to 4: `src/distiller` has not changed since;
+- two work directories for the five, `~/code/distiller-replay/slice-5-sample/` for the samples and `~/code/distiller-replay/slice-5-red/` for the CSVs, each with each pilot's log and the summary of every log in it, each pilot's record file in its `records/`, and each pilot's record file of the package's column in its `records-package/`.
+
+Terms: Slice 4's, with:
+- The sample of a pilot is 100 of its pull requests with a finished run, as its runs file and its CSV list them, less those that the draw keeps out before it draws, found with git as `notes/fifth-bet/count_causes.py` finds them: those that have no M, and those whose M lacks `uv.lock`, or whose `pyproject.toml` at M does not define, in `[project.optional-dependencies]`, an extra that the pilot's configuration asks `uv sync` for with `--extra`, or has `include` in its `[tool.coverage.run]` and "error" among its `[tool.pytest.ini_options]`'s `filterwarnings`, or whose `tests/` at M hold "SQLite outside fresh pytest root" (D-043, decision 8; D-048). That leaves 520 of EvoScientist's 541, 168 of academic-commercialization-agent's 667, the 1,223 of clangen's, 349 of genai-prices' 571 and 781 of kitaru's 1,248 (`notes/fifth-bet/causes-at-m.json`). `notes/slice-5/draw.py` draws from them, the bots' pull requests included, with a seed that it holds, committed before it first runs and before any record (D-043, decision 5).
+- The run chosen for a pull request of the sample is its latest finished run, by the time GitHub created it: no pull request of the five is in its CSV alone. For a pull request of a CSV, the run chosen is Slice 2's, its latest run whose job failed.
+- Each pilot's window is what its runs file and its CSV hold.
+- An environment's interpreter is hidden when `<worktree>/.venv/bin/python -c pass`, run inside the suites' sandbox, does not exit with 0, as with uv's own Python under the home at urllib3's #3758 (note 107). A pull request with such an environment, at M or at the head, is not replayed, and counts among the environments not built (D-043, decision 8).
+- The coverage at M fails when its run ends past its time limit, or with an exit code other than 0 and 1, or leaves no coverage file. A pull request whose coverage at M fails is not replayed, whatever the cause, the replay's or the pilot's, and counts among the environments not built (D-043, decision 8; D-048).
+- The package's column of a pull request is the copy of its coverage at M that `notes/fifth-bet/package_copy.py` makes, cut to its pilot's package directory as `notes/fifth-bet/check_copy.py` holds them: `EvoScientist`, `src/academic_agent`, `scripts` for clangen, `packages/python/genai_prices` and `src/kitaru` (D-047).
+
+#### Replaying with the repository's Python as the column
+- [core] Given the first line of EvoScientist's sample manifest whose run ended in success, at its tested head, when it is replayed with the coverage source `.`, then the coverage at M measures files of M's worktree outside the `EvoScientist` package, and one record is appended to EvoScientist's record file of the sample.
+- Given a pilot whose `coverage_source` is `.`, when the coverage at M is recorded, then its suite runs from the root of M's worktree, so that `--cov=.` measures that worktree's Python and no other's.
+- Given a pilot whose `[tool.coverage.run]` sets `source` to its package, as genai-prices' and kitaru's do, when the coverage at M is recorded with `--cov=.`, then its tests' files are measured too.
+
+#### Rejecting no pull request in silence
+- [core] Given a pull request whose coverage at M fails, as pydantic-settings' 15 did in Slice 3, leaving no coverage file, when it is replayed, then no step of its tested head runs, no record is appended, and the summary counts it as not replayed, `coverage at M not recorded`.
+- Given a coverage run at M that ends past its time limit, or with an exit code other than 0 and 1, as the three at academic-commercialization-agent's #906 did with exit 3 in the check of the paired evaluation's copy, when the pull request is replayed, then it is not replayed, `coverage at M not recorded`, whether or not the run left a coverage file.
+- Given a coverage run at M that ends with exit 1, as one does when a test fails at M, and leaves a coverage file, when the pull request is replayed, then the replay goes on to its tested head, as in Slices 2 to 4.
+- Given an environment whose interpreter is hidden, at M or at the head, when the pull request is replayed, then no step after the interpreter's check runs, no record is appended, and the summary counts it as not replayed, `interpreter at M hidden by the sandbox` or `interpreter at the head hidden by the sandbox`.
+- Given a run that the tool rejects with `collection-error`, when the summary is written, then its pilot's lines and the lines for all count it, `<name>: rejected, collection-error: <n>`; a pilot with no such run has no such line.
+- Given a log written before Slice 5, whose `done` entries hold no `reason`, when the summary is written, then each of those entries counts as one with none.
+
+#### The draw and the paired evaluation
+- Given `notes/slice-5/draw.py` at the commit that holds its seed, when it runs again, then it writes the five sample manifests byte for byte as it did.
+- Given a pull request that the draw keeps out, as one of kitaru's whose M does not define an extra that its configuration asks `uv sync` for, when the draw runs, then no sample holds it.
+- Given a pull request's inputs that the replay kept, when `notes/slice-5/evaluate_package.py` runs, then the tool, from the same checkout, evaluates them again with the package's column in place of the coverage at M, and appends one record to its pilot's record file of the package's column.
+- Given the paired evaluation done, when it runs again into empty record files, then they are byte-identical to the first.
+
+#### Summary
+- Each pilot's savings are Slice 1's report over its record file of the sample alone, as the Fifth bet counts them in each of the five.
+- The bound is `clopper_pearson_upper` of the k and n that Slice 1's report gives over each pilot's record file of its CSV, added over the five, as the Fifth bet counts them together; with no pull request with a red run, there is no bound.
+- The environments not built are counted over both replays of the five together, as in Slice 4, a pull request whose run the tool rejected with the input `coverage` among them, and those not replayed for a hidden interpreter or a coverage at M that fails too (D-043, D-048).
+- The runs that the tool rejected for collection errors are counted for each pilot, and count in no figure, as Slice 1's rule has it (note 112).
+- Slice 1's report over each pilot's record files of the package's column, of its sample and of its CSV, stands beside the Fifth bet's figures, with no threshold (D-043, decision 3).
+
 ## Technical sheet
 A module that produces the "then" of a [core] example is core. A module with an irreversible effect that no [core] example observes means a missing example.
 
@@ -375,6 +421,8 @@ Option A of `notes/2026-10-10-architecture-options.md`, with D-001 and D-002 of 
 | K17 | Slice 2: a full run that ends in pytest's internal error, as poetry's #11226's did, evaluated |
 | K18 | Slice 3: pydantic's #14290 at its tested head, whose `required-version` the uv on the `PATH` does not meet, replayed |
 | K19 | Slice 4: the first line of python-sdk's sample whose run passed in the CI, replayed |
+| K20 | Slice 5: the first line of EvoScientist's sample whose run passed in the CI, replayed with the coverage source `.` |
+| K21 | Slice 5: a pull request whose coverage at M fails, replayed |
 
 ### Modules
 | Module | Does | Tier | [core] "then"s |
@@ -619,18 +667,18 @@ The package `replay`, in `src/` beside `distiller`, as D-011 chose; the user run
 #### Modules
 | Module | Does | Tier | [core] "then"s |
 |---|---|---|---|
-| `__main__` | `raise SystemExit(cli.main())` | core | K16, K17, K18, K19 |
-| `cli` | argparse (`allow_abbrev=False`) into the command `run`; reads the pilot and runs `harness.replay` with each other path made absolute; prints the summary of a replay that returns 0, and turns an unexpected exception into one line and 1. Nothing else | core | K16, K17, K18, K19 |
-| `pilot` | reads a pilot's configuration, with `tomllib` | core | K16, K17, K18, K19 |
-| `manifest` | reads the window's CSV and checks its rows: numbers, numbers that two rows hold; lists the rows whose head is not in the clone | core | K16, K17, K18, K19 |
-| `checkout` | whether a commit is in the clone, the base commit and M; adds and removes worktrees | core | K16, K17, K18, K19 |
-| `steps` | `StepResult` and `ToolInputs`, which `environment`, `suite`, `tool` and `harness` share, and `text_of` and `step_result`, with which `environment`, `suite` and `tool` turn what a step printed into its `StepResult`; imports no other module of the package | core | K16, K17, K18, K19 |
-| `environment` | builds a commit's environment, as the pilot's configuration says, with the plugins of Rule 4 | core | K16, K17, K18, K19 |
-| `suite` | runs pytest inside bubblewrap, in the wrapper of Rule 6: the coverage at M, the full run and the rerun | core | K16, K17, K18, K19 |
-| `tool` | runs the tool's `evaluate` as a process, from the checkout at a fixed commit | core | K16, K17, K18, K19 |
-| `harness` | one pull request's steps, the log, the summary and starting again | core | K16, K17, K18, K19 |
+| `__main__` | `raise SystemExit(cli.main())` | core | K16, K17, K18, K19, K20, K21 |
+| `cli` | argparse (`allow_abbrev=False`) into the command `run`; reads the pilot and runs `harness.replay` with each other path made absolute; prints the summary of a replay that returns 0, and turns an unexpected exception into one line and 1. Nothing else | core | K16, K17, K18, K19, K20, K21 |
+| `pilot` | reads a pilot's configuration, with `tomllib` | core | K16, K17, K18, K19, K20, K21 |
+| `manifest` | reads the window's CSV and checks its rows: numbers, numbers that two rows hold; lists the rows whose head is not in the clone | core | K16, K17, K18, K19, K20, K21 |
+| `checkout` | whether a commit is in the clone, the base commit and M; adds and removes worktrees | core | K16, K17, K18, K19, K20, K21 |
+| `steps` | `StepResult` and `ToolInputs`, which `environment`, `suite`, `tool` and `harness` share, and `text_of` and `step_result`, with which `environment`, `suite` and `tool` turn what a step printed into its `StepResult`; imports no other module of the package | core | K16, K17, K18, K19, K20, K21 |
+| `environment` | builds a commit's environment, as the pilot's configuration says, with the plugins of Rule 4 | core | K16, K17, K18, K19, K20, K21 |
+| `suite` | runs pytest inside bubblewrap, in the wrapper of Rule 6: the coverage at M, the full run and the rerun; and, from Slice 5, checks an environment's interpreter there | core | K16, K17, K18, K19, K20, K21 |
+| `tool` | runs the tool's `evaluate` as a process, from the checkout at a fixed commit | core | K16, K17, K18, K19, K20 |
+| `harness` | one pull request's steps, the log, the summary and starting again | core | K16, K17, K18, K19, K20, K21 |
 
-Every module is on the path from a manifest row to what K16, K17, K18 and K19 observe. The summary is medium, as Slice 1's report is: the log and the records are kept, so a wrong count is fixed by writing it again.
+Every module is on the path from a manifest row to what K16 to K20 observe, and every one but `tool` to what K21 observes, since a coverage at M that fails ends the pull request before the tool runs. The summary is medium, as Slice 1's report is: the log and the records are kept, so a wrong count is fixed by writing it again.
 
 #### Interfaces
 ```python
@@ -661,6 +709,7 @@ def build(pilot: Pilot, worktree: str, *, for_coverage: bool) -> StepResult: ...
 def record_coverage(pilot: Pilot, worktree: str, work: str, coverage_file: str, junit_file: str) -> StepResult: ...
 def full_run(pilot: Pilot, worktree: str, work: str, junit_file: str) -> StepResult: ...
 def rerun(pilot: Pilot, worktree: str, work: str, failed: tuple[str, ...], junit_file: str) -> StepResult: ...
+def check_interpreter(pilot: Pilot, worktree: str, work: str) -> StepResult: ...  # Slice 5: bin/python -c pass, in the sandbox
 
 # tool.py
 def evaluate(tool: str, inputs: ToolInputs) -> StepResult: ...
@@ -673,6 +722,8 @@ def replay(pilot: Pilot, *, manifest: str, clone: str, work: str, records: str, 
 Of the lines that `read_manifest` gives, `replay` keeps its pilot's, and passes the other pilot's to `problems` as `others`. Each problem is one message: a line with no number names its run, and a number that two lines hold, of one pilot or of both, is named; two lines with no number are two problems, not a number that they share (decided on 2026-11-18).
 
 `checkout` raises when git fails, as Slice 1's `git` does (`TASKS.md`, note 7), so that no failure reads as an answer: `has_commit` is false only for a commit that the clone lacks, `base_commit` gives `None` only when the branch has no commit before the run started, and `merge_base` only for two commits with no common history (decided on 2026-11-18).
+
+`check_interpreter`, from Slice 5, runs `<worktree>/.venv/bin/python -c pass` inside the sandbox of Rule 5, with a time limit of its own, and gives its `StepResult`: exit 0 when the environment's interpreter runs there, and any other exit, or none, when the sandbox hides it (note 107).
 
 #### Data model
 ```python
@@ -743,26 +794,26 @@ Usage errors exit with 2 and start no replay: a missing or unknown command or op
 1. `cli.main` parses the arguments, reads the pilot with `read_pilot`, and calls `harness.replay` with it and the other paths made absolute.
 2. `replay` reads the manifest, keeps its pilot's lines, and stops with exit 1 when `manifest.problems`, given the other pilot's lines too, finds any, or when the log names another manifest's SHA-256; the pull requests that `manifest.missing_heads` gives are written in the log as not replayed.
 3. For each manifest line of the pilot, in order, unless the log shows it done: the base commit is the last commit of the base branch before the run started, and M its merge-base with the tested head.
-4. A worktree of M is added in the work directory, M's environment built there with the plugins of Rule 4, and the coverage at M recorded with `--cov=<source> --cov-context=test` and `COVERAGE_CORE=ctrace`, its JUnit kept for the failures at M.
-5. A worktree of the tested head is added, its environment built, and the full run writes its JUnit; the tests that failed run once more into the rerun file.
+4. A worktree of M is added in the work directory, M's environment built there with the plugins of Rule 4, and the coverage at M recorded with `--cov=<source> --cov-context=test` and `COVERAGE_CORE=ctrace`, its JUnit kept for the failures at M. From Slice 5, `suite.check_interpreter` checks the environment's interpreter before the coverage run, and an interpreter hidden, or a coverage at M that fails, ends the pull request there, not replayed.
+5. A worktree of the tested head is added, its environment built, and the full run writes its JUnit; the tests that failed run once more into the rerun file. From Slice 5, `suite.check_interpreter` checks the environment's interpreter before the full run, and an interpreter hidden ends the pull request there, not replayed.
 6. `tool.evaluate` runs `python -P -m distiller evaluate --pr N --head <tested head> --base <base commit> --coverage <file> --coverage-commit <M> --junit <file> [--rerun <file>] [--floor-config <file>] --records <file> --checkout <clone>`.
-7. The log gets each step's command, exit code and time, the lock files' SHA-256, the failures at the head and at M, and those inherited; both worktrees are removed, whatever happened.
+7. The log gets each step's command, exit code and time, the lock files' SHA-256, the failures at the head and at M, and those inherited, and, from Slice 5, the reason of a record that rejects the run; both worktrees are removed, whatever happened.
 8. Once every line is done, the summary is written, and `replay` returns 0; `cli` prints the summary on stdout.
 
 #### The log and the summary
 Each pilot's log, `<work>/<project>.log`, holds one JSON object a line (decided on 2026-11-19):
 - Each run first appends `{"event": "start", "manifest_sha256": ..., "pilot": ...}`, so the log's first line names its first run's manifest. A replay does not start, and says why on stderr, when that SHA-256 is another manifest's, or when the record file holds records and the work directory no log of the pilot, which could tell their manifest; nor when `--only` names a number that the pilot's lines lack.
-- Each step appends `{"event": "step", "pull_request", "step", "exit_code", "seconds", "output"}`, the step one of `environment at M`, `coverage at M`, `environment at the head`, `full run`, `rerun` and `tool`, the output with its colour codes taken out. An environment's step adds `lock_files`, the SHA-256 of each of `uv.lock` and `poetry.lock` at the worktree's root; the tool's adds `inputs`, its `ToolInputs`, whose files stay in the work directory. A tool that exits with neither 0 nor 3 appended no record, and stops the replay.
-- Each pull request ends with one `{"event": "done", "pull_request", "replayed", "why", "verdict", "inherited"}`: `why` is `head not in the clone`, `no base commit before the run`, `no common history with the base`, `environment at M not built` or `environment at the head not built`, and none for a pull request replayed; `verdict` is its record's; `inherited` lists the node ids that failed in the full run and in the coverage run at M. A run starts at the first pull request with no `done` entry, and lists the heads not in the clone before any step.
+- Each step appends `{"event": "step", "pull_request", "step", "exit_code", "seconds", "output"}`, the step one of `environment at M`, `interpreter at M`, `coverage at M`, `environment at the head`, `interpreter at the head`, `full run`, `rerun` and `tool`, the two interpreter steps from Slice 5, the output with its colour codes taken out. An environment's step adds `lock_files`, the SHA-256 of each of `uv.lock` and `poetry.lock` at the worktree's root; the tool's adds `inputs`, its `ToolInputs`, whose files stay in the work directory. A tool that exits with neither 0 nor 3 appended no record, and stops the replay.
+- Each pull request ends with one `{"event": "done", "pull_request", "replayed", "why", "verdict", "reason", "inherited"}`: `why` is `head not in the clone`, `no base commit before the run`, `no common history with the base`, `environment at M not built`, `interpreter at M hidden by the sandbox`, `coverage at M not recorded`, `environment at the head not built` or `interpreter at the head hidden by the sandbox`, the second, third and fifth from Slice 5, and none for a pull request replayed; `verdict` is its record's; `reason`, from Slice 5, is its record's reason when the tool rejected the run, and none otherwise, as for an entry written before Slice 5, which holds no `reason`; `inherited` lists the node ids that failed in the full run and in the coverage run at M. A run starts at the first pull request with no `done` entry, and lists the heads not in the clone before any step.
 
-The summary, `<work>/summary.txt`, is written again at the end of each run, from every log in the work directory: for each pilot, in the order of their names, then for both, a line `<name>: replayed <n>, not replayed <n>, red <n>, inherited failures <n>`, then one line `<name>: not replayed, <why>: <n>` for each reason, in the order of the reasons.
+The summary, `<work>/summary.txt`, is written again at the end of each run, from every log in the work directory: for each pilot, in the order of their names, then for both, a line `<name>: replayed <n>, not replayed <n>, red <n>, inherited failures <n>`, then one line `<name>: not replayed, <why>: <n>` for each reason, in the order of the reasons, and, from Slice 5, one line `<name>: rejected, collection-error: <n>` when the tool rejected any of its runs with `collection-error` (note 112).
 
 #### Rules
 1. **Dependencies.** The standard library only; `git`, `uv`, poetry, `bwrap` and the tool run through `subprocess.run` with an argument list, never a shell.
 2. **The manifest is fixed.** Its SHA-256 goes into the log's first line, and a run with another manifest over the same record file replays nothing.
 3. **Time limits.** Every process has one, and every test of a suite run the pilot's, 120 s.
 4. **Plugins added.** For the coverage run, M's environment gets coverage 7.16.2 and pytest-cov; poetry's environments get pytest-timeout; the log names each. `build` runs the pilot's commands in the worktree, in order, with `POETRY_VIRTUALENVS_IN_PROJECT=true`, so that both pilots' environments are `<worktree>/.venv`, and without the harness's `PYTHONPATH` and `VIRTUAL_ENV`, which would make them import or install from elsewhere: a harness started with `PYTHONPATH=src` made poetry import its worktree's own `src/` (note 95, decided on 2026-11-19); then installs the plugins with `uv pip install --python <worktree>/.venv/bin/python`, run from the folder that holds the worktree, `<work>/<project>/<number>/`, and not from the worktree, so that no `required-version` of the commit's own `pyproject.toml` refuses the uv that installs them (Slice 3, D-031); pytest-cov is 7.1.0 and pytest-timeout 2.4.0, the versions of the pilots' latest lock files, fixed on 2026-11-19 before the window's first record; pytest-cov 7.1.0 recorded the coverage at M with every pytest of the window, as Checked says. It stops at the first command that fails, with its exit code, or with no exit code past its time limit, and nothing after it runs; a program that cannot start makes it raise, so that a missing uv or poetry stops the replay rather than leave every pull request not replayed (decided on 2026-11-18).
-5. **Suite runs.** Each takes the pilot's pytest options and runs inside bubblewrap, with no network but the loopback, the home hidden but the work directory, its `HOME` there, and the environment's `bin` first on its `PATH`. Besides, as the Stop hook's sandbox does, `/tmp`, `/run` and `/mnt` are empty, stdin is empty, and none of the harness's variables reaches a run but `HOME`, `PATH`, `LANG` and, for the coverage at M, coverage's: the code that runs is strangers' (decided on 2026-11-18). Each test gets the pilot's time limit through pytest-timeout's `--timeout`, and each run a limit of its own, past which it gives no exit code; a missing `bwrap` raises, so that it stops the replay rather than fail every run.
+5. **Suite runs.** Each takes the pilot's pytest options and runs inside bubblewrap, with no network but the loopback, the home hidden but the work directory, its `HOME` there, and the environment's `bin` first on its `PATH`. Besides, as the Stop hook's sandbox does, `/tmp`, `/run` and `/mnt` are empty, stdin is empty, and none of the harness's variables reaches a run but `HOME`, `PATH`, `LANG` and, for the coverage at M, coverage's: the code that runs is strangers' (decided on 2026-11-18). Each test gets the pilot's time limit through pytest-timeout's `--timeout`, and each run a limit of its own, past which it gives no exit code; a missing `bwrap` raises, so that it stops the replay rather than fail every run. From Slice 5, `check_interpreter` runs in the same sandbox, so that an interpreter that it hides is found before any suite runs (note 107).
 6. **The wrapper.** pytest runs in a wrapper that writes the node id of each test that failed or erred, as a plugin hears of it, and ends the process with `os._exit` once pytest returns, since a thread that a test left blocked kept one alive for 37 minutes on 2026-11-16.
 7. **One rerun.** The tests that failed in the full run run once more, in one rerun, as Slice 1's rerun file has them.
 8. **Coverage at M.** Recorded by coverage 7.16.2, under `ctrace`, with test contexts and no static context, as Slice 1's Deployment asks: pytest-cov's `--cov=<source> --cov-context=test`, `COVERAGE_CORE=ctrace`, and `COVERAGE_FILE` naming the coverage file.
@@ -791,7 +842,9 @@ Checked by Slice 3's replay, 2026-11-26 and 2026-11-27 (`notes/2026-11-27-slice-
 
 Checked by Slice 4's task 1, 2026-12-04 (6dcf213): a manifest line whose job passed in the CI is read, kept and replayed as any other, with its head kept by a `refs/runs/` ref alone, as K19's shape shows; and the four sample manifests have no problem.
 
-[VERIFY]: none.
+Checked on 2026-12-10, for Slice 5: no commit has changed `src/distiller` since 6763be8; each of the five pilots' clones keeps every run of its runs file at `refs/runs/<run id>`, 2,525 of EvoScientist's, 1,071 of academic-commercialization-agent's, 4,209 of clangen's, 2,330 of genai-prices' and 4,577 of kitaru's, and every row of its CSV at `refs/window/<run id>`, 300 in all, and no pull request of the five is in its CSV alone. In Slice 3's replay, the 22 runs that the tool rejected for the coverage at M left no coverage file, pydantic-settings' 15 with exit 1 and pydantic's 7 with exit 139, so that the exit code alone would not have told pydantic-settings' (note 108); in the check of the paired evaluation's copy, the recordings at genai-prices' #307, with exit 1, and at academic-commercialization-agent's #906, with exit 3, left no coverage data file (`notes/2026-12-10-paired-copy-check.md`). At the tip of each pilot's base branch, no `[tool.coverage.run]` omits the pilot's tests: EvoScientist's, academic-commercialization-agent's and clangen's `pyproject.toml` have none, and genai-prices' and kitaru's set `source` to their packages; with coverage 7.16.2 and pytest-cov 7.1.0, the versions of Rule 4, `--cov=.` run from a fixture project's root measured its tests' file too, with its test's context, though the project's `[tool.coverage.run]` set `source` to its package.
+
+[VERIFY]: that the harness runs each suite from the root of its worktree, so that a `coverage_source` of `.` measures that worktree, as K20 needs: no test pinned it on 2026-12-10, and task 1 of Slice 5 pins it before the first record (D-043).
 
 ## Open questions
 - Failures inherited from the base branch. If the base branch was already red at the merge-base, the PR's run fails for reasons outside its diff and counts against the selector, and the rerun file reproduces them. Should a later slice read the base's results to set them apart? The same goes for a red run whose diff is empty: it is missed unless one of its failed tests is unmeasured.
