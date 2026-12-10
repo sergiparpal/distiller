@@ -404,3 +404,91 @@ https://docs.gitlab.com/releases/19/;
 https://docs.gitlab.com/releases/19/gitlab-19-7-released/;
 https://docs.gitlab.com/ci/testing/fail_fast_testing/;
 https://docs.gitlab.com/development/pipelines/.
+
+## Checked again, 2026-12-10
+
+As note 102 of `TASKS.md` asks before the next bet is written, and D-043 before
+the fifth, written after 2026-12-09, the agent read again what GitHub and
+GitLab had published, through two web searches and eight fetches of its own,
+with `curl` and a script that prints a page's visible text, as the checks of
+2026-12-02 and 2026-12-05 did (FACT, 2026-12-10). Nothing of the Distiller or
+of a pilot ran. The two searches found no announcement of either platform: one
+returned third-party actions that run the tests of changed files, guides, and
+the documentation of Datadog, CircleCI and MathWorks; the other, GitLab's
+documentation of its own pipelines, its handbook's page on test intelligence,
+and an epic of its quality engineering group whose title, "Enable selective E2E
+tests on GitLab merge requests", names GitLab's own merge requests, not opened.
+
+- GitHub, the changelog: `github.blog/changelog/month/12-2026/` still answers
+  200 at `blog.github.com/changelog/2026/`, the one index per year. It holds
+  925 entries of 2026, 27 of them of December: 3 of 2026-12-01, 4 of
+  2026-12-02, 6 of 2026-12-03, 6 of 2026-12-04, 1 of 2026-12-07, 5 of
+  2026-12-08 and 2 of 2026-12-09. The 8 of 2026-12-07 to 2026-12-09 are new
+  since the check of 2026-12-05. The 19 of the first four days are as many as
+  that check counted, though it split those of 2026-12-03 and 2026-12-04 as 4
+  and 8, where the index's dates and the entries' addresses now give 6 and 6;
+  why was not checked. Over every month of 2026, none of the index's titles or
+  category labels matches "test selection", "affected test", "test impact",
+  "test intelligence", "smarter test", "which tests", or "skip" or "select"
+  within twelve characters of "test", and the only title that names tests is
+  still "Changes to test merge commit generation for pull requests"
+  (2026-02-19).
+- GitHub, the entries' own text: the changelog's feed,
+  `blog.github.com/changelog/feed/`, holds the 10 most recent entries whole, in
+  `content:encoded`, from 2026-12-04 22:59Z to 2026-12-10 06:51Z, 2,455 words:
+  the 8 new ones, and 2 of 2026-12-04 that the feed held on 2026-12-05 too. No
+  entry announces, previews or mentions Actions, GitHub or Copilot selecting,
+  skipping or ordering tests by what a pull request changes, and none names
+  tests at all. Each "select" of the ten tells the reader to click something or
+  names the repositories that a dry run scans, and its two "skips" are Copilot
+  code review leaving out low-severity comments and Dependabot leaving out some
+  enterprises' repositories when it pauses alerts.
+- The only new entry that names Actions, "Secret scanning for GitHub Actions
+  workflow logs is generally available" (2026-12-08), read whole in the feed,
+  has secret scanning check a completed workflow run's logs for supported
+  providers' secrets and open alerts, beside the masking that Actions already
+  applies; it names no test (FACT).
+- GitLab: `docs.gitlab.com/releases/19/` still gives 19.6 as the latest release
+  and 19.7 as upcoming, as on 2026-12-05. 19.7's page now holds ten features,
+  three more than the seven of that check, all three on GitLab Duo: images
+  attached in Agentic Chat, websites blocked from its web search, and a guided
+  setup for groups. The only feature that names tests is still "Search test
+  results across pipeline jobs", which searches what a pipeline already ran;
+  none of the ten picks a test to run, and none matches "test selection",
+  "affected", "impact", "fail fast", "RSpec", "changed files" or "predictive".
+- GitLab, Fail fast testing: unchanged in substance, in the lines that the
+  checks of 2026-12-02 and 2026-12-05 quoted: "Tier: Premium, Ultimate", the
+  specs "most relevant to your merge request changes", "Ruby on Rails projects
+  that use RSpec", the `Verify/FailFast` template and the `test_file_finder`
+  gem that "maps changed files to their related spec files", the `.pre` stage,
+  and merged results pipelines among its prerequisites. The page still carries
+  no date [VERIFY].
+- GitLab, its own pipelines: `docs.gitlab.com/development/pipelines/` still
+  holds the lines that the check of 2026-12-05 quoted, from the `detect-tests`
+  job that picks the tests to run "based on the files that changed in the given
+  MR" to "Predictive selection cannot trace these files", and still no date.
+  The handbook's "Test Intelligence" page, found by the second search and read
+  for this question alone, describes what the Engineering Productivity team,
+  "the owner of pipeline configuration for the GitLab project", runs on that
+  project's merge requests: predictive RSpec and Jest jobs by test mapping, a
+  fail-fast job, failed tests re-run early, and jobs chosen by rules and
+  labels. For customers it names the Fail fast template alone: "Premium GitLab
+  customers, who wish to incorporate the Fail-Fast job into their Ruby
+  projects, can set it up with our Verify/Failfast template." It was last
+  modified on 2026-03-06, when it moved within the handbook (FACT).
+
+So nothing changed since 2026-12-05 in what either platform gives its users: on
+GitHub Actions and GitLab, neither gives affected-test selection away, and C6's
+fatal objection 1 does not hold. GitLab's own pipelines and its handbook's page
+are how GitLab develops GitLab, as the check of 2026-12-05 said of the first
+(OPINION); whether a project's own pipeline counts for C6's objection stays the
+user's to say. The fifth bet, written next, can stand on this check, from pages
+read on 2026-12-10; one written after news of either takes it again.
+
+Sources: https://blog.github.com/changelog/2026/;
+https://blog.github.com/changelog/feed/;
+https://docs.gitlab.com/releases/19/;
+https://docs.gitlab.com/releases/19/gitlab-19-7-released/;
+https://docs.gitlab.com/ci/testing/fail_fast_testing/;
+https://docs.gitlab.com/development/pipelines/;
+https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/developer-experience/test-intelligence/.
