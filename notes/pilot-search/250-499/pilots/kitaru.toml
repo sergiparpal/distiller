@@ -12,7 +12,7 @@
 # installs lives under the home, which the suite's sandbox hides (2026-11-22).
 project = "kitaru"
 repository = "zenml-io/kitaru"
-base_branch = "main"
+base_branch = "develop"
 job = "test (py312-cli)"
 python = "3.12"
 environment = [
