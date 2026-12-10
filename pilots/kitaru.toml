@@ -1,0 +1,50 @@
+# zenml-io/kitaru, replayed with no network by Slice 5's harness (D-043). Its
+# job, "test (py312-cli)" of the workflow "CI", runs `uv sync --frozen --extra
+# server --extra otel --extra cli --extra worker`, then `uv run pytest
+# tests/cli tests/scripts`, given here as testpaths so that a rerun runs only
+# its tests; at its oldest red head the job synced the cli and worker extras
+# alone and ran tests/cli, and pytest skips tests/scripts where it is missing.
+# The job adds no pytest option in a pull request's run. Its lock holds no
+# pytest-timeout at any red head, which the harness adds, and pytest-xdist at 6
+# of its 30.
+# Some of its scripts' tests run Node or jq, which the job's runner has, or
+# skip themselves without them: the checks' first pass, with neither, failed 7
+# tests of tests/scripts/test_typescript_packages.py at its newest base commit
+# for want of Node. This machine's Node, v24.15.0, is under the home, which
+# the suite's sandbox hides, so a copy of it goes in the environment's bin,
+# which each suite run puts first on its PATH; jq is in /usr/bin, which the
+# user installed with apt (D-046).
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+# D-024's rule deselected 2 tests in its checks run again with this machine's
+# Node and jq, where it had deselected 9 without them (D-046), each of which
+# failed in at least one of four suite runs, two at each of the two base
+# commits whose environments were built, so whatever a pull request changes
+# (notes/pilot-search/250-499/kitaru-feasibility.json): they are --deselect
+# options of pytest, fixed before the first record (D-043). The coverage at M
+# measures all of the repository's Python, with coverage_source ".", which
+# replaces the source that its pyproject's [tool.coverage.run] sets (checked on
+# 2026-12-10), and not its package alone, src/kitaru, which the paired
+# evaluation's copy keeps (D-043, D-047). No floor configuration: the default
+# patterns alone (D-043).
+project = "kitaru"
+repository = "zenml-io/kitaru"
+base_branch = "develop"
+job = "test (py312-cli)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--extra", "server", "--extra", "otel", "--extra", "cli", "--extra", "worker", "--python", "/usr/bin/python3.12"],
+    ["cp", "/home/sergi/.nvm/versions/node/v24.15.0/bin/node", ".venv/bin/node"],
+]
+pytest = [
+    "-o",
+    "testpaths=tests/cli tests/scripts",
+    "--deselect",
+    "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.agents/skills]",
+    "--deselect",
+    "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]",
+]
+coverage_source = "."
+seconds_per_test = 120
+adds_timeout_plugin = true
