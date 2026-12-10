@@ -1,0 +1,202 @@
+{
+ "project": "clangen",
+ "heads_not_in_clone": [],
+ "environments": [
+  {
+   "commit": "bdfbce20c66d9f91f97c6083d2005b54967f9632",
+   "exit_code": 0,
+   "seconds": 4.782402316996013
+  },
+  {
+   "commit": "6c052ee4419f841c46302618ca7d18a0fdc7499e",
+   "exit_code": 0,
+   "seconds": 4.541144568007439
+  }
+ ],
+ "bases": [
+  {
+   "run_id": "30680451680",
+   "base": "1a3824301912491bcc375d6eb3404b1fff2eb51f",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/test_interactions.py::RelationshipConstraints::test_parent_child_combo"
+     ]
+    },
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/test_interactions.py::RelationshipConstraints::test_parent_child_combo"
+     ]
+    }
+   ]
+  },
+  {
+   "run_id": "34791610142",
+   "base": "0df9a6ff1cde1f3bedceff249e216d10a35b0a26",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/test_interactions.py::SingleInteractionCatConstraints::test_status",
+      "tests/test_interactions.py::SingleInteractionCatConstraints::test_trait"
+     ]
+    },
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/test_interactions.py::SingleInteractionCatConstraints::test_background",
+      "tests/test_interactions.py::SingleInteractionCatConstraints::test_status",
+      "tests/test_interactions.py::SingleInteractionCatConstraints::test_trait"
+     ]
+    }
+   ]
+  },
+  {
+   "run_id": "46212251142",
+   "base": "60f0e78ad5fae3c4f6f812a748b6d5740f22a1e4",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 0,
+     "failed": []
+    },
+    {
+     "exit_code": 0,
+     "failed": []
+    }
+   ]
+  }
+ ],
+ "deselected": [
+  "tests/test_interactions.py::RelationshipConstraints::test_parent_child_combo",
+  "tests/test_interactions.py::SingleInteractionCatConstraints::test_background",
+  "tests/test_interactions.py::SingleInteractionCatConstraints::test_status",
+  "tests/test_interactions.py::SingleInteractionCatConstraints::test_trait"
+ ],
+ "sample": [
+  {
+   "pull_request": "4793",
+   "run_id": "30680451680",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/test_events.py::TestEvents::test_bulk_skip"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "5638",
+   "run_id": "31259964358",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "4771",
+   "run_id": "32253771793",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "5931",
+   "run_id": "33330183241",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "5971",
+   "run_id": "33723559086",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/test_patrols.py::TestOutcomeExecution::test_joining_clan"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "6142",
+   "run_id": "35685622625",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 7
+   },
+   "rerun": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "failed_twice": [],
+   "red": false
+  },
+  {
+   "pull_request": "6195",
+   "run_id": "36623279766",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "6172",
+   "run_id": "38195622015",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "6324",
+   "run_id": "39539365577",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "6473",
+   "run_id": "46212251142",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  }
+ ],
+ "red_in_sample": 2
+}

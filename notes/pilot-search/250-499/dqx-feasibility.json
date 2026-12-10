@@ -1,0 +1,194 @@
+{
+ "project": "dqx",
+ "heads_not_in_clone": [],
+ "environments": [
+  {
+   "commit": "9f05029cd195579389d03797089a1452fdc0a2ae",
+   "exit_code": 2,
+   "seconds": 2.0986564609920606,
+   "output_tail": "$ uv tool run --from uv==0.11.2 uv sync --frozen --all-extras --python /usr/bin/python3.12\nDownloading uv (23.4MiB)\n Downloaded uv\nInstalled 1 package in 11ms\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "commit": "ff0320a8fd44543e2d86b4d974f3d394e3f72bad",
+   "exit_code": 0,
+   "seconds": 12.22926563200599
+  }
+ ],
+ "bases": [
+  {
+   "run_id": "22416635665",
+   "base": "435459f11a8c99d3dc1550134acc21d3eb1fed1e",
+   "build": 2,
+   "runs": [],
+   "output_tail": "$ uv tool run --from uv==0.11.2 uv sync --frozen --all-extras --python /usr/bin/python3.12\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "run_id": "29208704282",
+   "base": "87a1c5e63409abe87176327478f6f3ec3d5d908d",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/unit/test_cli_extras.py::test_cli_runs_from_fresh_cli_only_venv"
+     ]
+    },
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/unit/test_cli_extras.py::test_cli_runs_from_fresh_cli_only_venv"
+     ]
+    }
+   ]
+  },
+  {
+   "run_id": "48305180434",
+   "base": "0e4841b3427625f4b365b43958f9144bde85dc64",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 0,
+     "failed": []
+    },
+    {
+     "exit_code": 0,
+     "failed": []
+    }
+   ]
+  }
+ ],
+ "deselected": [
+  "tests/unit/test_cli_extras.py::test_cli_runs_from_fresh_cli_only_venv"
+ ],
+ "sample": [
+  {
+   "pull_request": "990",
+   "run_id": "22416635665",
+   "build": 2,
+   "output_tail": "$ uv tool run --from uv==0.11.2 uv sync --frozen --all-extras --python /usr/bin/python3.12\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "1052",
+   "run_id": "22508212513",
+   "build": 2,
+   "output_tail": "$ uv tool run --from uv==0.11.2 uv sync --frozen --all-extras --python /usr/bin/python3.12\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "1078",
+   "run_id": "24405463996",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "1092",
+   "run_id": "24521998403",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "1173",
+   "run_id": "25739363079",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "failed_twice": [
+    "tests/unit/test_app_backend.py::TestRulesCatalogService::test_get_returns_entry_when_found",
+    "tests/unit/test_app_backend.py::TestRulesCatalogService::test_save_raises_when_all_duplicates"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "1423",
+   "run_id": "30987949345",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "failed_twice": [],
+   "red": false
+  },
+  {
+   "pull_request": "1428",
+   "run_id": "31686191244",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "1567",
+   "run_id": "37021767934",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 10
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 10
+   },
+   "failed_twice": [
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_adds_limit_clause_for_a_row_sample",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_executes_correct_sql",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_from_sql_accepts_safe_select_with_cte",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_from_sql_embeds_query_in_ddl",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_from_sql_returns_fqn",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_quotes_identifiers",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_raises_on_sql_failure",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_returns_fqn",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_uses_tablesample_for_a_percent_sample",
+    "tests/unit/test_app_backend.py::TestViewService::test_create_view_without_a_sample_scans_the_whole_table"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "1665",
+   "run_id": "41687543751",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/unit/test_app_backend.py::TestMigrationRunner::test_run_all_applies_all_when_none_applied"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "1820",
+   "run_id": "48305180434",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  }
+ ],
+ "red_in_sample": 3
+}

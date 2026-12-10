@@ -1,0 +1,130 @@
+{
+ "project": "avd",
+ "heads_not_in_clone": [],
+ "environments": [
+  {
+   "commit": "3af6be6a79ffba67aa709f437706cd13b14a9ab6",
+   "exit_code": 1,
+   "seconds": 0.06840422400273383,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "commit": "7f5f6bccf126514c67a83372a942f1dec6cec227",
+   "exit_code": 0,
+   "seconds": 26.20145146700088
+  }
+ ],
+ "bases": [
+  {
+   "run_id": "30547431179",
+   "base": "560b92cc08485ea31ff3534794795903b969d3f6",
+   "build": 1,
+   "runs": [],
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "run_id": "44241382291",
+   "base": "f3732e4698405e1f05590ce6d6c9af2fe025fb0d",
+   "build": 1,
+   "runs": [],
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "run_id": "47864968527",
+   "base": "66e8f2678fadce676c3bacc2e65bf8b1e1b47970",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 0,
+     "failed": []
+    },
+    {
+     "exit_code": 0,
+     "failed": []
+    }
+   ]
+  }
+ ],
+ "deselected": [],
+ "sample": [
+  {
+   "pull_request": "7303",
+   "run_id": "30547431179",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7364",
+   "run_id": "32408512730",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7047",
+   "run_id": "34117850469",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7476",
+   "run_id": "35979389976",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7314",
+   "run_id": "43023084490",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7620",
+   "run_id": "44243725379",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7782",
+   "run_id": "45625441979",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7806",
+   "run_id": "46791964145",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7799",
+   "run_id": "47083204358",
+   "build": 1,
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --all-packages --no-default-groups --group pytest --group coverage --python /usr/bin/python3.12\nerror: Unable to find lockfile at `uv.lock`, but `--frozen` was provided. To create a lockfile, run `uv lock` or `uv sync` without the flag.\n"
+  },
+  {
+   "pull_request": "7856",
+   "run_id": "47864968527",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 8
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 8
+   },
+   "failed_twice": [
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[ebgp-ipv4-l3_interfaces]",
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[ebgp-ipv4-l3_port_channels]",
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[ebgp-ipv6-l3_interfaces]",
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[ebgp-ipv6-l3_port_channels]",
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[none-ipv4-l3_interfaces]",
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[none-ipv4-l3_port_channels]",
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[none-ipv6-l3_interfaces]",
+    "python-avd/tests/pyavd/test_non_underlay_bgp_policies.py::test_non_underlay_node_does_not_generate_bgp_policies[none-ipv6-l3_port_channels]"
+   ],
+   "red": true
+  }
+ ],
+ "red_in_sample": 1
+}
