@@ -1,0 +1,26 @@
+# ClanGenOfficial/clangen, for D-024's checks of a finalist, not for a replay.
+# Its job, "unittest (3.12)" of the workflow "Tests", runs `uv sync`, here
+# with `--frozen`, and then `uv run python -m unittest` on thirteen test
+# files, which pytest runs here, given as testpaths so that a rerun runs only
+# its tests; pytest is in the project's dev group, which uv syncs by default.
+# The list changed over time: at the oldest red head it named
+# tests/test_save.py and not three of today's files, which pytest skips where
+# they are missing. The job sets SDL_VIDEODRIVER=dummy and SDL_AUDIODRIVER=disk,
+# which do not reach a suite run, whose variables are HOME, PATH and LANG
+# alone (Rule 5). Its lock holds no pytest-timeout at any red head, which the
+# harness adds.
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+project = "clangen"
+repository = "ClanGenOfficial/clangen"
+base_branch = "development"
+job = "unittest (3.12)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--python", "/usr/bin/python3.12"],
+]
+pytest = ["-o", "testpaths=tests/test_cruel_season.py tests/test_relation_events.py tests/test_group_interaction.py tests/test_interactions.py tests/test_conditions.py tests/test_utility.py tests/test_cat.py tests/test_event_filters.py tests/test_new_cat_creation.py tests/test_patrols.py tests/test_lang.py tests/test_events.py tests/test_focus.py"]
+coverage_source = "scripts"
+seconds_per_test = 120
+adds_timeout_plugin = true

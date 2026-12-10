@@ -1,0 +1,27 @@
+# databrickslabs/dqx, for D-024's checks of a finalist, not for a replay. Its
+# job, "ci (3.12)" of the workflow "build", sets up uv 0.11.2, and 23 of its
+# 29 red heads ask in their pyproject for `~=0.11.0`; it runs `make test`,
+# `uv run --exact --all-extras pytest -n auto --timeout 60 --durations 20
+# --cov ... tests/unit/` with UV_FROZEN=1. Here uv 0.11.2 syncs the same
+# environment, `uv sync --frozen --all-extras`, exact by default, and pytest
+# runs tests/unit, given as testpaths so that a rerun runs only its tests,
+# serially: pytest-xdist is missing from the lock at 2 red heads, and its 4
+# oldest red heads predate its uv.lock, of 2026-03-05. The job's
+# `--timeout 60` is left to the harness's own limit, and the build
+# constraints that its Makefile exports are not given [VERIFY]. pytest-timeout
+# is missing from the lock at 2 red heads, so the harness adds it.
+# The system's Python 3.12 builds every environment here: an interpreter that
+# uv installs lives under the home, which the suite's sandbox hides
+# (2026-11-22).
+project = "dqx"
+repository = "databrickslabs/dqx"
+base_branch = "main"
+job = "ci (3.12)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.11.2", "uv", "sync", "--frozen", "--all-extras", "--python", "/usr/bin/python3.12"],
+]
+pytest = ["-o", "testpaths=tests/unit"]
+coverage_source = "databricks.labs.dqx"
+seconds_per_test = 120
+adds_timeout_plugin = true

@@ -1,0 +1,24 @@
+# zenml-io/kitaru, for D-024's checks of a finalist, not for a replay. Its
+# job, "test (py312-cli)" of the workflow "CI", runs `uv sync --frozen --extra
+# server --extra otel --extra cli --extra worker`, then `uv run pytest
+# tests/cli tests/scripts`, given here as testpaths so that a rerun runs only
+# its tests; at its oldest red head the job synced the cli and worker extras
+# alone and ran tests/cli, and pytest skips tests/scripts where it is
+# missing. The job adds no pytest option in a pull request's run. Its lock
+# holds no pytest-timeout at any red head, which the harness adds, and
+# pytest-xdist at 6 of its 30.
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+project = "kitaru"
+repository = "zenml-io/kitaru"
+base_branch = "main"
+job = "test (py312-cli)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--extra", "server", "--extra", "otel", "--extra", "cli", "--extra", "worker", "--python", "/usr/bin/python3.12"],
+]
+pytest = ["-o", "testpaths=tests/cli tests/scripts"]
+coverage_source = "kitaru"
+seconds_per_test = 120
+adds_timeout_plugin = true

@@ -1,0 +1,23 @@
+# pydantic/genai-prices, for D-024's checks of a finalist, not for a replay.
+# Its job, "test py3.12" of the workflow "CI", runs `uv sync --frozen
+# --all-packages --all-extras` with uv 0.12.1, then `uv run pytest`, or at
+# older heads `make test`, on the testpaths of its pyproject, "tests"; a
+# later step syncs the lowest direct versions and runs pytest again, which is
+# left out. Its lock holds no pytest-timeout at any red head, which the
+# harness adds with the user's own uv, 0.11.23 on 2026-12-09, while 26 of its
+# 48 red heads ask in their pyproject for uv 0.12.1 or newer.
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+project = "genai-prices"
+repository = "pydantic/genai-prices"
+base_branch = "main"
+job = "test py3.12"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--all-packages", "--all-extras", "--python", "/usr/bin/python3.12"],
+]
+pytest = []
+coverage_source = "genai_prices"
+seconds_per_test = 120
+adds_timeout_plugin = true
