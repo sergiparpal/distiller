@@ -1,0 +1,241 @@
+{
+ "project": "genai-prices",
+ "heads_not_in_clone": [],
+ "environments": [
+  {
+   "commit": "5965ef17a4614302e5fe7915ad676cc4d85258c6",
+   "exit_code": 0,
+   "seconds": 2.183308391002356
+  },
+  {
+   "commit": "4bce1f3048bf2369c7a58057ee1ba6fa9834bec0",
+   "exit_code": 0,
+   "seconds": 2.056326762001845
+  }
+ ],
+ "bases": [
+  {
+   "run_id": "22911933823",
+   "base": "51a5b277dd05ec3f3bb606667636c64d95b35d59",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 0,
+     "failed": []
+    },
+    {
+     "exit_code": 0,
+     "failed": []
+    }
+   ]
+  },
+  {
+   "run_id": "33615722657",
+   "base": "235189ab996fed535d1b453de22404f16b4bfdcb",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 0,
+     "failed": []
+    },
+    {
+     "exit_code": 0,
+     "failed": []
+    }
+   ]
+  },
+  {
+   "run_id": "47739197486",
+   "base": "f0bee55443a5000d1813bb680b0663eed82f94ab",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 0,
+     "failed": []
+    },
+    {
+     "exit_code": 0,
+     "failed": []
+    }
+   ]
+  }
+ ],
+ "deselected": [],
+ "sample": [
+  {
+   "pull_request": "307",
+   "run_id": "22911933823",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "failed_twice": [
+    "tests/test_lifecycle.py::test_deprecated_flag_in_data_json",
+    "tests/test_lifecycle.py::test_removed_field_not_in_data_json"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "370",
+   "run_id": "25820307085",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "383",
+   "run_id": "27835684940",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "failed_twice": [
+    "tests/test_update_prices.py::test_update_prices_failed",
+    "tests/test_update_prices.py::test_update_prices_failed_stop"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "496",
+   "run_id": "29955297561",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/test_model_matching.py::test_model_matching[openai-gpt-4o-2024-05-13-expected77]"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "568",
+   "run_id": "32133243587",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 5
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 5
+   },
+   "failed_twice": [
+    "tests/test_extract_usage.py::test_usage_extractor_rejects_invalid_component_before_accumulation[-0.1]",
+    "tests/test_extract_usage.py::test_usage_extractor_rejects_invalid_component_before_accumulation[-1]",
+    "tests/test_extract_usage.py::test_usage_extractor_rejects_invalid_component_before_accumulation[True]",
+    "tests/test_extract_usage.py::test_usage_extractor_rejects_invalid_component_before_accumulation[inf]",
+    "tests/test_extract_usage.py::test_usage_extractor_rejects_invalid_component_before_accumulation[nan]"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "683",
+   "run_id": "33830703846",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/test_dataset.py::test_usages_dataset_is_up_to_date"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "802",
+   "run_id": "38869230508",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/test_dataset.py::test_usages_dataset_is_up_to_date"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "934",
+   "run_id": "42848538173",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 3
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 3
+   },
+   "failed_twice": [
+    "tests/test_price_update_workflows.py::test_provider_allowlist_matches_manifest",
+    "tests/test_price_update_workflows.py::test_targeted_request_uses_all_provider_files_and_the_trusted_host_set",
+    "tests/test_price_update_workflows.py::test_weekly_publication_scope_gate_runs_before_safe_outputs"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "975",
+   "run_id": "45495281092",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/test_manual_update_notes.py::test_skipping_unreadable_row_skips_a_row_whose_values_do_not_parse"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "1036",
+   "run_id": "47739197486",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 4
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 4
+   },
+   "failed_twice": [
+    "tests/test_dataset.py::test_usages_dataset_is_up_to_date",
+    "tests/test_price_update_workflows.py::test_provider_allowlist_matches_manifest",
+    "tests/test_price_update_workflows.py::test_targeted_request_uses_all_provider_files_and_the_trusted_host_set",
+    "tests/test_price_update_workflows.py::test_weekly_publication_scope_gate_runs_before_safe_outputs"
+   ],
+   "red": true
+  }
+ ],
+ "red_in_sample": 9
+}

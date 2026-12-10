@@ -1,0 +1,49 @@
+project,pull_request,run_id,run_started,head,job,failed_steps
+genai-prices,307,22911933823,2026-03-10T16:05:13Z,5965ef17a4614302e5fe7915ad676cc4d85258c6,"failed, steps no longer given",
+genai-prices,313,22977230169,2026-03-11T22:21:31Z,e2398331d64ba99aa325a7e8f96fd9dc9ca09166,"failed, steps no longer given",
+genai-prices,316,23255909398,2026-03-18T16:38:50Z,40e7822888432d4b7601b49b6279d260f8d46bbf,"failed, steps no longer given",
+genai-prices,321,23446941268,2026-03-23T16:00:58Z,06d971098e25ac76f722a542497f06a9b08bfffa,"failed, steps no longer given",
+genai-prices,364,25744288484,2026-05-12T15:23:51Z,4a781d366d375e41fae88f7a6ca48a3dc3e5c669,"failed, steps no longer given",
+genai-prices,370,25820307085,2026-05-13T19:03:35Z,646bd3c9740790c2d1b7245f47b33844229431d9,"failed, steps no longer given",
+genai-prices,369,25864188029,2026-05-14T13:57:58Z,d8886725ffd1fcd9728e05a6f418ba9c5ee7456d,"failed, steps no longer given",
+genai-prices,365,25867178987,2026-05-14T14:56:02Z,6551583e772170102415fdb43079a1decec64faa,"failed, steps no longer given",
+genai-prices,401,27241211319,2026-06-09T22:57:20Z,afe12c130e8402d81ad9a04988a69353c1550cd3,failed in a test step,Run make test
+genai-prices,412,27789343402,2026-06-18T21:06:44Z,b86f62760af33393f06999028be58867eccfd520,failed in a test step,Run make test
+genai-prices,383,27835684940,2026-06-19T15:52:35Z,429ac22955cc91ec135671b16aea772f0ddfc301,failed in a test step,Run make test
+genai-prices,415,28026973319,2026-06-23T12:42:02Z,b8e5266c4536fce995dd33f8b2b954d1b72d1b71,failed in a test step,Run make test
+genai-prices,418,28112540875,2026-06-24T16:10:59Z,dbfba58e7cbf157e9efa43a4dc9b68b6c7bdbccb,failed in a test step,Run make test
+genai-prices,437,28546103809,2026-07-01T20:35:46Z,afcbcc1ad4efb328b6b1669e96ce64be865bd96c,failed in a test step,Run make test
+genai-prices,444,28574970132,2026-07-02T08:03:41Z,338c044fde4bc0be297e8026a49b2c2544e91306,failed in a test step,Run make test
+genai-prices,351,29944844623,2026-07-22T18:01:03Z,3a4df1fe3a5e738e6939a75607e0072b97cf3203,"failed, steps no longer given",
+genai-prices,496,29955297561,2026-07-22T20:28:56Z,160af2371a18a3e163466ffd4977f5dce473bd8e,"failed, steps no longer given",
+genai-prices,513,30456719133,2026-07-29T13:35:37Z,10dd020cbc232a06ddc71da8569c566aecb57e31,"failed, steps no longer given",
+genai-prices,523,30456794876,2026-07-29T13:36:35Z,b3f573ca7f20e7d1bd8b7359ed86b62a31fffd2f,"failed, steps no longer given",
+genai-prices,512,30537321947,2026-07-30T11:07:15Z,d4f2be509dccbb0fbfbe6936be6f3b2d38563443,"failed, steps no longer given",
+genai-prices,531,30585196391,2026-07-30T21:54:10Z,34e87b1f8db8c270001826fcd9a2a4ef55b7e1ef,"failed, steps no longer given",
+genai-prices,568,32133243587,2026-08-18T11:44:40Z,a92530f15043342c1f0bb61d30aa31b432e14017,failed in a test step,Run make test
+genai-prices,600,32734827028,2026-08-24T13:48:07Z,1fd7ee4d5d89f9e06c2d469b496eb517ab285617,failed in a test step,Run make test
+genai-prices,404,33595806039,2026-09-02T05:43:05Z,20f47f42296eca37b6811574b2f12d5b6a256e75,failed in a test step,Run make test
+genai-prices,672,33615722657,2026-09-02T09:44:01Z,61b2c4d2780785f95ddf5d677d2eafedda9f4818,failed in a test step,Run make test
+genai-prices,677,33637383935,2026-09-02T13:42:34Z,b1b9fd3093c0329b518940d5e1659c54fb4bdddb,failed in a test step,Run make test
+genai-prices,683,33830703846,2026-09-04T02:45:28Z,46489b2d53e9945ef9c46e127f163e0180398092,failed in a test step,Run make test
+genai-prices,700,35131047187,2026-09-16T17:54:16Z,7fc3be24ffe2e54e6eeacc2046b4c2c0b064f7b3,failed in a test step,Run make test
+genai-prices,704,35303815559,2026-09-18T03:36:03Z,c59ca0a125f0146498e235f4f1bed08f75f46922,failed in a test step,Run make test
+genai-prices,730,36546554422,2026-09-29T09:02:23Z,515d46a297105679a5d5f7360d50bc7adaab39be,failed in a test step,Run make test
+genai-prices,789,38674947138,2026-10-15T03:11:18Z,cc148cc59b25618a3dc0a3a140e91e26a9d70d6f,failed in a test step,Run make test
+genai-prices,802,38869230508,2026-10-16T07:45:23Z,05d47eb20d9bca39d77e6470b3d96eac9657e288,failed in a test step,Run make test
+genai-prices,838,39259429640,2026-10-19T13:21:18Z,561e923bb77a1495336e39b91e13ee14b5970843,failed in a test step,Run uv run pytest
+genai-prices,846,39356476760,2026-10-20T01:59:46Z,7ef82501458b8a7e59fcab486e339b5a84b0d759,failed in a test step,Run uv run pytest
+genai-prices,983,39475790488,2026-10-20T18:33:31Z,80428e734fa59f11ac26f26ea239bf7645a6fce2,failed in a test step,Run uv run pytest
+genai-prices,909,41632276378,2026-11-03T12:01:44Z,4deb12ab2063c28733455c58b9d847e2c5e8a13a,failed in a test step,Run uv run pytest
+genai-prices,927,42691343203,2026-11-09T20:16:13Z,50dce4e7fbf3590effbd74bfacc72ccd3e835bdf,failed in a test step,Run uv run pytest
+genai-prices,934,42848538173,2026-11-10T15:50:19Z,a55ee56b3e4c6954ad5f8cc8ee04f1dcad7eb62d,failed in a test step,Run uv run pytest
+genai-prices,943,43579369526,2026-11-14T09:11:29Z,d7709688e9b6882b33784ebe2af01b379eb233c5,failed in a test step,Run uv run pytest
+genai-prices,962,44742079331,2026-11-20T13:11:10Z,397d414833d701546060c3c702fc13b2d2d05356,failed in a test step,Run uv run pytest
+genai-prices,966,44921484164,2026-11-21T15:52:26Z,ef897f8908574994c517eff2feb91d16748181bd,failed in a test step,Run uv run pytest
+genai-prices,974,45485816288,2026-11-24T20:55:33Z,64c9b00439bbc0d4ee51b343b8ef121a308394e4,failed in a test step,Run uv run pytest
+genai-prices,975,45495281092,2026-11-24T21:51:34Z,11b8f009d3362cf32015229fc5ee377d07e1e521,failed in a test step,Run uv run pytest
+genai-prices,1005,46627108259,2026-12-01T10:29:37Z,f95b0f227315b0e8beb37ffb0896e725667df7f5,failed in a test step,Run uv run pytest
+genai-prices,1009,46831515914,2026-12-02T07:18:00Z,ae8381f8467c9c531f457b91a6925905e4d927b2,failed in a test step,Run uv run pytest
+genai-prices,1019,47091770608,2026-12-03T11:01:00Z,90081c82c94d375d055e4e771ba834c48860ea53,failed in a test step,Run uv run pytest
+genai-prices,1033,47708734300,2026-12-06T22:13:12Z,d20647834f3cd258b6b74c7da7142743f7619594,failed in a test step,Run uv run pytest
+genai-prices,1036,47739197486,2026-12-07T02:58:57Z,4bce1f3048bf2369c7a58057ee1ba6fa9834bec0,failed in a test step,Run uv run pytest

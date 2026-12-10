@@ -1,0 +1,27 @@
+# aristanetworks/avd, for D-024's checks of a finalist, not for a replay. Its
+# job, "Test pyavd (Python 3.12)" of the workflow "Collection code testing",
+# runs `uv sync --locked --all-packages --no-default-groups --group pytest
+# --group coverage`, here with `--frozen`, installs its coverage plugins
+# without their dependencies, builds its schemas and templates, and runs
+# pytest on python-avd/tests with coverage, given here as testpaths so that a
+# rerun runs only its tests. uv.lock is at its root since 2026-12-04, at 2 of
+# its 29 red heads; before, the job ran tox, which installs from requirements
+# files. Its lock holds no pytest-timeout, which the harness adds.
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+project = "avd"
+repository = "aristanetworks/avd"
+base_branch = "devel"
+job = "Test pyavd (Python 3.12)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--all-packages", "--no-default-groups", "--group", "pytest", "--group", "coverage", "--python", "/usr/bin/python3.12"],
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "pip", "install", "--python", ".venv/bin/python", "--no-deps", "-e", "development/coverage_plugins"],
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "run", "--no-sync", "python", "python-avd/scripts/compile_templates.py"],
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "run", "--no-sync", "python", "python-avd/scripts/build_schemas.py"],
+]
+pytest = ["-o", "testpaths=python-avd/tests"]
+coverage_source = "pyavd"
+seconds_per_test = 120
+adds_timeout_plugin = true

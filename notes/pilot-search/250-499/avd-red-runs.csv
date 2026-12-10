@@ -1,0 +1,30 @@
+project,pull_request,run_id,run_started,head,job,failed_steps
+avd,7303,30547431179,2026-07-30T13:33:12Z,3af6be6a79ffba67aa709f437706cd13b14a9ab6,"failed, steps no longer given",
+avd,7327,31686888978,2026-08-13T09:30:18Z,1d0e01e2bdbf5f6bdab6af267503f8720f344def,"failed, steps no longer given",
+avd,7354,32272348683,2026-08-19T15:49:32Z,05e0376318ac5011024925c03f2883a4d4fe2372,"failed, steps no longer given",
+avd,7364,32408512730,2026-08-20T19:24:40Z,d2a93cd2983b9c67d7e8e1d1e0b2e25a315f120f,"failed, steps no longer given",
+avd,7394,33426043021,2026-08-31T18:37:26Z,cfec2d3a195980d613aa6d6ac2b728143c09846b,"failed, steps no longer given",
+avd,7365,33557183120,2026-09-01T20:45:35Z,dedeb13167abbd6dc29640c743966d8877f3e559,"failed, steps no longer given",
+avd,7047,34117850469,2026-09-07T11:40:43Z,aa6ba0f6a30b6ae224395aa65592fa026041af14,"failed, steps no longer given",
+avd,7447,35583878787,2026-09-21T09:32:28Z,02c1ec80880000843d1857e3aac1c76fb529fbe4,"failed, steps no longer given",
+avd,7308,35971132378,2026-09-24T07:43:06Z,2a7ee935c6372ac14fee0bd669c0212062f10f82,"failed, steps no longer given",
+avd,7476,35979389976,2026-09-24T09:08:07Z,2ac7213714812cfee2417e4094a22fe1dd8cbd89,"failed, steps no longer given",
+avd,7429,36039970255,2026-09-24T18:15:29Z,ac33ebec4dcab0018f333c10c7b50d2156c31091,"failed, steps no longer given",
+avd,7475,36546286421,2026-09-29T09:00:01Z,2dd8fd3e71a93632b6329487bfec12de73951015,"failed, steps no longer given",
+avd,7314,43023084490,2026-11-11T12:45:23Z,1ca13cbb288faba0ae490c94dbb400d18c3b4481,failed in a test step,Run pytest via tox for 3.12
+avd,7621,43367635379,2026-11-13T04:46:05Z,8a707daa1859f74c5080c5ba990c14e589458b0d,failed in a test step,Run pytest via tox for 3.12
+avd,7727,44241382291,2026-11-18T05:02:04Z,5712a40fbe757d86dc2c451bb94d2c0d428774f7,failed in a test step,Run pytest via tox for 3.12
+avd,7726,44243040481,2026-11-18T05:16:01Z,1da51bbf29ef2c3c1be62d0b6448c2ec88311afb,failed in a test step,Run pytest via tox for 3.12
+avd,7620,44243725379,2026-11-18T05:21:48Z,eece17ce4e8bf84bb84ce8a9e94f2ff37498cddf,failed in a test step,Run pytest via tox for 3.12
+avd,7731,44272277494,2026-11-18T09:03:00Z,9ff9abfb8d0fa27a4b7a9e012d997929c2204b1d,failed in a test step,Run pytest via tox for 3.12
+avd,7762,45117543717,2026-11-23T05:24:08Z,d96a00bff2009a9d9df22ef00fa2602215515d40,failed in a test step,Install test requirements
+avd,7782,45625441979,2026-11-25T13:37:10Z,dbb1ed954a17413e263f642d9461c40118d6414a,failed in a test step,Run pytest with coverage for Python 3.12
+avd,7721,46355832731,2026-11-30T04:51:04Z,f925966dc1d338cbc087794cc341a0ff9a8c1945,failed in a test step,Run pytest with coverage for Python 3.12
+avd,7817,46759839471,2026-12-01T22:27:05Z,d8d0b168bf2d1374cbff2c2b34a67632b02d1fa6,failed in a test step,Run pytest with coverage for Python 3.12
+avd,7806,46791964145,2026-12-02T02:02:19Z,1fae8174b9249271ef89f3af107afb6d96c52239,failed in a test step,Run pytest with coverage for Python 3.12
+avd,7440,47045941689,2026-12-03T05:53:53Z,ecebee3466b6e1477d7ab209d6a8b1bd254c6a7d,failed in a test step,Run pytest with coverage for Python 3.12
+avd,7725,47070932020,2026-12-03T08:55:09Z,14e373ab222485e41f09593357a69921576bbcf7,failed in another step,Set up uv and Python
+avd,7799,47083204358,2026-12-03T10:09:21Z,2a277c366b6b4e151e78de2935ffcf92d8b17885,failed in a test step,Run pytest with coverage for Python 3.12
+avd,7201,47296237860,2026-12-04T08:17:27Z,eb654f9c1835dca44b1d8d73596ca04ce08356e1,failed in a test step,Install locked test requirements
+avd,7841,47316095286,2026-12-04T10:27:26Z,d9c4eb52330e8132abba71cb4388d5ab96878365,failed in a test step,Run pytest with coverage for Python 3.12
+avd,7856,47864968527,2026-12-07T16:19:19Z,7f5f6bccf126514c67a83372a942f1dec6cec227,failed in a test step,Run pytest with coverage for Python 3.12

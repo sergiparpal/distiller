@@ -1,0 +1,225 @@
+{
+ "project": "kitaru",
+ "heads_not_in_clone": [],
+ "environments": [
+  {
+   "commit": "53f94dc4fc0c5f2d0a4788171af32e79ce1a0df5",
+   "exit_code": 0,
+   "seconds": 1.580257271998562
+  },
+  {
+   "commit": "f35235d557d80a06c8f4324fc91c9bcb78b60b87",
+   "exit_code": 0,
+   "seconds": 1.4126080939895473
+  }
+ ],
+ "bases": [
+  {
+   "run_id": "31080353668",
+   "base": "6d1c9bec3a1fc5fc938627b7656890c77de3fbc6",
+   "build": 2,
+   "runs": [],
+   "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --extra server --extra otel --extra cli --extra worker --python /usr/bin/python3.12\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Extra `server` is not defined in the `optional-dependencies` table for `kitaru`\n"
+  },
+  {
+   "run_id": "32042108803",
+   "base": "440a6e1b2bee7868ab2ab714c23503bfed102dec",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 0,
+     "failed": []
+    },
+    {
+     "exit_code": 0,
+     "failed": []
+    }
+   ]
+  },
+  {
+   "run_id": "44029865000",
+   "base": "1501489c92b4fe34dc644e0b653684f66aff13c5",
+   "build": 0,
+   "runs": [
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.agents/skills]",
+      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]"
+     ]
+    },
+    {
+     "exit_code": 1,
+     "failed": [
+      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.agents/skills]",
+      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]"
+     ]
+    }
+   ]
+  }
+ ],
+ "deselected": [
+  "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.agents/skills]",
+  "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]"
+ ],
+ "sample": [
+  {
+   "pull_request": "611",
+   "run_id": "31080353668",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "683",
+   "run_id": "31110887442",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "690",
+   "run_id": "31182779571",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "699",
+   "run_id": "31383832033",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "716",
+   "run_id": "31528496051",
+   "build": 0,
+   "full_run": {
+    "exit_code": 0,
+    "failed": 0
+   },
+   "red": false
+  },
+  {
+   "pull_request": "840",
+   "run_id": "32349541534",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 18
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 18
+   },
+   "failed_twice": [
+    "tests/scripts/test_release_units.py::test_cli_json_commands_succeed[arguments0-units]",
+    "tests/scripts/test_release_units.py::test_cli_json_commands_succeed[arguments1-matrix]",
+    "tests/scripts/test_release_units.py::test_cli_json_commands_succeed[arguments2-unit]",
+    "tests/scripts/test_release_units.py::test_cli_json_commands_succeed[arguments3-status]",
+    "tests/scripts/test_release_units.py::test_cli_json_errors_are_structured",
+    "tests/scripts/test_release_units.py::test_cli_resolves_the_current_package_tag",
+    "tests/scripts/test_release_units.py::test_cli_text_commands_succeed[arguments0-SLUG\\tDISTRIBUTION\\tVERSION\\tDEFAULT\\tTAG]",
+    "tests/scripts/test_release_units.py::test_cli_text_commands_succeed[arguments1-python/kitaru/v]",
+    "tests/scripts/test_release_units.py::test_cli_text_commands_succeed[arguments2-Validated 10 release units.]",
+    "tests/scripts/test_release_units.py::test_each_unit_exposes_its_exact_release_critical_checks",
+    "tests/scripts/test_release_units.py::test_invalid_or_mismatched_package_tags_are_rejected[kitaru-v0.21.0-package tag]",
+    "tests/scripts/test_release_units.py::test_invalid_or_mismatched_package_tags_are_rejected[python/kitaru/v0.22.0-rc.1-canonical PEP 440]",
+    "tests/scripts/test_release_units.py::test_invalid_or_mismatched_package_tags_are_rejected[python/kitaru/v0.22.2-does not match manifest version]",
+    "tests/scripts/test_release_units.py::test_invalid_or_mismatched_package_tags_are_rejected[python/unknown/v0.1.0-unknown distribution]",
+    "tests/scripts/test_release_units.py::test_inventory_describes_exactly_the_ten_python_distributions",
+    "tests/scripts/test_release_units.py::test_inventory_versions_and_tags_match_project_manifests",
+    "tests/scripts/test_release_units.py::test_plugin_matrix_is_generated_from_the_nine_plugin_units",
+    "tests/scripts/test_release_units.py::test_text_and_json_outputs_contain_the_same_unit_identities"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "895",
+   "run_id": "33156531514",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 2
+   },
+   "failed_twice": [
+    "tests/scripts/test_release_units.py::test_core_development_reset_fails_before_partial_writes",
+    "tests/scripts/test_release_units.py::test_core_development_reset_updates_only_release_state"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "1073",
+   "run_id": "34616235325",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 1
+   },
+   "failed_twice": [
+    "tests/scripts/test_generate_sdk_docs.py::TestAllowlistConfiguration::test_api_models_allowlists_track_module_sources"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "1315",
+   "run_id": "38594252495",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 3
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 3
+   },
+   "failed_twice": [
+    "tests/cli/test_app.py::test_hyphen_leading_typo_is_not_blamed_on_output_flag[argv0--foo]",
+    "tests/cli/test_app.py::test_hyphen_leading_typo_is_not_blamed_on_output_flag[argv1--xo]",
+    "tests/cli/test_app.py::test_hyphen_leading_typo_is_not_blamed_on_output_flag[argv2---size]"
+   ],
+   "red": true
+  },
+  {
+   "pull_request": "1534",
+   "run_id": "44029865000",
+   "build": 0,
+   "full_run": {
+    "exit_code": 1,
+    "failed": 3
+   },
+   "rerun": {
+    "exit_code": 1,
+    "failed": 3
+   },
+   "failed_twice": [
+    "tests/cli/test_app.py::test_hyphen_leading_typo_is_not_blamed_on_output_flag[argv0--foo]",
+    "tests/cli/test_app.py::test_hyphen_leading_typo_is_not_blamed_on_output_flag[argv1--xo]",
+    "tests/cli/test_app.py::test_hyphen_leading_typo_is_not_blamed_on_output_flag[argv2---size]"
+   ],
+   "red": true
+  }
+ ],
+ "red_in_sample": 5
+}

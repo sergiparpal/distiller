@@ -1,0 +1,6761 @@
+{
+ "searched_on": "2026-12-09",
+ "search": "language:Python pushed:>=2026-11-09 archived:false stars:>=1000",
+ "star_ranges": [
+  [
+   1500,
+   1999
+  ],
+  [
+   1000,
+   1249
+  ],
+  [
+   1250,
+   1499
+  ],
+  [
+   2000,
+   2999
+  ],
+  [
+   3000,
+   3999
+  ],
+  [
+   4000,
+   7999
+  ],
+  [
+   8000,
+   null
+  ]
+ ],
+ "found_by_search": 4298,
+ "excluded": 3738,
+ "with_a_lock_file": 89,
+ "passing": 65,
+ "calls": 618,
+ "candidates": [
+  {
+   "repository": "0xInfection/TIDoS-Framework",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1872,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "233stone/vocotype-cli",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1042,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "42school/norminette",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1262,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "666ghj/BettaFish",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 42905,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "869413421/ai-moive-studio",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1682,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "aaPanel/aaPanel",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3090,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "abus-aikorea/voice-pro",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 13521,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "aeonfun/MiroShark",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1504,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "AgenticOrgLab/ExecOrchestra",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3216,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "agents-universe/agents-universe",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1138,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Agents365-ai/video-podcast-maker",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1748,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ahmetoner/whisper-asr-webservice",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3374,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "ahujasid/ableton-mcp",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3532,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "ahupp/python-magic",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2928,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "AI4Finance-Foundation/FinRL-Meta",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1971,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ail-project/ail-framework",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1074,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "aio-libs/aiocache",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1438,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "AIP-PUB/ACPs-community",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1282,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "airbnb/binaryalert",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1454,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "AIshihzong/awesome-reverse-engineer-anything",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1200,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "aixisstudio/Wiretap",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1124,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "akai-katto/dandere2x",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1508,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "AlayaLab/Evoke",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1032,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "alchaincyf/hermes-agent-orange-book",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5107,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "alex-petrenko/sample-factory",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1033,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "alibaba/lumenx",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1542,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "amap-cvlab/ABot-Recon",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1496,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "amap-cvlab/ABot-World",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2662,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "amazon-science/chronos-forecasting",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6499,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "anishathalye/git-remote-dropbox",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3134,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ansible-community/ara",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2023,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ant-intl/Falcon-TST",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1048,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "antonputra/tutorials",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4746,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "apekshik/anymachine",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1564,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "apple-aiml-research/ml-depth-pro-2",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1028,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "apple-aiml-research/ml-simplefold",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1045,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Aran404/SpotAPI",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1270,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ArchiveTeam/grab-site",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1619,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ARENA-education/ARENA_materials",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1452,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "arman-bd/guppylm",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4117,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "atilaahmettaner/tradingmcp",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5396,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "atong01/conditional-flow-matching",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2623,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "atpuxiner/fastapi-scaff",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1192,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "avenoxai/avenoxbeyin",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1182,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "awslabs/gluonts",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5268,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "axnsan12/drf-yasg",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3548,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "ayghri/i-have-adhd",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 65720,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "azavea/raster-vision",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2251,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "baidu-baige/LoongForge",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1043,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "baidu-baige/LoongSage",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1662,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "baidu/Unlimited-SVG",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4349,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "barracuda-fsh/pyobd",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1295,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "BBuf/tvm_mlir_learn",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2791,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bcmi/libcom",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1047,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "beancount/beancount",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6299,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "beautifulrem/forge-neo-remi",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3084,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "BeehiveInnovations/pal-mcp-server",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 11895,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "BeingBeyond/Being-H",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1157,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Belluxx/sharp-search",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1009,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Belval/pdf2image",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1978,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Belval/TextRecognitionDataGenerator",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3700,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Bert-JanP/Hunting-Queries-Detection-Rules",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1783,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bgavran/Category_Theory_Machine_Learning",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1558,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bilibili/GPT-SoVITS",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 64481,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bird-bench/BIRD-CRITIC-1",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1107,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bird-bench/BIRD-Interact",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1027,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bkerler/edl",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2757,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Blizaine/Maestro",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1104,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "blogminhquy/javis-os",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1041,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bndr/pipreqs",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7458,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "bojieli/ai-agent-book",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 61165,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "bojieli/ai-infra-book",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 8697,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "boringmarketer/boring-marketing-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1017,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "brenpoly/be-more-agent",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1164,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "brona/iproute2mac",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1069,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "browser-use/web-ui",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 16689,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "build123d/build123d",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4027,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "byJoey/cfnew",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 16888,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "caolvchong-top/twitter_download",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1109,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "capitalone/VulnHunter",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1211,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "cassandra/home-information",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1000,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "changyeyu/LLM-RL-Visualized",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5072,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "charent/ChatLM-mini-Chinese",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1741,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "chaseai-yt/claudex-loop",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3720,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "chengzeyi/Comfy-WaveSpeed",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1238,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "chengzeyi/stable-fast",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1305,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "chenmozhijin/LDDC",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1930,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "cheran-senthil/PyRival",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1290,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "chibisov/drf-extensions",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1548,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "chirpz-ai/pandaprobe",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2024,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Cicada000/VV",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2392,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Cimbali/pympress",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1711,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "CIRCL/AIL-framework",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1387,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "CITGuru/PyInquirer",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1996,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Claude-Guardian/Claude-Guardian",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2503,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Claw-AI-Lab/Claw-AI-Lab",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1215,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ContextLab/hypertools",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1893,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Continuum-AI-Corp/OrcaRouter-Lite",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4245,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Contrastive-LM/CLM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3258,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Coopydood/ultimate-macOS-KVM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1758,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Covex-Code/covex-neuron",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2123,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Coyote-A/ultimate-upscale-for-automatic1111",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1767,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "crystaldba/postgres-mcp",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3527,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "CSJianYang/Industrial-Coder",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1096,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "custom-components/remote_homeassistant",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1296,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "cvg/Hierarchical-Localization",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4288,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "cyber-xiaoya/cyber-xiaoya-live",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1870,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Cygnux-Labs/Tracekit",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1014,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "d4nj1/TLPUI",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1370,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "d78ui98/APKDeepLens",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1023,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "d8ahazard/sd_dreambooth_extension",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1883,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "dagoSte/squadra",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1266,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "danielbeach/data-engineering-practice",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3130,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "danielegrattarola/spektral",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2403,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "data-infra/cube-studio",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2654,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "DataArcTech/DataArc-SynData-Toolkit",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1788,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "dataelement/Clawith",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4199,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "datasets/covid-19",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1167,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "datawhalechina/dive-into-embodied-ai",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1018,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "datawhalechina/fun-rec",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7541,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "datawhalechina/how-agentic",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1329,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "decoderesearch/circuit-tracer",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2978,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "deepseek-ai/TileKernels",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2116,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "deepsense-ai/ragbits",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1679,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "deluge-torrent/deluge",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1809,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "Dgkncn/g1-acq-plus",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1103,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "DidierStevens/DidierStevensSuite",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2591,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "digitalsamba/agent-video-toolkit",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2990,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "disclose/bug-bounty-platforms",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1146,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "doccano/doccano",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 10827,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "docling-project/docling-graph",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1011,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "DoL-Lyra/Lyra",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1652,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "dottxt-ai/outlines",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 16039,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "dougiteixeira/proxmoxve",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1004,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Dpro-at/Tel-Agent",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1103,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "DrEAmSs59/CS2-insight-agent",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1009,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "dsta022/Loop-Engineering-for-VLA",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1030,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "duo-labs/py_webauthn",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1083,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "duyunzhoudyz/dyz-gongwen-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1044,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "dw-dengwei/daily-arXiv-ai-enhanced",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3054,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Ebazhanov/linkedin-skill-assessments-quizzes",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 28889,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ecederstrand/exchangelib",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1276,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "elastic/curator",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3074,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "EnableSecurity/wafw00f",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6622,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "eonsystemspbc/fly-brain",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1052,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "epsylon/ufonet",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2560,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "etesync/server",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1781,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "everyinfra/everyinfra-agent-plugins",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1486,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "everyinfra/seo-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1261,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "evhub/coconut",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4356,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "expo/skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4364,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "facebookincubator/AITemplate",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4731,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "facebookresearch/MobileLLM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1473,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "facundoolano/software-papers",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6642,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Fadi002/de4py",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1020,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "FANzR-arch/Numerologist_skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2315,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "farridav/django-jazzmin",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1886,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "FatihMakes/Mark-LVIII",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2554,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "FederatedAI/FATE",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6113,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ffroliva/gflow-cli",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1842,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "FinanceData/FinanceDataReader",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1584,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "fivetaku/gptaku_plugins",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1356,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "FlagAI-Open/FlagAI",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3864,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "flowhmr/flowhmr",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1077,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "FooSoft/anki-connect",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2123,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Forget-C/Jellyfish",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7618,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "fossasia/eventyay-bitpay",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1521,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Freedium-cfd/web",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1892,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "freqtrade/freqtrade-strategies",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5709,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "frotms/PaddleOCR2Pytorch",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1219,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "fscorrupt/posterizarr",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1005,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "fudan-generative-vision/Remory",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1005,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Fugtemypt123/VIGA",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1358,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "functime-org/functime",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1195,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "furlongm/openvpn-monitor",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1062,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "fuxicodex/Fuxi",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3157,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "gabrielfalcao/HTTPretty",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2146,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Galaxy-Dawn/claude-scholar",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6177,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "GarethManning/education-agent-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1119,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "gary23w/f-ck_data_brokers",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5110,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "gcovr/gcovr",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1000,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "General-Legal/legal-templates",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3854,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "GetBindu/Bindu",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 9929,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "GML-MMGroup/AdCraft",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1023,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "gomate-community/TrustRAG",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1286,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "google-ai-edge/litert-torch",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1120,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "google-deepmind/rlax",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1453,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "google/fuzzbench",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1214,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "google/gin-config",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2161,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "google/grr",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5123,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "google/ml_collections",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1035,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "google/skywater-pdk",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3835,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "googlemaps/google-maps-services-python",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4980,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "GPflow/GPflow",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1922,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "grape-dev/grape",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2392,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "graphql-python/gql",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1689,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "gruns/icecream",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 10108,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "gyoridavid/ai_agents_az",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3956,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Happ-proxy/happ-desktop",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2337,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "happycola233/tchMaterial-parser",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 8087,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "harbor-framework/terminal-bench-science",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1030,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "HazyResearch/ncm",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2141,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "heardlabs/heard",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1554,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "henriquesebastiao/downtify",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1321,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "HG-ha/MTools",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1399,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "hhatto/autopep8",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4655,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "higurashi-ai/Haru",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1323,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "hindsightai/hindsight",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 67915,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "HisMax/RedInk",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5778,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "HKUDS/AI-Researcher",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5939,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "HKUDS/OpenHarness",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 16305,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "HKUDS/VideoAgent",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2225,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "HKUDS/ViMax",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 13393,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "hoangsvit/google-ai",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1195,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "horilla/horilla-hr",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1551,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "HSLix/LixAssistantLimbusCompany",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1343,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "hust-open-atom-club/linux-insides-zh",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7752,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "hyperliquid-dex/hyperliquid-python-sdk",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1926,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "Hyundai-Kia-Connect/kia_uvo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1009,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "iflytek/astron-agent",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 8948,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ihebski/DefaultCreds-cheat-sheet",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6864,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "imputnet/helium-windows",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1544,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "indranilbanerjee/digital-marketing-pro",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1016,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "intelxed/xed",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1641,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ivelum/djangoql",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1147,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ivopetiz/algotrading",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1728,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "jackwener/bilibili-cli",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1186,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "jackwener/twitter-cli",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3058,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "jackwener/xiaohongshu-cli",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2770,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "jangviktor-web/nihaixia",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4463,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "janosh/awesome-normalizing-flows",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1647,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "jeertmans/manim-slides",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1012,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "Jeffallan/claude-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 12640,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "jgraph/drawio-libs",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1343,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Jia-Ethan/codex-keysmith",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4835,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Jingkang50/OpenOOD",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1095,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "jixiaozhong/Sonic",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3281,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "jkwill87/mnamer",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1184,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "jmcarpenter2/swifter",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2627,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "joeyism/linkedin_scraper",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4736,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Johnson-Durui/Companion-Space",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1002,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "joke2k/django-environ",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3171,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "JoMingyu/google-play-scraper",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1026,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "jonaslejon/malicious-pdf",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4556,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "jtydhr88/screenwriting-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2306,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "JuanBindez/pytubefix",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1662,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "JuneYaooo/gpt-image2-ppt-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1540,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "JustGlowing/minisom",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1609,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Kanaries/pygwalker",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 16014,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "kebenxiaoming/matrix",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1001,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Kentucky-ai/opentakeoff",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1086,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "KEV0143/Adaptive-forecasting-of-electricity-consumption-24-168-720-h-with-load-regime-conditioning",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1627,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "KevRojo/Dulus",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2391,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "KinWaiCheuk/nnAudio",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1133,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "kizniche/Mycodo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3309,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "klen/pylama",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1048,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "konradhalas/dacite",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2077,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Kosinkadink/ComfyUI-VideoHelperSuite",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1959,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "kurbaitaev/ghost-editor",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1230,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "laike9m/pdir2",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1319,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "laishulu/Sarasa-Term-SC-Nerd",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1251,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lanpa/tensorboardX",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 8008,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lark-parser/lark",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6048,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Lawouach/WebSocket-for-Python",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1127,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "layumi/Person_reID_baseline_pytorch",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4461,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lazyprogrammer/machine_learning_examples",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 8961,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "LearnPrompt/humanize-ppt",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1011,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "leggedrobotics/elevation_mapping_cupy",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1204,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "LeyckerS/moondownloader",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1614,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "LifelongLazyLearner/qu-ai-wei",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1027,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Lightning-AI/lightning-thunder",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1476,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Lightning-AI/torchmetrics",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2486,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "linorobot/linorobot2",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1107,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lipku/LiveTalking",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 11852,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "LiveBench/LiveBench",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1362,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "llm-as-a-verifier/llm-as-a-verifier",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3374,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lmy414/ai-chan-sheets",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1238,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lucidrains/alphafold3-pytorch",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1700,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lucidrains/transfusion-pytorch",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1413,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "luka0x12/Lyra",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1911,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "LumineResearch/Lumine2",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1849,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "lyuwenyu/RT-DETR",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5714,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Maa-NTE/MaaNTE",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2843,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "MaartenGr/KeyBERT",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4228,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "magenta/magenta-realtime",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1969,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mahmoudparsian/pyspark-tutorial",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1283,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "majidmanzarpour/threejs-game-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3553,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "malwaredllc/byob",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 9525,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mankidev/antialgorithm",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1324,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "marq24/ha-evcc",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1002,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "martinblech/xmltodict",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5759,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "masoncl/review-prompts",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1012,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "MatrAIx-ai/MatrAIx-Persona-8B",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2137,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "McCloudS/subgen",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1558,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "MeetKai/functionary",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1593,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "megumiss/NIKKEAutoScript",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1055,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "MgArcher/Text_select_captcha",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1689,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Mibayy/token-savior",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1238,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "microsoft/Agensh",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1010,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "microsoft/FreeHand",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 9095,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "microsoft/hummingbird",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3556,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "microsoft/mattergen",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1875,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "microsoft/mcp-for-beginners",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 17827,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "microsoft/ResearchStudio",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3972,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "miqdadbadjuber/anti-slop",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 11154,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "MiroMindAI/MiroThinker",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 8463,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mirumee/ariadne",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2350,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mistralai/timestral",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1297,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "mit-han-lab/pear",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1272,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mli/autocut",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7880,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mode-io/vllm-jev",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1061,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mofan6/Moect",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1686,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Moh4696/cinematic-skill",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1654,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Mooncake-Labs/pg_mooncake",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2013,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "moshstudio/TAICHI-flet",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4738,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mouredev/retos-programacion-2023",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5664,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mozilla-ai/otari",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1098,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "mozilla/cipherscan",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1994,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mozilla/policy-templates",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1323,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mpaepper/llm_agents",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1062,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "MrNeRF/awesome-3D-gaussian-splatting",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 9038,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mutonby/openshorts",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 10386,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "mwilliamson/python-mammoth",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1123,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "n4ze3m/tiny-voca",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1012,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "NanoNets/docext",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2090,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "NanoNets/docstrange",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1589,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "napalm-automation/napalm",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2532,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "naqashafzal/AI-Content-Studio",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1022,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "NebuSec/ArtexPot",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1287,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Nekomoekissaten-SUB/Nekomoekissaten-Subs",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2827,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "neodevpro/neodevhost",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1373,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "neonwatty/machine-learning-refined",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2317,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "neozhaoliang/pywonderland",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4239,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "nerfstudio-project/gsplat",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6033,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "newren/git-filter-repo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 13609,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "nicolomantini/LinkedIn-Easy-Apply-Bot",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1164,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "NikoDemon80/ComfyUI-H3-Motion-Context",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1508,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Nimbleway/webrouter",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1792,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "NixOS/nixops",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2224,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "noamgat/lm-format-enforcer",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2045,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "nolangz/pixel2motion",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2782,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "nsupdate-info/nsupdate.info",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1140,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Null9797/halo-tv",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1230,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "numz/ComfyUI-SeedVR2_VideoUpscaler",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3030,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "nutti/fake-bpy-module",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1841,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "nvdv/vprof",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3969,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "NVIDIA/cosmos",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 12577,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "NVIDIA/cudnn-frontend",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1028,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "NVlabs/kda",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1711,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "nwg-piotr/nwg-displays",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1142,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "oil-oil/oil-motion",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3298,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "olipo186/Git-Auto-Deploy",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1391,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "open-embodied/deephand",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1084,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "open-embodied/open-embodied",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1112,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "open-gigaai/giga-world-policy",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1423,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "open-net-worth-ai/open-net-worth",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1039,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "open-webui/mcpo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4442,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "openai/mle-bench",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1814,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "OpenBMB/MiniCPM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 12077,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "opencardev/crankshaft",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2705,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "opendatalab/labelU",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1721,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "opendilab/DI-engine",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3644,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "OpenMili/aimili-vpngate",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2517,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "OpenMOSS/MOSS-TTS",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4442,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "OpenMOSS/MOSS-TTS-Nano",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4776,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "OpenMOSS/MOSS-TTSD",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1432,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "OpenSenseNova/SenseNova-RoboRSI",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1456,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "opensetlabs/openset-llm",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3611,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "overwirehq/claude-code-telegram",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2843,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "OWASP/masvs",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2494,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "oxsecurity/megalinter",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2674,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "oxylabs/how-to-scrape-google-finance",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1390,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "oxylabs/how-to-scrape-google-flights",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2096,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "p0dalirius/Coercer",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2363,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "p0dalirius/smbclient-ng",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1083,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "PabloLec/RecoverPy",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1800,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "PaddlePaddle/ERNIE",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7745,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "PaddlePaddle/PaddleOCR",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 94084,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "PaddlePaddle/PaddleX",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6313,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "panel-assistant/ha-integration",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1022,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "paramiko/paramiko",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 9929,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ParthJadhav/Tkinter-Designer",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 10252,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "PastKing/tgbot-verify",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3902,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "patterniha/MITM-DomainFronting",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2997,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pdfminer/pdfminer.six",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7065,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "perfanalytics/pose2sim",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1032,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Peterande/D-FINE",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3439,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "peterbrittain/asciimatics",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4315,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "phuryn/claude-usage",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2353,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "PierreGode/Ragnar",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1035,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pierridotite/mobile-agent-testers",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4173,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Pika-Labs/Pika-H3-Flex",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1284,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pingcap/autoflow",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2992,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pinry/pinry",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3445,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pipeboard-co/meta-ads-mcp",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1407,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "PKU-VCL-3DV/SLAM3R",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1398,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "polyuiislab-org/infiAgent",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1190,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "PrismorSec/prismor",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1187,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "py-why/causal-learn",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1734,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pyparsing/pyparsing",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2500,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "python-versioneer/python-versioneer",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1093,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "python-zk/kazoo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1321,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "python/packaging.python.org",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1688,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pythonguis/pythonguis-examples",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4653,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "pytorch/helion",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1014,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "QiaoKes/fntv-electron",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1372,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "quentinhardy/odat",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1791,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ranaroussi/qtpylib",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2270,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ranger/ranger",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 17470,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "reader-dict/monolingual",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1016,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "RedSiege/EyeWitness",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5932,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "REDxEYE/SourceIO",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1008,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ReturnFI/Blitz",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1089,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Rion-Wu-tech/wechat-intelligence-hub",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2900,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "RitOnchain/awesome-claude-trading",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2975,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "RJNY/Obtainium-Emulation-Pack",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1528,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "rllm-org/rllm",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5941,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Robbyant/lingbot-map",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 19598,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "robert-mcdermott/ai-knowledge-graph",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3145,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "roboflow/sports",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5533,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "RoboTwin-Platform/RoboTwin",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3108,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "rootsongjc/awesome-cloud-native",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2556,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "rsasaki0109/lidar_slam",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1064,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "RUCAIBox/RecBole",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4637,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "RX-003/g1-multiline-research",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1241,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "s0md3v/Photon",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 13463,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SakanaAI/AI-Scientist-v2",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7615,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SakuraLLM/SakuraLLM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4898,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "salute-developers/GigaAM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1088,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "sammchardy/python-binance",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7229,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SamsungLabs/LittleBit",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1260,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Samueli924/chaoxing",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4021,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "sanjeed5/awesome-cursor-rules-mdc",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3589,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "sassanix/Warracker",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1587,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "scofield7419/Video-of-Thought",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1179,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Scony/godot-gdscript-toolkit",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1641,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "seanmorley15/AdventureLog",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3948,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "secfoo-com/secfoo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1102,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "seeARMS/keystone",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1408,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "senstella/parakeet-mlx",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1009,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "sergebulaev/instagram-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1018,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "shanraisshan/codex-cli-best-practice",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1043,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "shengshu-ai/Vidu-S3",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1084,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "shibing624/MedicalGPT",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5918,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "shlomi-noach/awesome-mysql",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2619,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "siknet/FreePEP",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1869,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SilentDemonSD/WZML-X",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1543,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "simonw/shot-scraper",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2620,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SirVer/ultisnips",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7691,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "skygazer42/DL-Hub",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1120,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "smithyhq/sqladmin",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2864,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "Snailclimb/JavaGuide-Interview",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2684,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "sngyai/Sequoia-X",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 9212,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "Soul-AILab/SoulX-FlashHead",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1288,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "sous-labs/songe",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1302,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "speechbrain/speechbrain",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 11977,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "spiral-project/ihatemoney",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1400,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "stared/livelossplot",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1321,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "stas00/the-art-of-debugging",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1751,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "stephenschoettler/hermes-lcm",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1343,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "stm32-rs/stm32-rs",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1677,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "sunmh207/AI-Codereview-Gitlab",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1890,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SunnyMaria/csapp-zh-markdown",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1236,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SunsetMkt/anti-ip-attribution",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1081,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "SuperClaude-Org/SuperClaude_Framework",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 23994,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "sybil-solutions/skill-distill",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1409,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "szwango/CS146S_CN",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1848,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tabatkins/railroad-diagrams",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1770,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "taojy123/KeymouseGo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 10697,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Te-k/harpoon",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1304,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Tencent-Hunyuan/HunyuanWorld-Mirror",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1243,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Tencent-Hunyuan/HunyuanWorld-Voyager",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1617,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Tencent-Hunyuan/Hy-MT2",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1861,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Tencent-Hunyuan/HY-WorldPlay",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1645,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Tencent/WePocketModel",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1110,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "testcontainers/testcontainers-python",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2340,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "thalesgroup-cert/Watcher",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1468,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "The-XSS-Rat/SecurityTesting",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1765,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "TheSpaghettiDetective/obico-server",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1947,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "thirdlayerinc/autoagent",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4574,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "thp/urlwatch",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3149,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ThreatDefence/agentic-attack-detections",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1772,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Thriftpy/thriftpy",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1146,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "THU-BPM/MarkLLM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1098,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "thu-ml/tianshou",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 11072,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "tiantianGPU/reg-factory",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2133,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "TIGER-AI-Lab/WebsiteBench",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1023,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "timescale/pg-aiguide",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1892,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tmwgsicp/wechat-download-api",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1279,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tobi-wan-kenobi/bumblebee-status",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1281,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "TomBadash/Mouser",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5421,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tonyzedginidze/awesome-opensource-ai",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5112,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Topdu/OpenOCR",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1506,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "torch-points3d/torch-points3d",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2712,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tradytics/eiten",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3342,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tradytics/surpriver",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1894,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "trallnag/prometheus-fastapi-instrumentator",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1491,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "TreborNamor/strategy-workbench-ml",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1031,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "trianglesplatting/triangle-splatting",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1229,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Trilarion/opensourcegames",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1129,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Trystan-SA/product-engineer-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2075,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tsileo/microblog.pub",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1163,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "Tufalabs/tufazip",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1047,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "tum-pbs/PhiFlow",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1966,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "uber/causalml",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6060,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Udayraj123/OMRChecker",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1206,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "udaysharmadev/Gravitas",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1208,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "uernamezzj/WorkBuddy-Prompt-Patcher",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1032,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "unitedstates/congress",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1070,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "unitreerobotics/unitree_rl_lab",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1489,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Unmanic/unmanic",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2574,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Usagi-org/ai-goofish-monitor",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 21930,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "usamahz/cpu-performance-engineering",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1172,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "usemoss/moss",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3276,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "valqore/valqore",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1555,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "verigak/progress",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1432,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "vibevoice-community/VibeVoice",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1690,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "vietanhdev/anylabeling",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3540,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "vimalloc/flask-jwt-extended",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1575,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "vllm-project/speculators",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1020,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "vmware/pyvmomi",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2320,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "volatilityfoundation/volatility3",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4668,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "vturrisi/solo-learn",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1587,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "wafer-ai/gpu-perf-engineering-resources",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4547,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "WangYihang/GitHacker",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1684,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "wb14123/seq2seq-couplet",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5473,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "WecoAI/aideml",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1653,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "weiruihhh/cs336_note_and_hw",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1317,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "wespreadjam/openaeo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1240,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "whitecircle/halo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2547,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": true,
+   "archived": false
+  },
+  {
+   "repository": "wjc9011/COMSOL_Multiphysics_MCP",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1067,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "WordPress/openverse",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1022,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "worldbench/DiffusionOPSD",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1061,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "wustho/epr",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1421,
+   "uv_lock": false,
+   "poetry_lock": true,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "wzpan/wukong-robot",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 7139,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "X-Square-Robot/wall-x",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1375,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "xhongc/ai_story",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2198,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "xinxuxin/keystone-bench",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1131,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "xlite-dev/Awesome-LLM-Inference",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 5623,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "xstongxue/best-skills",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 3280,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "xuliang2024/minitv",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1454,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "YaoFANGUK/video-subtitle-extractor",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 9795,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "YaoFANGUK/video-subtitle-remover",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 14089,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "yehengchen/Object-Detection-and-Tracking",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1966,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "yjz211/vivid-illustration-skill",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1254,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Yorko/mlcourse.ai",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 10827,
+   "uv_lock": true,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "yuruotong1/autoMate",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 4014,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "z-lab/dflash",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 6297,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "Zarcolio/sitedorks",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1080,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "zardus/wargame-nexus",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1379,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "zcbacxc/movie-narrator",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1159,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "zer0yu/CyberSecurityRSS",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1992,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ZeroQI/Hama.bundle",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1320,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "zgx949/ai-pojia",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1321,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "zhaoyang97/Paper-Notes",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 2513,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "zhojyu/nedo",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1684,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "zhouxr6066/Res-SAM",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1626,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ziishaned/learn-regex",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 46027,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ZimengXiong/tinyTouch",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1675,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": false,
+   "passes": false,
+   "archived": false
+  },
+  {
+   "repository": "ziwenhahaha/daily-paper-reader",
+   "found_by": [
+    "search of 2026-12-09"
+   ],
+   "stars": 1004,
+   "uv_lock": false,
+   "poetry_lock": false,
+   "pytest_named": true,
+   "passes": false,
+   "archived": false
+  }
+ ]
+}

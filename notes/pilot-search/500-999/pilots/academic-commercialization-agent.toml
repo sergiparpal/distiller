@@ -1,0 +1,35 @@
+# shuxiachai/academic-commercialization-agent, for D-024's checks of a
+# finalist, not for a replay. D-024's rule picks its job "coverage floor
+# (Ubuntu, py3.12)", which runs no test: it requires the workflow's test matrix
+# to pass. As the user chose on 2026-12-09 (D-044), this configuration is
+# written from the matrix's ubuntu-latest and Python 3.12 cell, named
+# "pytest (ubuntu-latest, py3.12)" until it was split in five parts,
+# "pytest (ubuntu-latest, py3.12, part <n> of 5)", here run as one: with
+# ACA_TEST_SHARD unset, its tests/conftest.py keeps every test. The cell runs
+# `uv sync --python 3.12`, here with `--frozen`, then `uv run pytest tests/ -v
+# --tb=short --durations=40` with coverage, serially: the options that only
+# print or measure are left out, and the path is given as testpaths so that a
+# rerun runs only its tests. Its lock holds no pytest-timeout at any red head,
+# which the harness adds.
+# Its web tests run its pages' JavaScript with Node, which the cell's runner
+# has, and at its later commits they fail without it. This machine's Node,
+# v24.15.0, is under the home, which the suite's sandbox hides, so a copy of
+# it goes in the environment's bin, which each suite run puts first on its
+# PATH: the checks' first pass, with none, failed 1,429 tests at the newest
+# base commit for want of Node (D-045).
+# uv 0.13.8, the newest uv that a finalist's lock files ask for, runs every
+# uv command here, with the system's Python 3.12: an interpreter that uv
+# installs lives under the home, which the suite's sandbox hides (2026-11-22).
+project = "academic-commercialization-agent"
+repository = "shuxiachai/academic-commercialization-agent"
+base_branch = "main"
+job = "pytest (ubuntu-latest, py3.12)"
+python = "3.12"
+environment = [
+    ["uv", "tool", "run", "--from", "uv==0.13.8", "uv", "sync", "--frozen", "--python", "/usr/bin/python3.12"],
+    ["cp", "/home/sergi/.nvm/versions/node/v24.15.0/bin/node", ".venv/bin/node"],
+]
+pytest = ["-o", "testpaths=tests"]
+coverage_source = "academic_agent"
+seconds_per_test = 120
+adds_timeout_plugin = true

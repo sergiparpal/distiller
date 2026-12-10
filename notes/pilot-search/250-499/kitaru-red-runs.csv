@@ -1,0 +1,31 @@
+project,pull_request,run_id,run_started,head,job,failed_steps
+kitaru,611,31080353668,2026-08-06T07:17:28Z,53f94dc4fc0c5f2d0a4788171af32e79ce1a0df5,"failed, steps no longer given",
+kitaru,668,31080621726,2026-08-06T07:21:45Z,1cfa6ee53fad5cb0f298fceec520345837e754da,"failed, steps no longer given",
+kitaru,682,31110565914,2026-08-06T14:23:20Z,feecbde1b19755753d0698455febecd83d068511,"failed, steps no longer given",
+kitaru,683,31110887442,2026-08-06T14:27:11Z,f2ae428f284979abbfe675e58e088c18e8e562e3,"failed, steps no longer given",
+kitaru,677,31161325690,2026-08-07T08:21:03Z,f501f6a294399b6ab2172a788def2b2a7525364f,"failed, steps no longer given",
+kitaru,670,31167717157,2026-08-07T09:52:26Z,d58ddba0d2048a27ce1f571469ab0f5e78083bb1,"failed, steps no longer given",
+kitaru,690,31182779571,2026-08-07T13:28:19Z,ab00264275537769ab64f492f7b95ca7bffaf04e,"failed, steps no longer given",
+kitaru,685,31183267306,2026-08-07T13:34:24Z,0d01833dee1a85b98b49da297aa4d3ff729577c6,"failed, steps no longer given",
+kitaru,694,31379867346,2026-08-10T10:36:26Z,95cdbd2ea02d96e33676450c9f5d5a2c9878667e,"failed, steps no longer given",
+kitaru,701,31381344475,2026-08-10T10:56:46Z,1cec3f0fd703057d279f615162a89d91a859a9ff,"failed, steps no longer given",
+kitaru,699,31383832033,2026-08-10T11:30:46Z,4d15f42b32e67e31fc48c96508f222e2efbb7817,"failed, steps no longer given",
+kitaru,711,31460833007,2026-08-11T05:11:25Z,2b3995fe70dc845746ac12940551063f68dde204,"failed, steps no longer given",
+kitaru,715,31523960688,2026-08-11T18:40:39Z,0a4d3fc8f8ad624ed61047b97987f07719f00e5e,"failed, steps no longer given",
+kitaru,716,31528496051,2026-08-11T19:34:00Z,881e06ef5cdcae3cab6b136a5a5cb86808bb7d3f,"failed, steps no longer given",
+kitaru,718,31608589924,2026-08-12T14:45:55Z,dfe05c73f4189a3d5fe1286564a098a6e35793cc,failed in a test step,Run uv run pytest tests/cli
+kitaru,803,32042108803,2026-08-17T15:22:18Z,9fb7e1551ff2f47cb7f3619efe84b41a507e0ff6,failed in another step,Set up job
+kitaru,840,32349541534,2026-08-20T08:35:05Z,d8262f36c544c3e3771a4e35fc9e37362a163b8d,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,842,32389854826,2026-08-20T16:03:55Z,74908f8dd6c40a6b7849638dfa06da4eb5059d52,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,902,33053977758,2026-08-27T08:25:35Z,f2804921db183a00d42a71989da7b043e3ec2969,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,895,33156531514,2026-08-28T08:44:23Z,e8ed99576f97dd6d10474add8bdfaff08ab61697,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,951,33648787796,2026-09-02T15:28:39Z,e3d877a8d5ebd17259e6b6490f1e452f5d775b3c,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,940,33869365576,2026-09-04T11:44:25Z,3a11d419f9730c30964508509f96f7d6357a937d,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,1048,34379977094,2026-09-09T16:57:47Z,9444d6e07fa539ee22fe0c01b0eceeb0bf6cba89,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,1073,34616235325,2026-09-11T15:27:33Z,dfcb44abd8d21bd46aef7bef2e524ee2a710204e,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,1217,37026029891,2026-10-02T15:18:22Z,76048306ef6446f4cf0c67b0f79b2d519ea607a8,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,1271,37330294347,2026-10-05T15:08:00Z,523a01656119ef555f6e043e55a35bc7e7cb3711,failed in another step,Run uv sync --frozen --extra server --extra otel --extra cli --extra worker
+kitaru,1315,38594252495,2026-10-14T15:59:55Z,ecd729400345694aac6400ce72962162b73628f4,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,1460,41845645569,2026-11-04T14:14:53Z,5a1a5c03d42f242ccf47f06ce847b76bf53ecaf4,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,1493,42803516725,2026-11-10T10:57:51Z,af9d7b189554659ca1669cd257ebc516745f75ee,failed in a test step,Run uv run pytest tests/cli tests/scripts
+kitaru,1534,44029865000,2026-11-17T06:15:26Z,f35235d557d80a06c8f4324fc91c9bcb78b60b87,failed in a test step,Run uv run pytest tests/cli tests/scripts
