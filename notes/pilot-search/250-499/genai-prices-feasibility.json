@@ -5,12 +5,12 @@
   {
    "commit": "5965ef17a4614302e5fe7915ad676cc4d85258c6",
    "exit_code": 0,
-   "seconds": 8.353170425005374
+   "seconds": 2.183308391002356
   },
   {
    "commit": "4bce1f3048bf2369c7a58057ee1ba6fa9834bec0",
    "exit_code": 0,
-   "seconds": 3.56790505599929
+   "seconds": 2.056326762001845
   }
  ],
  "bases": [
@@ -50,110 +50,17 @@
    "build": 0,
    "runs": [
     {
-     "exit_code": 1,
-     "failed": [
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-unchanged]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-replaced]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-resolved]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-empty]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-partial-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-partial-missing]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-unchanged]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-replaced]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-resolved]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-empty]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-partial-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-partial-missing]",
-      "tests/test_price_update_workflows.py::test_model_price_check_report_staging_rejects_untrusted_files",
-      "tests/test_price_update_workflows.py::test_slack_payload_escapes_url_without_interpreting_shell",
-      "tests/test_price_update_workflows.py::test_price_check_observability",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[-previous_jobs0-current_jobs0-import baseten]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs1-current_jobs1-import baseten]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs2-current_jobs2-]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs3-current_jobs3-import mistral]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs4-current_jobs4-pull-request]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs5-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-import: no job started]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[no runs]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[passing]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[since]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[whole window]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[cancelled and weekly runs]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[no import job]"
-     ]
+     "exit_code": 0,
+     "failed": []
     },
     {
-     "exit_code": 1,
-     "failed": [
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-unchanged]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-replaced]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-resolved]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-empty]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-partial-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-partial-missing]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-unchanged]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-replaced]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-resolved]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-empty]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-partial-new]",
-      "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-partial-missing]",
-      "tests/test_price_update_workflows.py::test_model_price_check_report_staging_rejects_untrusted_files",
-      "tests/test_price_update_workflows.py::test_slack_payload_escapes_url_without_interpreting_shell",
-      "tests/test_price_update_workflows.py::test_price_check_observability",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[-previous_jobs0-current_jobs0-import baseten]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs1-current_jobs1-import baseten]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs2-current_jobs2-]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs3-current_jobs3-import mistral]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs4-current_jobs4-pull-request]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs5-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-import: no job started]",
-      "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[no runs]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[passing]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[since]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[whole window]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[cancelled and weekly runs]",
-      "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[no import job]"
-     ]
+     "exit_code": 0,
+     "failed": []
     }
    ]
   }
  ],
- "deselected": [
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-empty]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-new]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-partial-missing]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-partial-new]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-replaced]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-resolved]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[app/github-actions-unchanged]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-empty]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-new]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-partial-missing]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-partial-new]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-replaced]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-resolved]",
-  "tests/test_hourly_price_reconciliation.py::test_manual_reports_reconcile_on_complete_runs_and_only_add_on_partial_runs[github-actions[bot]-unchanged]",
-  "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[-previous_jobs0-current_jobs0-import baseten]",
-  "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs1-current_jobs1-import baseten]",
-  "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs2-current_jobs2-]",
-  "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs3-current_jobs3-import mistral]",
-  "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs4-current_jobs4-pull-request]",
-  "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-previous_jobs5-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-import: no job started]",
-  "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-]",
-  "tests/test_price_update_workflows.py::test_model_price_check_report_staging_rejects_untrusted_files",
-  "tests/test_price_update_workflows.py::test_price_check_observability",
-  "tests/test_price_update_workflows.py::test_slack_payload_escapes_url_without_interpreting_shell",
-  "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[cancelled and weekly runs]",
-  "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[no import job]",
-  "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[no runs]",
-  "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[passing]",
-  "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[since]",
-  "tests/test_price_update_workflows.py::test_still_failing_lists_each_failing_job_with_when_it_started_failing[whole window]"
- ],
+ "deselected": [],
  "sample": [
   {
    "pull_request": "307",
@@ -262,15 +169,14 @@
    "build": 0,
    "full_run": {
     "exit_code": 1,
-    "failed": 2
+    "failed": 1
    },
    "rerun": {
     "exit_code": 1,
-    "failed": 2
+    "failed": 1
    },
    "failed_twice": [
-    "tests/test_dataset.py::test_usages_dataset_is_up_to_date",
-    "tests/test_price_update_workflows.py::test_logfire_export_uses_whole_run_usage_and_deduplicates_requests"
+    "tests/test_dataset.py::test_usages_dataset_is_up_to_date"
    ],
    "red": true
   },
@@ -280,19 +186,13 @@
    "build": 0,
    "full_run": {
     "exit_code": 1,
-    "failed": 9
+    "failed": 3
    },
    "rerun": {
     "exit_code": 1,
-    "failed": 9
+    "failed": 3
    },
    "failed_twice": [
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-import baseten]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-pull-request]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"import mistral\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-import mistral]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-import: no job started]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-import baseten]",
     "tests/test_price_update_workflows.py::test_provider_allowlist_matches_manifest",
     "tests/test_price_update_workflows.py::test_targeted_request_uses_all_provider_files_and_the_trusted_host_set",
     "tests/test_price_update_workflows.py::test_weekly_publication_scope_gate_runs_before_safe_outputs"
@@ -305,20 +205,14 @@
    "build": 0,
    "full_run": {
     "exit_code": 1,
-    "failed": 7
+    "failed": 1
    },
    "rerun": {
     "exit_code": 1,
-    "failed": 7
+    "failed": 1
    },
    "failed_twice": [
-    "tests/test_manual_update_notes.py::test_skipping_unreadable_row_skips_a_row_whose_values_do_not_parse",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-import baseten]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-pull-request]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"import mistral\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-import mistral]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"pull-request\", \"conclusion\": \"success\"}]}-import: no job started]",
-    "tests/test_price_update_workflows.py::test_importer_failure_alerts_on_each_job_that_was_passing_in_the_previous_run[41-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-{\"jobs\": [{\"name\": \"import openai\", \"conclusion\": \"success\"}, {\"name\": \"pull-request\", \"conclusion\": \"success\"}, {\"name\": \"import baseten\", \"conclusion\": \"failure\"}, {\"name\": \"manual-updates\", \"conclusion\": \"failure\"}]}-import baseten]"
+    "tests/test_manual_update_notes.py::test_skipping_unreadable_row_skips_a_row_whose_values_do_not_parse"
    ],
    "red": true
   },

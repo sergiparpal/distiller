@@ -5,12 +5,12 @@
   {
    "commit": "53f94dc4fc0c5f2d0a4788171af32e79ce1a0df5",
    "exit_code": 0,
-   "seconds": 0.5897064480086556
+   "seconds": 1.580257271998562
   },
   {
    "commit": "f35235d557d80a06c8f4324fc91c9bcb78b60b87",
    "exit_code": 0,
-   "seconds": 0.9660343790019397
+   "seconds": 1.4126080939895473
   }
  ],
  "bases": [
@@ -27,24 +27,12 @@
    "build": 0,
    "runs": [
     {
-     "exit_code": 1,
-     "failed": [
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_describes_the_lockstep_package_set",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_a_mismatched_tag",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_version_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_adapter_dependency_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_classifies_stable_versions"
-     ]
+     "exit_code": 0,
+     "failed": []
     },
     {
-     "exit_code": 1,
-     "failed": [
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_describes_the_lockstep_package_set",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_a_mismatched_tag",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_version_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_adapter_dependency_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_classifies_stable_versions"
-     ]
+     "exit_code": 0,
+     "failed": []
     }
    ]
   },
@@ -57,28 +45,14 @@
      "exit_code": 1,
      "failed": [
       "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.agents/skills]",
-      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_describes_the_lockstep_package_set",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_a_mismatched_tag",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_version_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_adapter_dependency_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_node_engine_drift[packages/mastra/package.json-packages/mastra]",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_node_engine_drift[examples/typescript/mastra_support_triage/package.json-examples/typescript/mastra_support_triage]",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_classifies_stable_versions"
+      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]"
      ]
     },
     {
      "exit_code": 1,
      "failed": [
       "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.agents/skills]",
-      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_describes_the_lockstep_package_set",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_a_mismatched_tag",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_version_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_adapter_dependency_drift",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_node_engine_drift[packages/mastra/package.json-packages/mastra]",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_node_engine_drift[examples/typescript/mastra_support_triage/package.json-examples/typescript/mastra_support_triage]",
-      "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_classifies_stable_versions"
+      "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]"
      ]
     }
    ]
@@ -86,14 +60,7 @@
  ],
  "deselected": [
   "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.agents/skills]",
-  "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]",
-  "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_classifies_stable_versions",
-  "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_describes_the_lockstep_package_set",
-  "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_a_mismatched_tag",
-  "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_adapter_dependency_drift",
-  "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_node_engine_drift[examples/typescript/mastra_support_triage/package.json-examples/typescript/mastra_support_triage]",
-  "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_node_engine_drift[packages/mastra/package.json-packages/mastra]",
-  "tests/scripts/test_typescript_packages.py::test_typescript_release_metadata_rejects_version_drift"
+  "tests/cli/test_repo_skills.py::test_repo_skill_catalog_covers_every_skill[.claude/skills]"
  ],
  "sample": [
   {
