@@ -130,3 +130,116 @@ Terms were the original's cut to that directory: each row, the columns and
 the import-only files, with the tests whose row was left empty taken out. The
 kept file was the same bytes after. For each pilot, its two rows' base commits
 and Ms were found in its clone, with the package's directory present at both.
+
+## What the checks gave
+
+### Evaluating kept inputs again
+
+FACT, 2026-12-10, `fifth-bet/evaluated-again.json`: in Slice 4's four logs,
+every tool step ended with exit 0 or 3, 370 in all: gdsfactory's 24,
+maigret's 23, python-sdk's 290 and wemake-python-styleguide's 33. Evaluated
+again, each ended with the exit code that its log gives, and each pilot's new
+record file is, byte for byte, the record file that the replay wrote. So the
+kept inputs and the clone are enough to evaluate again, with the tool at
+6763be8 and git 2.43.0, as Slice 2's Invariant says.
+
+### The copy
+
+FACT, 2026-12-10, `fifth-bet/<project>-copy-check.json`. Each recording's
+seconds are its pytest run's; each environment took 1 to 3 s to build, from
+uv's cache. The Terms' counts are those of A1, A2 and B', in that order:
+
+| Pilot | Pull request | M | A1 | B | A2 | Tests with a row | Columns | Import-only | Tests whose rows differ, A1 and A2 | Set B' apart from both: tests, columns, import-only | Tool's records | At that M |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| EvoScientist | #271 | 8bb1d6c0e3a1 | exit 0, 59 s | exit 0, 58 s | exit 0, 53 s | 2244 / 2244 / 2244 | 132 / 132 / 132 | 41 / 41 / 41 | 0 | 0, 0, 0 | one line, green | holds |
+| EvoScientist | #872 | 7ae773e70389 | exit 0, 524 s | exit 0, 489 s | exit 0, 458 s | 11170 / 11170 / 11170 | 269 / 269 / 269 | 43 / 43 / 43 | 15 | 4, 0, 0 | one line, green | does not hold |
+| academic-commercialization-agent | #30 | 425d4b35ed29 | exit 0, 30 s | exit 0, 28 s | exit 0, 27 s | 861 / 861 / 861 | 17 / 17 / 17 | 2 / 2 / 2 | 0 | 0, 0, 0 | one line, green | holds |
+| academic-commercialization-agent | #906 | 8219fa59a9f8 | exit 3, 1735 s, no data | exit 3, 1686 s, no data | exit 3, 1578 s, no data | | | | | | | not checked |
+| clangen | #4793 | 1a3824301912 | exit 1, 20 s | exit 0, 43 s | exit 0, 46 s | 126 / 126 / 126 | 63 / 65 / 65 | 31 / 29 / 29 | 4 | 0, 0, 0 | one line, caught | holds |
+| clangen | #6473 | 60f0e78ad5fa | exit 0, 20 s | exit 0, 19 s | exit 0, 19 s | 173 / 173 / 173 | 76 / 76 / 76 | 48 / 48 / 48 | 5 | 2, 0, 0 | one line, green | does not hold |
+| genai-prices | #307 | 51a5b277dd05 | exit 1, 1 s, no data | exit 1, 1 s, no data | exit 1, 1 s, no data | | | | | | | not checked |
+| genai-prices | #1036 | 1f837bcd5a6b | exit 0, 312 s | exit 1, 317 s | exit 0, 263 s | 2773 / 2773 / 2773 | 9 / 9 / 9 | 2 / 2 / 2 | 0 | 0, 0, 0 | one line, green | holds |
+| kitaru | #611 | 6d1c9bec3a1f | not built | not built | not built | | | | | | | not checked |
+| kitaru | #1534 | 1501489c92b4 | exit 0, 79 s | exit 0, 77 s | exit 0, 71 s | 850 / 850 / 850 | 96 / 96 / 96 | 410 / 410 / 410 | 0 | 0, 0, 0 | one line, green | holds |
+
+- Where A1 and A2 gave the same Terms, at EvoScientist's #271,
+  academic-commercialization-agent's #30, genai-prices' #1036 and kitaru's
+  #1534, B' gave them too: every test's row, from 850 to 2,773 tests with a
+  row, the columns and the import-only files. B' purged 86 to 138 measured
+  files there, all outside the package.
+- At clangen's #4793, A1 and A2 differed in 4 tests' rows, 2 columns and 2
+  import-only files; B' differed from A1 in 2 tests' rows, 2 columns and 2
+  import-only files, from A2 in 2 tests' rows alone, and from both in none.
+  The copy holds there. A1 ended with exit 1, one test failed, so the JUnit
+  given to the tool had a failure, and its three records were `caught`.
+- At EvoScientist's #872 and clangen's #6473, the copy does not hold: A1 and
+  A2 differed in 15 and 5 tests' rows, and B' differed from both in 4 and 2,
+  with the same columns and import-only files as both. The tool's three
+  records were one line at each. At #872, 19 tests' rows varied among the
+  three recordings, each by one of four files under `EvoScientist/`:
+  `middleware/code_interpreter.py` in 13 of them, `cli/async_notifier.py` in
+  3, `shell_syntax.py` in 2 and `langgraph_dev/server_home.py` in 1;
+  `code_interpreter.py` was in 3 of those tests' rows in A1, 9 in A2 and 4 in
+  B'. B' set apart 2 tests by having `code_interpreter.py`, which neither A1
+  nor A2 had in their rows, 1 by lacking it where both had it, and 1 by
+  lacking `async_notifier.py` where both had it. At #6473, 7 tests' rows
+  varied, by one to four files,
+  `scripts/cat/conditions/gain_conditions.py` in 4 of them. B' set apart
+  `tests/test_patrols.py::TestInvolvedCats::test_new_cat_found` by having
+  `gain_conditions.py`, and
+  `tests/test_relation_events.py::CanHaveKits::test_cat_not_working_pregnancy`
+  by having `scripts/clan_package/get_clan_cats.py` in place of
+  `scripts/cat/conditions/temporary_condition.py`, which A1 and A2 had.
+- INFERENCE: at those two Ms, what sets B' apart varies from one recording to
+  the next, as between A1 and A2, and not with the copy. `code_interpreter.py`
+  has a `__del__`, which runs when the garbage collector frees its object,
+  inside whichever test runs then, and `async_notifier.py` runs threads;
+  clangen's tests seed no random generator, and `gain_conditions.py` and
+  `get_clan_cats.py` draw from `random`. The rule could not tell that apart:
+  "B' may side with either" holds where a test's row can take two values, and
+  lines that land in whichever test runs, or random draws, let a third
+  recording give a third row. The agent wrote that rule; the mistake is its.
+- genai-prices' #307 was not checked: all three recordings stopped as
+  pytest-cov started coverage, which warned "--include is ignored because
+  --source is set (include-ignored)", since the commit's
+  `[tool.coverage.run]` has `include`; its `filterwarnings = ["error"]` made
+  the warning an error, and pytest ended with exit 1 in about a second, with
+  no coverage data file.
+- kitaru's #611 was not checked: `uv sync` stopped at the configuration's
+  `--extra server`, "Extra `server` is not defined in the
+  `optional-dependencies` table for `kitaru`", as at the same commit, its
+  oldest base commit, in D-024's check.
+- academic-commercialization-agent's #906 was not checked: all three
+  recordings ended with exit 3, after 1,735 s, 1,686 s and 1,578 s, and with
+  no coverage data file. A test of the commit's, in
+  `tests/test_offline_volume_restore.py`, asserts that every SQLite connection
+  that opens while it runs is under its temporary directory, "SQLite outside
+  fresh pytest root", and coverage's own data file is not: coverage 7.16.2
+  writes it at each change of test context, opening a connection each time,
+  by its `Collector.switch_context` and `SqliteDb`. pytest stopped with an
+  INTERNALERROR, then 14,963 errors followed, and the wrapper wrote 7,482
+  node ids that failed or erred, in each of the three. In this pilot's
+  output, the user's name in pytest's temporary directory is written as
+  `/tmp/pytest-of-<user>/`, by hand, as `tail_of` meant to do with every
+  local path.
+
+## What the rules give, and the user's choice
+
+- By the rules fixed above, the copy holds at 5 of the ten Ms, does not hold
+  at 2 and was not checked at 3, so it does not hold for the bet, and D-043's
+  decision 3 would take two replays of the CSVs' rows, one with each column.
+- OPINION, the agent's, given to the user: the copy. Where the recordings were
+  alike, at 4 Ms of four pilots, it gave each test's row exactly. Where they
+  vary, two replays would mix the column with the variation between two
+  recordings, which the copy, taking both columns from one recording, does
+  not; and it takes no second replay.
+- On 2026-12-10 the user chose the copy (D-047).
+- Beside the copy: the check recorded the coverage at M of the five pilots for
+  the first time, since D-024's checks run each suite without coverage, and 3
+  of its 10 Ms stopped before any Terms, for causes of the pilots' own. By git
+  alone, on 2026-12-10, 79 of the five CSVs' 300 rows have an M with the same
+  settings, test or missing extras: 22 of genai-prices' 48, from 2026-03-10 to
+  2026-08-18, 46 of academic-commercialization-agent's 51, from 2026-09-30 to
+  2026-12-09, and 11 of kitaru's 30, which share #611's M. That each of them
+  stops as the one recorded did is an inference. Note 127 of `TASKS.md` logs
+  them for the user.

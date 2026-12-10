@@ -1,0 +1,40 @@
+{
+ "projects": [
+  {
+   "project": "gdsfactory",
+   "tool_steps": 24,
+   "same_exit_code": 24,
+   "records_in_replay": 24,
+   "records_again": 24,
+   "lines_differing": 0,
+   "same_bytes": true
+  },
+  {
+   "project": "maigret",
+   "tool_steps": 23,
+   "same_exit_code": 23,
+   "records_in_replay": 23,
+   "records_again": 23,
+   "lines_differing": 0,
+   "same_bytes": true
+  },
+  {
+   "project": "python-sdk",
+   "tool_steps": 290,
+   "same_exit_code": 290,
+   "records_in_replay": 290,
+   "records_again": 290,
+   "lines_differing": 0,
+   "same_bytes": true
+  },
+  {
+   "project": "wemake-python-styleguide",
+   "tool_steps": 33,
+   "same_exit_code": 33,
+   "records_in_replay": 33,
+   "records_again": 33,
+   "lines_differing": 0,
+   "same_bytes": true
+  }
+ ]
+}

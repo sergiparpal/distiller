@@ -1,0 +1,151 @@
+{
+ "project": "kitaru",
+ "package": "src/kitaru",
+ "deselected": 2,
+ "ms": [
+  {
+   "pull_request": 611,
+   "run_id": "31080353668",
+   "head": "53f94dc4fc0c5f2d0a4788171af32e79ce1a0df5",
+   "base": "6d1c9bec3a1fc5fc938627b7656890c77de3fbc6",
+   "m": "6d1c9bec3a1fc5fc938627b7656890c77de3fbc6",
+   "recordings": {
+    "A1": {
+     "source": "kitaru",
+     "build": 2,
+     "build_seconds": 0,
+     "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --extra server --extra otel --extra cli --extra worker --python /usr/bin/python3.12\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Extra `server` is not defined in the `optional-dependencies` table for `kitaru`\n"
+    },
+    "B": {
+     "source": ".",
+     "build": 2,
+     "build_seconds": 0,
+     "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --extra server --extra otel --extra cli --extra worker --python /usr/bin/python3.12\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Extra `server` is not defined in the `optional-dependencies` table for `kitaru`\n"
+    },
+    "A2": {
+     "source": "kitaru",
+     "build": 2,
+     "build_seconds": 0,
+     "output_tail": "$ uv tool run --from uv==0.13.8 uv sync --frozen --extra server --extra otel --extra cli --extra worker --python /usr/bin/python3.12\nUsing CPython 3.12.3 interpreter at: /usr/bin/python3.12\nCreating virtual environment at: .venv\nerror: Extra `server` is not defined in the `optional-dependencies` table for `kitaru`\n"
+    }
+   },
+   "failed": {
+    "A1": true,
+    "B": true,
+    "A2": true
+   },
+   "verdict": "not checked: A1 and A2 failed"
+  },
+  {
+   "pull_request": 1534,
+   "run_id": "44029865000",
+   "head": "f35235d557d80a06c8f4324fc91c9bcb78b60b87",
+   "base": "1501489c92b4fe34dc644e0b653684f66aff13c5",
+   "m": "1501489c92b4fe34dc644e0b653684f66aff13c5",
+   "recordings": {
+    "A1": {
+     "source": "kitaru",
+     "build": 0,
+     "build_seconds": 2,
+     "exit_code": 0,
+     "seconds": 79,
+     "failed": []
+    },
+    "B": {
+     "source": ".",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 77,
+     "failed": []
+    },
+    "A2": {
+     "source": "kitaru",
+     "build": 0,
+     "build_seconds": 1,
+     "exit_code": 0,
+     "seconds": 71,
+     "failed": []
+    }
+   },
+   "failed": {
+    "A1": false,
+    "B": false,
+    "A2": false
+   },
+   "purged_files": 88,
+   "terms": {
+    "A1": {
+     "measured_files": 597,
+     "tests_with_row": 850,
+     "columns": 96,
+     "import_only": 410
+    },
+    "A2": {
+     "measured_files": 597,
+     "tests_with_row": 850,
+     "columns": 96,
+     "import_only": 410
+    },
+    "copy": {
+     "measured_files": 594,
+     "tests_with_row": 850,
+     "columns": 96,
+     "import_only": 410
+    }
+   },
+   "between": {
+    "copy and A1": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "copy and A2": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    },
+    "A2 and A1": {
+     "tests": 0,
+     "test_examples": [],
+     "columns": 0,
+     "column_examples": [],
+     "import_only": 0,
+     "import_only_examples": []
+    }
+   },
+   "apart": {
+    "tests": 0,
+    "test_examples": [],
+    "columns": 0,
+    "column_examples": [],
+    "import_only": 0,
+    "import_only_examples": []
+   },
+   "tool": {
+    "records": {
+     "A1": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"f35235d557d80a06c8f4324fc91c9bcb78b60b87\",\"junit_sha256\":\"a4c732914fa7f9d815fd416a469b891d9b6d5b385316878b0171c3f9d046722d\",\"pr\":1534,\"verdict\":\"green\",\"merge_base\":\"1501489c92b4fe34dc644e0b653684f66aff13c5\",\"coverage_commit\":\"1501489c92b4fe34dc644e0b653684f66aff13c5\",\"selected_ms\":62720,\"full_ms\":62720,\"tests\":1264,\"unmeasured\":414,\"tests_with_row\":850,\"tests_with_row_not_in_run\":0,\"floor_matched\":true,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"uv.lock\"],\"import_only\":[]}\n"
+     },
+     "A2": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"f35235d557d80a06c8f4324fc91c9bcb78b60b87\",\"junit_sha256\":\"a4c732914fa7f9d815fd416a469b891d9b6d5b385316878b0171c3f9d046722d\",\"pr\":1534,\"verdict\":\"green\",\"merge_base\":\"1501489c92b4fe34dc644e0b653684f66aff13c5\",\"coverage_commit\":\"1501489c92b4fe34dc644e0b653684f66aff13c5\",\"selected_ms\":62720,\"full_ms\":62720,\"tests\":1264,\"unmeasured\":414,\"tests_with_row\":850,\"tests_with_row_not_in_run\":0,\"floor_matched\":true,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"uv.lock\"],\"import_only\":[]}\n"
+     },
+     "copy": {
+      "exit_code": 0,
+      "record": "{\"format\":1,\"head\":\"f35235d557d80a06c8f4324fc91c9bcb78b60b87\",\"junit_sha256\":\"a4c732914fa7f9d815fd416a469b891d9b6d5b385316878b0171c3f9d046722d\",\"pr\":1534,\"verdict\":\"green\",\"merge_base\":\"1501489c92b4fe34dc644e0b653684f66aff13c5\",\"coverage_commit\":\"1501489c92b4fe34dc644e0b653684f66aff13c5\",\"selected_ms\":62720,\"full_ms\":62720,\"tests\":1264,\"unmeasured\":414,\"tests_with_row\":850,\"tests_with_row_not_in_run\":0,\"floor_matched\":true,\"rerun_given\":false,\"not_reproduced\":[],\"failed_left_out\":[],\"no_column\":[\"uv.lock\"],\"import_only\":[]}\n"
+     }
+    },
+    "copy_apart": false
+   },
+   "verdict": "holds"
+  }
+ ]
+}
