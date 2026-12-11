@@ -33,6 +33,10 @@ LOCK_FILES = ("uv.lock", "poetry.lock")
 # A pull request is red when its record says one of these.
 RED_VERDICTS = ("caught", "missed")
 
+# The reason of a record that rejects a run whose full-run JUnit holds a
+# collection error, which the summary counts for each pilot (Slice 5, note 112).
+COLLECTION_ERROR = "collection-error"
+
 # What a pull request's folder holds: its worktrees, and the inputs kept for
 # the tool.
 M_WORKTREE = "m"
@@ -57,6 +61,17 @@ class _Replay:
     records: str
     tool: str
     log: Path
+
+
+@dataclass(frozen=True)
+class _Outcome:
+    """What the done entry of a pull request replayed says: its record's verdict,
+    its record's reason when the tool rejected the run, and the failures
+    inherited from M."""
+
+    verdict: str
+    reason: str | None
+    inherited: list[str]
 
 
 class _NotReplayedError(Exception):
@@ -174,11 +189,11 @@ def _replay_pull_request(shared: _Replay, line: ManifestLine) -> None:
     # Whatever happened, the worktrees added are removed (Invariants 3).
     worktrees: list[Path] = []
     try:
-        verdict, inherited = _replay_steps(shared, line, worktrees)
+        outcome = _replay_steps(shared, line, worktrees)
     except _NotReplayedError as reason:
         _done(shared.log, line, why=str(reason))
     else:
-        _done(shared.log, line, verdict=verdict, inherited=inherited)
+        _done(shared.log, line, outcome=outcome)
     finally:
         for worktree in reversed(worktrees):
             checkout.remove_worktree(shared.clone, str(worktree))
@@ -186,9 +201,9 @@ def _replay_pull_request(shared: _Replay, line: ManifestLine) -> None:
 
 def _replay_steps(
     shared: _Replay, line: ManifestLine, worktrees: list[Path]
-) -> tuple[str, list[str]]:
+) -> _Outcome:
     # The steps of "How a replay goes", 3 to 6; gives the record's verdict and
-    # the failures inherited from M.
+    # reason, and the failures inherited from M.
     base = _base_commit(shared, line)
     m = _merge_base(shared, line, base)
     folder = shared.work / shared.pilot.project / str(line.pull_request)
@@ -229,7 +244,11 @@ def _replay_steps(
         inputs=asdict(inputs),
     )
     inherited = sorted(set(full.failed) & set(at_m.failed))
-    return _verdict_of(shared.records, line), inherited
+    record = _record_of(shared.records, line)
+    # Only a record that rejects the run holds a reason, as Slice 1 writes them.
+    return _Outcome(
+        verdict=record["verdict"], reason=record.get("reason"), inherited=inherited
+    )
 
 
 def _number_of(line: ManifestLine) -> int:
@@ -327,16 +346,15 @@ def _lock_files(worktree: Path) -> dict[str, str]:
     return found
 
 
-def _verdict_of(records: str, line: ManifestLine) -> str:
-    # The verdict of the tool's record of this run, the last that names the
-    # pull request and its head. A tool that appended none, as it does when it
-    # exits with neither 0 nor 3, leaves a KeyError here, which stops the
-    # replay.
-    verdicts: dict[tuple[int | None, str], str] = {}
+def _record_of(records: str, line: ManifestLine) -> dict[str, Any]:
+    # The tool's record of this run, the last that names the pull request and
+    # its head. A tool that appended none, as it does when it exits with
+    # neither 0 nor 3, leaves a KeyError here, which stops the replay.
+    found: dict[tuple[int | None, str], dict[str, Any]] = {}
     for text in Path(records).read_text(encoding="utf-8").splitlines():
         record = json.loads(text)
-        verdicts[(record["pr"], record["head"])] = record["verdict"]
-    return verdicts[(line.pull_request, line.tested_head)]
+        found[(record["pr"], record["head"])] = record
+    return found[(line.pull_request, line.tested_head)]
 
 
 def _step(
@@ -359,17 +377,23 @@ def _done(
     line: ManifestLine,
     *,
     why: str | None = None,
-    verdict: str | None = None,
-    inherited: list[str] | None = None,
+    outcome: _Outcome | None = None,
 ) -> None:
+    # A pull request not replayed has its why and no outcome; one replayed, its
+    # outcome and no why.
     entry: dict[str, object] = {
         "event": "done",
         "pull_request": line.pull_request,
         "replayed": why is None,
         "why": why,
-        "verdict": verdict,
-        "inherited": inherited or [],
+        "verdict": None,
+        "reason": None,
+        "inherited": [],
     }
+    if outcome is not None:
+        entry["verdict"] = outcome.verdict
+        entry["reason"] = outcome.reason
+        entry["inherited"] = outcome.inherited
     _append(log, entry)
 
 
@@ -405,7 +429,9 @@ def _write_summary(work: Path) -> None:
 
 def _counts_of(entries: list[dict[str, Any]]) -> tuple[Counter[str], Counter[str]]:
     # The counts of a pilot's pull requests, from the last done entry of each,
-    # and the reasons of those not replayed.
+    # with the runs that the tool rejected for collection errors, and the
+    # reasons of those not replayed. A done entry written before Slice 5 holds
+    # no reason, and counts as one whose reason is none.
     done = {
         entry["pull_request"]: entry for entry in entries if entry["event"] == "done"
     }
@@ -415,6 +441,8 @@ def _counts_of(entries: list[dict[str, Any]]) -> tuple[Counter[str], Counter[str
         counts["replayed" if entry["replayed"] else "not replayed"] += 1
         counts["red"] += entry["verdict"] in RED_VERDICTS
         counts["inherited failures"] += len(entry["inherited"])
+        if entry.get("reason") == COLLECTION_ERROR:
+            counts[COLLECTION_ERROR] += 1
         if not entry["replayed"]:
             reasons[entry["why"]] += 1
     return counts, reasons
@@ -429,4 +457,10 @@ def _summary_lines(name: str, counts: Counter[str], reasons: Counter[str]) -> li
     by_reason = [
         f"{name}: not replayed, {why}: {reasons[why]}" for why in sorted(reasons)
     ]
-    return [totals, *by_reason]
+    # Slice 5 (note 112): only a name with such runs has the line.
+    collection_errors: list[str] = []
+    if counts[COLLECTION_ERROR] > 0:
+        collection_errors = [
+            f"{name}: rejected, {COLLECTION_ERROR}: {counts[COLLECTION_ERROR]}"
+        ]
+    return [totals, *by_reason, *collection_errors]
