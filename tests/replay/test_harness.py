@@ -1048,3 +1048,231 @@ def test_k20s_coverage_at_m_measures_files_outside_the_package_and_one_record(
     assert [record["pr"] for record in records_of(replayed_k20.records)] == [
         K20_PULL_REQUEST
     ]
+
+
+# Slice 5's hidden interpreters (D-043, decision 8; note 107): at urllib3's
+# #3758, uv's .venv/bin/python led to uv's own Python under the home, which the
+# suites' sandbox hides. Where a commit's uv.lock says hidden, the environment's
+# last command turns .venv/bin/python into a link to a Python under the home,
+# in a folder like uv's, which links to the real one. main's first commit has
+# such a lock and its second the base's: one pull request's M is the first, so
+# its interpreter at M is hidden; another's head has such a lock; and a third,
+# which changes only the README, has both of its interpreters run.
+HIDDEN_AT_M = 9007
+HIDDEN_AT_THE_HEAD = 9008
+NOTHING_HIDDEN = 9009
+HIDDEN_RUNS = {HIDDEN_AT_M: 1012, HIDDEN_AT_THE_HEAD: 1013, NOTHING_HIDDEN: 1014}
+HIDING_LOCK = "hidden\n"
+HIDE_INTERPRETER = """\
+import pathlib
+import sys
+
+if "hidden" in pathlib.Path("uv.lock").read_text(encoding="utf-8"):
+    python = pathlib.Path(".venv", "bin", "python")
+    real = python.resolve()
+    home = pathlib.Path(sys.argv[1])
+    pythons = home / ".local" / "share" / "uv" / "python" / "cpython-3.12" / "bin"
+    pythons.mkdir(parents=True, exist_ok=True)
+    uv_python = pythons / "python3.12"
+    if not uv_python.is_symlink():
+        uv_python.symlink_to(real)
+    python.unlink()
+    python.symlink_to(uv_python)
+"""
+
+
+@dataclass(frozen=True)
+class ReplayedHidden:
+    """What the replay of the hidden interpreters left."""
+
+    work: Path
+    records: Path
+    exit_code: int
+
+
+@pytest.fixture(scope="module")
+def replayed_hidden(
+    tmp_path_factory: pytest.TempPathFactory,
+) -> Iterator[ReplayedHidden]:
+    root = tmp_path_factory.mktemp("harness-hidden")
+    with pytest.MonkeyPatch.context() as patch:
+        isolate(patch, root)
+        clone = root / "clone"
+        heads = build_hidden_clone(clone)
+        rows = [
+            {
+                "project": "shop",
+                "pull_request": str(number),
+                "run_id": str(run_id),
+                "run_started": RUN_STARTED,
+                "head": heads[number],
+                "job": "run succeeded",
+                "failed_steps": "",
+            }
+            for number, run_id in HIDDEN_RUNS.items()
+        ]
+        manifest = write_manifest(root / "manifest.csv", rows)
+        work = root / "work"
+        work.mkdir()
+        records = root / "records" / "shop.jsonl"
+        records.parent.mkdir()
+        hiding = (sys.executable, "-c", HIDE_INTERPRETER, str(root / "home"))
+        code = harness.replay(
+            replace(PILOT, environment=(*ENVIRONMENT, hiding)),
+            manifest=str(manifest),
+            clone=str(clone),
+            work=str(work),
+            records=str(records),
+            tool=str(REPOSITORY),
+            only=None,
+        )
+        yield ReplayedHidden(work=work, records=records, exit_code=code)
+
+
+def hidden_head_from(
+    clone: Path, start: str, pull_request: int, files: dict[str, str]
+) -> str:
+    """One of these pull requests' heads, made from start and kept by its run's
+    refs/runs/ ref alone."""
+    run_git(clone, "switch", "--quiet", "--detach", start)
+    head = commit_at(clone, "2026-03-03T10:00:00+00:00", files)
+    run_git(clone, "update-ref", f"refs/runs/{HIDDEN_RUNS[pull_request]}", head)
+    return head
+
+
+def build_hidden_clone(clone: Path) -> dict[int, str]:
+    """shop's clone, whose main's first commit has a lock file that says hidden
+    and whose second has the base's, with the three pull requests' heads;
+    return them, by number."""
+    clone.mkdir()
+    run_git(clone, "init", "--quiet", "--initial-branch=main")
+    first = commit_at(
+        clone,
+        "2026-03-01T10:00:00+00:00",
+        {
+            "pyproject.toml": PYPROJECT,
+            "uv.lock": HIDING_LOCK,
+            "shop/__init__.py": "",
+            "shop/response.py": RESPONSE,
+            "shop/tax.py": TAX,
+            "test/test_response.py": RESPONSE_TESTS,
+            "test/test_tax.py": TAX_TESTS,
+        },
+    )
+    main = commit_at(clone, "2026-03-02T10:00:00+00:00", {"uv.lock": BASE_LOCK})
+    readme = {"README.md": "A shop.\n"}
+    heads = {
+        HIDDEN_AT_M: hidden_head_from(clone, first, HIDDEN_AT_M, readme),
+        HIDDEN_AT_THE_HEAD: hidden_head_from(
+            clone, main, HIDDEN_AT_THE_HEAD, {"uv.lock": HIDING_LOCK}
+        ),
+        NOTHING_HIDDEN: hidden_head_from(clone, main, NOTHING_HIDDEN, readme),
+    }
+    run_git(clone, "switch", "--quiet", "main")
+    return heads
+
+
+def steps_in(work: Path, pull_request: int) -> list[dict[str, Any]]:
+    """The pull request's step entries, in the log's order."""
+    return [
+        entry
+        for entry in log_of(work)
+        if entry["event"] == "step" and entry["pull_request"] == pull_request
+    ]
+
+
+def done_in(work: Path, pull_request: int) -> dict[str, Any]:
+    """The pull request's done entry, which the log must hold once."""
+    (done,) = [
+        entry
+        for entry in log_of(work)
+        if entry["event"] == "done" and entry["pull_request"] == pull_request
+    ]
+    return done
+
+
+def test_an_interpreter_hidden_at_m_ends_the_pull_request_after_its_check(
+    replayed_hidden: ReplayedHidden,
+) -> None:
+    # Rejecting no pull request in silence 4: no step after the interpreter's
+    # check runs, though the environment at M was built.
+    steps = steps_in(replayed_hidden.work, HIDDEN_AT_M)
+
+    assert [entry["step"] for entry in steps] == [
+        "environment at M",
+        "interpreter at M",
+    ]
+    assert steps[0]["exit_code"] == 0
+    assert steps[1]["exit_code"] != 0
+
+
+def test_an_interpreter_hidden_at_the_head_ends_the_pull_request_after_its_check(
+    replayed_hidden: ReplayedHidden,
+) -> None:
+    # Rejecting no pull request in silence 4: no step after the interpreter's
+    # check runs, and every step before it ended with 0.
+    steps = steps_in(replayed_hidden.work, HIDDEN_AT_THE_HEAD)
+
+    assert [entry["step"] for entry in steps] == [
+        "environment at M",
+        "interpreter at M",
+        "coverage at M",
+        "environment at the head",
+        "interpreter at the head",
+    ]
+    assert [entry["exit_code"] for entry in steps[:4]] == [0, 0, 0, 0]
+    assert steps[4]["exit_code"] != 0
+
+
+@pytest.mark.parametrize(
+    ("pull_request", "why"),
+    [
+        (HIDDEN_AT_M, "interpreter at M hidden by the sandbox"),
+        (HIDDEN_AT_THE_HEAD, "interpreter at the head hidden by the sandbox"),
+    ],
+)
+def test_a_pull_request_whose_interpreter_is_hidden_has_its_reason_and_no_record(
+    replayed_hidden: ReplayedHidden, pull_request: int, why: str
+) -> None:
+    done = done_in(replayed_hidden.work, pull_request)
+
+    assert done["replayed"] is False
+    assert done["why"] == why
+    pull_requests = [record["pr"] for record in records_of(replayed_hidden.records)]
+    assert pull_request not in pull_requests
+
+
+def test_each_interpreter_is_checked_after_its_environment_and_before_its_suite(
+    replayed_hidden: ReplayedHidden,
+) -> None:
+    # How a replay goes 4 and 5: a pull request whose interpreters both run is
+    # replayed, and one record is appended.
+    steps = steps_in(replayed_hidden.work, NOTHING_HIDDEN)
+
+    assert [entry["step"] for entry in steps[:6]] == [
+        "environment at M",
+        "interpreter at M",
+        "coverage at M",
+        "environment at the head",
+        "interpreter at the head",
+        "full run",
+    ]
+    assert steps[1]["exit_code"] == 0
+    assert steps[4]["exit_code"] == 0
+    pull_requests = [record["pr"] for record in records_of(replayed_hidden.records)]
+    assert pull_requests == [NOTHING_HIDDEN]
+
+
+def test_the_summary_counts_each_hidden_interpreter_as_not_replayed(
+    replayed_hidden: ReplayedHidden,
+) -> None:
+    # Rejecting no pull request in silence 4, in a replay that ends with 0.
+    summary = (replayed_hidden.work / "summary.txt").read_text(encoding="utf-8")
+    shops = [line for line in summary.splitlines() if line.startswith("shop: ")]
+
+    assert replayed_hidden.exit_code == 0
+    assert shops == [
+        "shop: replayed 1, not replayed 2, red 0, inherited failures 0",
+        "shop: not replayed, interpreter at M hidden by the sandbox: 1",
+        "shop: not replayed, interpreter at the head hidden by the sandbox: 1",
+    ]
