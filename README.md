@@ -2,7 +2,7 @@
 
 Distiller measures what a test selector would have done on a project's pull requests, without ever deciding which tests run. It runs in CI after a pull request's full pytest run. From the per-test coverage recorded at a commit M of the base branch, the pull request's diff and the run's JUnit, it picks the tests that an all-affected, file-level selector would have chosen, judges whether that choice would have caught the run's failures, and appends one record. `distiller report` turns the records into a miss rate, with its bound, and the share of the suite's test time that the selection would have saved.
 
-The repository holds two programs. `distiller` is that tool, Slice 1 of a larger design. `replay` is a harness, Slices 2 to 5, that replays other projects' pull requests on a workstation, each at the head of a run that had already failed in their own CI and in an environment rebuilt from that head's own lock file, so that the miss rate can be measured where pull requests fail before they merge. `docs/SPEC.md` specifies both. Neither has authority over any suite: the full suite runs either way.
+The repository holds two programs. `distiller` is that tool, Slice 1 of a larger design. `replay` is a harness, Slices 2 to 5, that replays other projects' pull requests on a workstation, each at the head of a run that had already ended in their own CI and in an environment rebuilt from that head's own lock file: the pull requests whose run failed, so that the miss rate can be measured where pull requests fail before they merge, and, since Slice 4, a fixed sample of those whose run ended either way, for the savings. `docs/SPEC.md` specifies both. Neither has authority over any suite: the full suite runs either way.
 
 ## Status
 
