@@ -7,7 +7,7 @@ import subprocess
 import sys
 import sysconfig
 import xml.etree.ElementTree as ET
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any, cast
@@ -1276,3 +1276,455 @@ def test_the_summary_counts_each_hidden_interpreter_as_not_replayed(
         "shop: not replayed, interpreter at M hidden by the sandbox: 1",
         "shop: not replayed, interpreter at the head hidden by the sandbox: 1",
     ]
+
+
+# Slice 5's coverage at M that fails (D-043, decision 8; D-048; note 108). In
+# Slice 3, pydantic-settings' 15 coverage runs at M ended with exit 1 and left
+# no coverage file, and the replay went on to their heads. Here each M has a
+# conftest that acts once pytest has ended, after pytest-cov has written the
+# coverage file, and only in the coverage run, the one run that COVERAGE_FILE
+# reaches (Rules 5 and 8): one removes the file, one says whether the file is
+# left, and one says so and then ends the process with exit 3. main's first
+# commit fails test_vat and removes the file, K21's shape; its second passes and
+# removes it; its third says that the file is left and ends with exit 3; its
+# fourth fails test_vat and says that the file is left, as when a test fails at
+# M; and its fifth, the base, passes. Each pull request's M is the commit that
+# its head starts from. A fifth pull request, replayed apart, has its coverage
+# run at M reported past its time limit once that run has ended.
+NO_FILE_EXIT_1 = 9010
+NO_FILE_EXIT_0 = 9011
+FILE_LEFT_EXIT_3 = 9012
+FILE_LEFT_EXIT_1 = 9013
+PAST_TIME_LIMIT = 9014
+COVERAGE_RUNS = {
+    NO_FILE_EXIT_1: 1015,
+    NO_FILE_EXIT_0: 1016,
+    FILE_LEFT_EXIT_3: 1017,
+    FILE_LEFT_EXIT_1: 1018,
+    PAST_TIME_LIMIT: 1019,
+}
+NOT_RECORDED = "coverage at M not recorded"
+REMOVED = "coverage file removed"
+LEFT = "coverage file left: yes"
+REMOVING_CONFTEST = """\
+import os
+
+import pytest
+
+
+@pytest.hookimpl(trylast=True)
+def pytest_unconfigure(config):
+    name = os.environ.get("COVERAGE_FILE")
+    if name is not None and os.path.exists(name):
+        os.remove(name)
+        print("coverage file removed", flush=True)
+"""
+REPORTING_CONFTEST = """\
+import os
+
+import pytest
+
+
+@pytest.hookimpl(trylast=True)
+def pytest_unconfigure(config):
+    name = os.environ.get("COVERAGE_FILE")
+    if name is not None:
+        left = "yes" if os.path.exists(name) else "no"
+        print("coverage file left: " + left, flush=True)
+"""
+EXITING_CONFTEST = """\
+import os
+
+import pytest
+
+
+@pytest.hookimpl(trylast=True)
+def pytest_unconfigure(config):
+    name = os.environ.get("COVERAGE_FILE")
+    if name is not None:
+        left = "yes" if os.path.exists(name) else "no"
+        print("coverage file left: " + left, flush=True)
+        os._exit(3)
+"""
+
+
+@dataclass(frozen=True)
+class ReplayedCoverage:
+    """What the replay of the four coverage runs at M left."""
+
+    work: Path
+    clone: Path
+    records: Path
+    exit_code: int
+
+
+@pytest.fixture(scope="module")
+def replayed_coverage(
+    tmp_path_factory: pytest.TempPathFactory,
+) -> Iterator[ReplayedCoverage]:
+    root = tmp_path_factory.mktemp("harness-coverage")
+    with pytest.MonkeyPatch.context() as patch:
+        isolate(patch, root)
+        clone = root / "clone"
+        heads = build_coverage_clone(clone)
+        rows = [coverage_row(number, head) for number, head in heads.items()]
+        manifest = write_manifest(root / "manifest.csv", rows)
+        work = root / "work"
+        work.mkdir()
+        records = root / "records" / "shop.jsonl"
+        records.parent.mkdir()
+        code = harness.replay(
+            PILOT,
+            manifest=str(manifest),
+            clone=str(clone),
+            work=str(work),
+            records=str(records),
+            tool=str(REPOSITORY),
+            only=None,
+        )
+        yield ReplayedCoverage(work=work, clone=clone, records=records, exit_code=code)
+
+
+@dataclass(frozen=True)
+class ReplayedPastTimeLimit:
+    """What the replay of the coverage run at M past its time limit left."""
+
+    work: Path
+    clone: Path
+    records: Path
+    exit_code: int
+    coverage_outputs: tuple[str, ...]  # what each coverage run printed
+
+
+@pytest.fixture(scope="module")
+def replayed_past_time_limit(
+    tmp_path_factory: pytest.TempPathFactory,
+) -> Iterator[ReplayedPastTimeLimit]:
+    root = tmp_path_factory.mktemp("harness-time-limit")
+    with pytest.MonkeyPatch.context() as patch:
+        isolate(patch, root)
+        clone = root / "clone"
+        head = build_time_limit_clone(clone)
+        rows = [coverage_row(PAST_TIME_LIMIT, head)]
+        manifest = write_manifest(root / "manifest.csv", rows)
+        work = root / "work"
+        work.mkdir()
+        records = root / "records" / "shop.jsonl"
+        records.parent.mkdir()
+        outputs: list[str] = []
+        stopping_run = run_coverage_past_its_time_limit(outputs)
+        # subprocess.run stays changed for this replay alone, since the module's
+        # other replays may still have their fixtures' patches in place.
+        with pytest.MonkeyPatch.context() as timing:
+            timing.setattr(subprocess, "run", stopping_run)
+            code = harness.replay(
+                PILOT,
+                manifest=str(manifest),
+                clone=str(clone),
+                work=str(work),
+                records=str(records),
+                tool=str(REPOSITORY),
+                only=None,
+            )
+        yield ReplayedPastTimeLimit(
+            work=work,
+            clone=clone,
+            records=records,
+            exit_code=code,
+            coverage_outputs=tuple(outputs),
+        )
+
+
+def coverage_row(pull_request: int, head: str) -> dict[str, str]:
+    """The manifest row of one of these pull requests, whose run succeeded."""
+    return {
+        "project": "shop",
+        "pull_request": str(pull_request),
+        "run_id": str(COVERAGE_RUNS[pull_request]),
+        "run_started": RUN_STARTED,
+        "head": head,
+        "job": "run succeeded",
+        "failed_steps": "",
+    }
+
+
+def coverage_head_from(
+    clone: Path, start: str, pull_request: int, files: dict[str, str]
+) -> str:
+    """One of these pull requests' heads, made from start, its M, and kept by
+    its run's refs/runs/ ref alone."""
+    run_git(clone, "switch", "--quiet", "--detach", start)
+    head = commit_at(clone, "2026-03-06T10:00:00+00:00", files)
+    run_git(clone, "update-ref", f"refs/runs/{COVERAGE_RUNS[pull_request]}", head)
+    return head
+
+
+def build_coverage_clone(clone: Path) -> dict[int, str]:
+    """shop's clone, whose main's five commits are the Ms above, the base last,
+    with the heads of the four pull requests replayed together; return them, by
+    number."""
+    clone.mkdir()
+    run_git(clone, "init", "--quiet", "--initial-branch=main")
+    first = commit_at(
+        clone,
+        "2026-03-01T10:00:00+00:00",
+        {
+            "pyproject.toml": PYPROJECT,
+            "uv.lock": BASE_LOCK,
+            "conftest.py": REMOVING_CONFTEST,
+            "shop/__init__.py": "",
+            "shop/response.py": RESPONSE,
+            "shop/tax.py": TAX_BROKEN,
+            "test/test_response.py": RESPONSE_TESTS,
+            "test/test_tax.py": TAX_TESTS,
+        },
+    )
+    second = commit_at(clone, "2026-03-02T10:00:00+00:00", {"shop/tax.py": TAX})
+    third = commit_at(
+        clone, "2026-03-03T10:00:00+00:00", {"conftest.py": EXITING_CONFTEST}
+    )
+    fourth = commit_at(
+        clone,
+        "2026-03-04T10:00:00+00:00",
+        {"conftest.py": REPORTING_CONFTEST, "shop/tax.py": TAX_BROKEN},
+    )
+    commit_at(clone, "2026-03-05T10:00:00+00:00", {"shop/tax.py": TAX})
+    readme = {"README.md": "A shop.\n"}
+    heads = {
+        NO_FILE_EXIT_1: coverage_head_from(clone, first, NO_FILE_EXIT_1, readme),
+        NO_FILE_EXIT_0: coverage_head_from(clone, second, NO_FILE_EXIT_0, readme),
+        FILE_LEFT_EXIT_3: coverage_head_from(clone, third, FILE_LEFT_EXIT_3, readme),
+        FILE_LEFT_EXIT_1: coverage_head_from(
+            clone, fourth, FILE_LEFT_EXIT_1, {"shop/tax.py": TAX}
+        ),
+    }
+    run_git(clone, "switch", "--quiet", "main")
+    return heads
+
+
+def build_time_limit_clone(clone: Path) -> str:
+    """shop's clone, whose main passes every test and says that its coverage run
+    left the coverage file, with the head of the pull request replayed apart;
+    return that head."""
+    clone.mkdir()
+    run_git(clone, "init", "--quiet", "--initial-branch=main")
+    main = commit_at(
+        clone,
+        "2026-03-01T10:00:00+00:00",
+        {
+            "pyproject.toml": PYPROJECT,
+            "uv.lock": BASE_LOCK,
+            "conftest.py": REPORTING_CONFTEST,
+            "shop/__init__.py": "",
+            "shop/response.py": RESPONSE,
+            "shop/tax.py": TAX,
+            "test/test_response.py": RESPONSE_TESTS,
+            "test/test_tax.py": TAX_TESTS,
+        },
+    )
+    readme = {"README.md": "A shop.\n"}
+    head = coverage_head_from(clone, main, PAST_TIME_LIMIT, readme)
+    run_git(clone, "switch", "--quiet", "main")
+    return head
+
+
+def run_coverage_past_its_time_limit(
+    outputs: list[str],
+) -> Callable[..., subprocess.CompletedProcess[Any]]:
+    """A subprocess.run that runs each command as the real one does, and then
+    reports a coverage run past its time limit, as subprocess.run reports a run
+    that it stopped there, keeping what that run printed in outputs."""
+    # One type for subprocess.run's overloads, which, given arguments of any
+    # type, would leave its result unknown to pyright.
+    real_run = cast("Callable[..., subprocess.CompletedProcess[Any]]", subprocess.run)
+
+    def run_then_stop_a_coverage_run(
+        *args: Any,  # noqa: ANN401
+        **kwargs: Any,  # noqa: ANN401
+    ) -> subprocess.CompletedProcess[Any]:
+        command = args[0] if args else kwargs["args"]
+        completed = real_run(*args, **kwargs)
+        if not is_coverage_run(command):
+            return completed
+        outputs.append(printed_text(completed.stdout) + printed_text(completed.stderr))
+        raise subprocess.TimeoutExpired(cmd=command, timeout=kwargs.get("timeout") or 1)
+
+    return run_then_stop_a_coverage_run
+
+
+def is_coverage_run(command: object) -> bool:
+    """Whether the command passes pytest-cov's --cov, as the coverage run at M
+    alone does (Rule 8)."""
+    if not isinstance(command, list | tuple):
+        return False
+    arguments = cast("list[object] | tuple[object, ...]", command)
+    return any(
+        str(argument) == "--cov" or str(argument).startswith("--cov=")
+        for argument in arguments
+    )
+
+
+def printed_text(output: object) -> str:
+    """What a process printed, as subprocess.run gives it: bytes, text or None."""
+    if isinstance(output, bytes):
+        return output.decode("utf-8", errors="replace")
+    if isinstance(output, str):
+        return output
+    return ""
+
+
+def recorded(path: Path) -> list[int]:
+    """The pull request of each record in the record file, in its order: none
+    when the replay appended no record, and so wrote no file."""
+    if not path.exists():
+        return []
+    return [record["pr"] for record in records_of(path)]
+
+
+@pytest.mark.parametrize(
+    ("pull_request", "exit_code", "said"),
+    [
+        (NO_FILE_EXIT_1, 1, REMOVED),
+        (NO_FILE_EXIT_0, 0, REMOVED),
+        (FILE_LEFT_EXIT_3, 3, LEFT),
+        (FILE_LEFT_EXIT_1, 1, LEFT),
+    ],
+)
+def test_each_coverage_run_at_m_ends_as_its_given_says(
+    replayed_coverage: ReplayedCoverage, pull_request: int, exit_code: int, said: str
+) -> None:
+    # The givens of K21 and of Rejecting no pull request in silence 2 and 3: how
+    # the coverage run at M ended, and what its conftest said of the coverage
+    # file once pytest had ended.
+    (coverage_step,) = [
+        entry
+        for entry in steps_in(replayed_coverage.work, pull_request)
+        if entry["step"] == "coverage at M"
+    ]
+
+    assert coverage_step["exit_code"] == exit_code
+    assert said in coverage_step["output"]
+
+
+def test_the_coverage_run_at_m_past_its_time_limit_had_left_its_file(
+    replayed_past_time_limit: ReplayedPastTimeLimit,
+) -> None:
+    # The given of Rejecting no pull request in silence 2, past the time limit:
+    # the replay's one coverage run ran, and its conftest said that it left the
+    # coverage file, before the test's subprocess.run reported it past its limit.
+    (output,) = replayed_past_time_limit.coverage_outputs
+
+    assert LEFT in output
+
+
+def test_k21s_coverage_at_m_with_no_file_ends_its_pull_request_with_no_record(
+    replayed_coverage: ReplayedCoverage,
+) -> None:
+    # K21's shape: the coverage run at M ends with exit 1, as when a test fails,
+    # and leaves no coverage file; no step of the tested head runs, and no record
+    # is appended. The summary's count is a test of its own.
+    steps = steps_in(replayed_coverage.work, NO_FILE_EXIT_1)
+    done = done_in(replayed_coverage.work, NO_FILE_EXIT_1)
+
+    assert [entry["step"] for entry in steps] == [
+        "environment at M",
+        "interpreter at M",
+        "coverage at M",
+    ]
+    assert done["replayed"] is False
+    assert done["why"] == NOT_RECORDED
+    assert NO_FILE_EXIT_1 not in recorded(replayed_coverage.records)
+
+
+@pytest.mark.parametrize("pull_request", [NO_FILE_EXIT_0, FILE_LEFT_EXIT_3])
+def test_a_coverage_at_m_that_fails_ends_its_pull_request_not_replayed(
+    replayed_coverage: ReplayedCoverage, pull_request: int
+) -> None:
+    # Slice 5's Terms: a coverage run at M that leaves no coverage file fails,
+    # whatever its exit code, here 0; and Rejecting no pull request in silence 2:
+    # so does one whose exit code is neither 0 nor 1, here 3, whether or not it
+    # left the file, here left.
+    steps = steps_in(replayed_coverage.work, pull_request)
+    done = done_in(replayed_coverage.work, pull_request)
+
+    assert [entry["step"] for entry in steps] == [
+        "environment at M",
+        "interpreter at M",
+        "coverage at M",
+    ]
+    assert done["replayed"] is False
+    assert done["why"] == NOT_RECORDED
+    assert pull_request not in recorded(replayed_coverage.records)
+
+
+def test_a_coverage_run_at_m_past_its_time_limit_ends_its_pull_request(
+    replayed_past_time_limit: ReplayedPastTimeLimit,
+) -> None:
+    # Rejecting no pull request in silence 2: the coverage run at M gives no exit
+    # code, though it left the coverage file, and the pull request is not
+    # replayed.
+    replayed = replayed_past_time_limit
+    steps = steps_in(replayed.work, PAST_TIME_LIMIT)
+    done = done_in(replayed.work, PAST_TIME_LIMIT)
+
+    assert replayed.exit_code == 0
+    assert [entry["step"] for entry in steps] == [
+        "environment at M",
+        "interpreter at M",
+        "coverage at M",
+    ]
+    assert steps[2]["exit_code"] is None
+    assert done["replayed"] is False
+    assert done["why"] == NOT_RECORDED
+    assert recorded(replayed.records) == []
+
+
+def test_a_coverage_run_at_m_with_exit_1_and_its_file_goes_on_to_the_tested_head(
+    replayed_coverage: ReplayedCoverage,
+) -> None:
+    # Rejecting no pull request in silence 3, as in Slices 2 to 4: test_vat fails
+    # at M, the run leaves its coverage file, and the pull request is replayed.
+    steps = steps_in(replayed_coverage.work, FILE_LEFT_EXIT_1)
+    names = [entry["step"] for entry in steps]
+
+    assert names[:6] == [
+        "environment at M",
+        "interpreter at M",
+        "coverage at M",
+        "environment at the head",
+        "interpreter at the head",
+        "full run",
+    ]
+    assert names[-1] == "tool"
+    assert done_in(replayed_coverage.work, FILE_LEFT_EXIT_1)["replayed"] is True
+    assert recorded(replayed_coverage.records).count(FILE_LEFT_EXIT_1) == 1
+
+
+def test_the_summary_counts_each_coverage_at_m_that_failed_as_not_replayed(
+    replayed_coverage: ReplayedCoverage,
+) -> None:
+    # K21 and Rejecting no pull request in silence 2, in a replay that ends with
+    # exit code 0: the three pull requests whose coverage at M failed are counted
+    # under their reason.
+    summary = (replayed_coverage.work / "summary.txt").read_text(encoding="utf-8")
+    shops = [line for line in summary.splitlines() if line.startswith("shop: ")]
+
+    assert replayed_coverage.exit_code == 0
+    assert shops == [
+        "shop: replayed 1, not replayed 3, red 0, inherited failures 0",
+        "shop: not replayed, coverage at M not recorded: 3",
+    ]
+
+
+def test_no_worktree_is_left_once_a_coverage_at_m_has_failed(
+    replayed_coverage: ReplayedCoverage,
+    replayed_past_time_limit: ReplayedPastTimeLimit,
+) -> None:
+    # Invariants 3, and How a replay goes 7: whatever happened, both worktrees of
+    # a pull request are removed, here once its coverage at M has failed.
+    for clone in (replayed_coverage.clone, replayed_past_time_limit.clone):
+        listing = run_git(clone, "worktree", "list", "--porcelain")
+        worktrees = [
+            line for line in listing.splitlines() if line.startswith("worktree ")
+        ]
+        assert worktrees == [f"worktree {clone}"]
