@@ -2,7 +2,7 @@
 
 Distiller measures what a test selector would have done on a project's pull requests, without ever deciding which tests run. It runs in CI after a pull request's full pytest run. From the per-test coverage recorded at a commit M of the base branch, the pull request's diff and the run's JUnit, it picks the tests that an all-affected, file-level selector would have chosen, judges whether that choice would have caught the run's failures, and appends one record. `distiller report` turns the records into a miss rate, with its bound, and the share of the suite's test time that the selection would have saved.
 
-The repository holds two programs. `distiller` is that tool, Slice 1 of a larger design. `replay` is a harness, Slices 2 to 4, that replays other projects' pull requests on a workstation, each at the head of a run that had already failed in their own CI and in an environment rebuilt from that head's own lock file, so that the miss rate can be measured where pull requests fail before they merge. `docs/SPEC.md` specifies both. Neither has authority over any suite: the full suite runs either way.
+The repository holds two programs. `distiller` is that tool, Slice 1 of a larger design. `replay` is a harness, Slices 2 to 5, that replays other projects' pull requests on a workstation, each at the head of a run that had already failed in their own CI and in an environment rebuilt from that head's own lock file, so that the miss rate can be measured where pull requests fail before they merge. `docs/SPEC.md` specifies both. Neither has authority over any suite: the full suite runs either way.
 
 ## Status
 
@@ -11,6 +11,8 @@ Nothing is being developed now.
 The Bet behind Slice 1 was killed on 2026-11-14, at the end of its appetite (D-007). Its hypothesis was that, on sergiparpal/adaptive-policy-compilation, an all-affected, file-level selector would cut at least 25% of the full suite's test time across its pull requests. It cut 16.8%. The code stays here as what that Bet left.
 
 The Bet behind Slice 2 passed on 2026-12-07 (D-020), and the one behind Slice 3 on 2026-12-08 (D-033), each two days before the end of its appetite. The one behind Slice 4 passed on 2026-12-08 too (D-039), nine days before the end of its appetite. `docs/SPEC.md` holds them.
+
+The fifth bet, behind Slice 5, was written on 2026-12-10 and waits for its outcome on 2026-12-31 (D-038, D-043). Its hypothesis is that, on five new projects, a selector whose coverage at M measures all of each project's Python, recorded with `--cov=.`, would cut at least 25% of each project's test time, with the bound of its miss rate below 15%. Slice 5's changes to the harness are done; its five pilots are not yet replayed.
 
 ## What was measured
 
@@ -39,7 +41,7 @@ Slices 2 and 3 give no savings figure: only the pull requests whose job had fail
 
 ## What is left
 
-- The fifth bet. File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, stays unbuilt: the share of failed tests left out that are file dependencies is marginal, 0 of 84 (D-036, D-042), and where tests read files that coverage cannot see, the floor decides the figure instead. So the fifth bet is the shadow on a project's own CI, if the user finds such a project, and otherwise a column for test code, since 19 of the 84 failed through Python code that the coverage at M does not measure (D-041).
+- The fifth bet's replay. File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, stays unbuilt: the share of failed tests left out that are file dependencies is marginal, 0 of 84 (D-036, D-042), and where tests read files that coverage cannot see, the floor decides the figure instead. With no project to run the shadow on its own CI, the fifth bet is a column for all of each project's Python, `coverage_source = "."`, since 19 of the 84 failed through Python code that the coverage at M does not measure (D-041, D-043). Each pull request is evaluated with the package's column too. Left for it, by 2026-12-31: the paired evaluation's script and the replay of the five pilots.
 - The inputs that `TASKS.md` lists under `## Open`: five of them are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
 
 ## Running it
@@ -62,8 +64,8 @@ The harness runs on a workstation, not in CI. It needs bubblewrap, a clone of th
 
 ## Documents
 
-- `docs/SPEC.md`: the specification of the tool and the harness, with the four bets and the slices.
-- `docs/DECISIONS.md`: the decisions, D-001 to D-042.
+- `docs/SPEC.md`: the specification of the tool and the harness, with the five bets and the slices.
+- `docs/DECISIONS.md`: the decisions, D-001 to D-048.
 - `TASKS.md`: the tasks, what is still open, and the notes from the pilots and the replays.
 - `notes/`: what each check and each replay found, with its figures and its sources.
 - `HANDOFF.md`: where the last session left things.
