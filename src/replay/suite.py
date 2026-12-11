@@ -10,16 +10,21 @@ from replay.steps import StepResult, step_result, text_of
 
 # Runs a pilot's tests in a worktree's environment, inside bubblewrap and
 # through the wrapper of Rule 6: the coverage at M, the full run and the rerun,
-# each writing its JUnit file. A run sees no network but the loopback, neither
-# the user's home nor /tmp, /run and /mnt but the work directory, reads nothing
-# on stdin, and gets no variable of the harness's but HOME, PATH, LANG and
-# coverage's (Rule 5). Each test has the pilot's time limit, through
-# pytest-timeout, and the run one of its own (Rule 3); a missing bwrap raises,
-# as subprocess.run does.
+# each writing its JUnit file; and, from Slice 5, checks in the same sandbox
+# that the environment's interpreter runs there. A run sees no network but the
+# loopback, neither the user's home nor /tmp, /run and /mnt but the work
+# directory, reads nothing on stdin, and gets no variable of the harness's but
+# HOME, PATH, LANG and coverage's (Rule 5). Each test has the pilot's time
+# limit, through pytest-timeout, and the run one of its own (Rule 3); a missing
+# bwrap raises, as subprocess.run does.
 
 # The time limit of one run, in seconds. The pilots' suites took minutes in the
 # samples of 2026-11-17, and each test has its own limit besides.
 SECONDS_PER_RUN = 7200
+
+# The time limit of an interpreter's check, in seconds: Python starts in well
+# under one.
+SECONDS_PER_CHECK = 60
 
 # Hidden like the user's home, when they exist: /run holds the sockets of the
 # user's session, and /mnt, on WSL, the Windows drives.
@@ -161,6 +166,33 @@ def _failed_of(failed_file: Path) -> tuple[str, ...]:
     return tuple(dict.fromkeys(names))
 
 
-def check_interpreter(pilot: Pilot, worktree: str, work: str) -> StepResult:
-    # Slice 5: bin/python -c pass, in the sandbox of Rule 5.
-    raise NotImplementedError
+def check_interpreter(
+    pilot: Pilot,  # noqa: ARG001, the SPEC's signature, as the suites'; unused here
+    worktree: str,
+    work: str,
+) -> StepResult:
+    # Slice 5 (note 107): the environment's Python runs -c pass in the suites'
+    # own sandbox, so that one that the sandbox hides, as uv's own Python under
+    # the home was at urllib3's #3758, is found before any suite runs: exit 0
+    # when it runs there, and any other exit, or none, when it is hidden.
+    work_folder = Path(work)
+    (work_folder / "home").mkdir(parents=True, exist_ok=True)
+    python = Path(worktree) / ".venv" / "bin" / "python"
+    command = [*_sandbox(Path(worktree), work_folder, {}), str(python), "-c", "pass"]
+    started = time.monotonic()
+    printed = ["$ " + shlex.join(command)]
+    try:
+        result = subprocess.run(  # noqa: S603
+            command,
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            timeout=SECONDS_PER_CHECK,
+            check=False,
+        )
+    except subprocess.TimeoutExpired as error:
+        printed.append(text_of(error.stdout))
+        printed.append(f"stopped at its time limit, {SECONDS_PER_CHECK} s")
+        return step_result(None, started, printed)
+    printed.append(text_of(result.stdout))
+    return step_result(result.returncode, started, printed)
