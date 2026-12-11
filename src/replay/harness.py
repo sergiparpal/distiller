@@ -16,11 +16,12 @@ from replay.tool import evaluate as evaluate_with_tool
 
 # Replays one pilot's pull requests of the manifest, as "How a replay goes"
 # says: for each, the base commit and M, a worktree and an environment for
-# each, the coverage at M, the full run and its rerun at the tested head, and
-# the tool's evaluate. Each pilot's log, <work>/<project>.log, holds one JSON
-# object a line: a start for each run, a step for each step, and a done for
-# each pull request, which a run started again skips. At the end of a run,
-# <work>/summary.txt is written again from every log in the work directory.
+# each, with the check of its interpreter, the coverage at M, the full run and
+# its rerun at the tested head, and the tool's evaluate. Each pilot's log,
+# <work>/<project>.log, holds one JSON object a line: a start for each run, a
+# step for each step, and a done for each pull request, which a run started
+# again skips. At the end of a run, <work>/summary.txt is written again from
+# every log in the work directory.
 
 # The terminal's colour codes, which the log keeps no output of (Rule 9).
 COLOUR_CODES = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
@@ -189,6 +190,7 @@ def _replay_steps(
     folder.mkdir(parents=True, exist_ok=True)
     m_worktree = _add_worktree(shared, m, folder / M_WORKTREE, worktrees)
     _build(shared, line, m_worktree, at_m=True)
+    _check_interpreter(shared, line, m_worktree, folder, at_m=True)
     at_m = suite.record_coverage(
         shared.pilot,
         str(m_worktree),
@@ -199,6 +201,7 @@ def _replay_steps(
     _step(shared.log, line, "coverage at M", at_m)
     head = _add_worktree(shared, line.tested_head, folder / HEAD_WORKTREE, worktrees)
     _build(shared, line, head, at_m=False)
+    _check_interpreter(shared, line, head, folder, at_m=False)
     full, rerun_file = _full_run_and_rerun(shared, line, head, folder)
     inputs = ToolInputs(
         pull_request=_number_of(line),
@@ -267,6 +270,19 @@ def _build(shared: _Replay, line: ManifestLine, worktree: Path, *, at_m: bool) -
     )
     if result.exit_code != 0:
         reason = f"environment at {where} not built"
+        raise _NotReplayedError(reason)
+
+
+def _check_interpreter(
+    shared: _Replay, line: ManifestLine, worktree: Path, folder: Path, *, at_m: bool
+) -> None:
+    # Slice 5 (note 107): an environment whose interpreter the suites' sandbox
+    # hides leaves the pull request not replayed, before any suite runs.
+    where = "M" if at_m else "the head"
+    result = suite.check_interpreter(shared.pilot, str(worktree), str(folder))
+    _step(shared.log, line, f"interpreter at {where}", result)
+    if result.exit_code != 0:
+        reason = f"interpreter at {where} hidden by the sandbox"
         raise _NotReplayedError(reason)
 
 

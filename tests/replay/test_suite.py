@@ -736,3 +736,115 @@ def test_each_run_starts_bwrap_from_an_argument_list_with_a_time_limit(
         assert Path(run.command[0]).name == "bwrap", run
         assert not run.shell, run
         assert is_positive_number(run.timeout), run
+
+
+# Slice 5 (note 107): check_interpreter runs the environment's Python, -c pass,
+# inside the suites' sandbox, so that a Python that the sandbox hides is found
+# before any suite runs. At urllib3's #3758, uv's .venv/bin/python led to uv's
+# own Python under the home. Here the environment's Python becomes a link to
+# one in a folder like uv's, which links to the real one: under the home, which
+# the runs hide, or beside the work directory, under /tmp, which they see empty.
+
+
+def check_interpreter_of(project: Project) -> StepResult:
+    return suite.check_interpreter(
+        pilot_with(), str(project.worktree), str(project.work)
+    )
+
+
+def move_interpreter_under(worktree: Path, folder: Path) -> Path:
+    """Turn the environment's Python into a link to a Python in a folder like
+    uv's own, under folder, which links to the real one, as uv's environments
+    do; return the environment's Python."""
+    python = worktree / ".venv" / "bin" / "python"
+    real = python.resolve()
+    pythons = folder / ".local" / "share" / "uv" / "python" / "cpython-3.12" / "bin"
+    pythons.mkdir(parents=True)
+    uv_python = pythons / "python3.12"
+    uv_python.symlink_to(real)
+    python.unlink()
+    python.symlink_to(uv_python)
+    return python
+
+
+def the_home(project: Project) -> Path:
+    return project.home_file.parent
+
+
+def beside_the_work_directory(project: Project) -> Path:
+    return project.outside_file.parent / "beside"
+
+
+def test_an_interpreter_that_runs_in_the_sandbox_passes_its_check(
+    project: Project,
+) -> None:
+    # Its output holds the command, as Rule 9 has every step's.
+    result = check_interpreter_of(project)
+
+    assert result.exit_code == 0
+    assert "bwrap" in result.output
+
+
+@pytest.mark.parametrize("folder_of", [the_home, beside_the_work_directory])
+def test_an_interpreter_that_the_sandbox_hides_fails_its_check(
+    project: Project, folder_of: Callable[[Project], Path]
+) -> None:
+    # It runs outside the sandbox; inside, its check gives an exit other than
+    # 0, or none.
+    python = move_interpreter_under(project.worktree, folder_of(project))
+    outside = subprocess.run(  # noqa: S603
+        [str(python), "-c", "pass"], capture_output=True, check=False
+    )
+
+    result = check_interpreter_of(project)
+
+    assert outside.returncode == 0
+    assert result.exit_code != 0
+
+
+def test_the_check_starts_bwrap_from_an_argument_list_with_a_time_limit(
+    project: Project, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    # Rules 1, 3 and 5, as for each run of a suite.
+    runs = record_runs(monkeypatch)
+
+    check_interpreter_of(project)
+
+    assert runs, "the check started no process through subprocess.run"
+    for run in runs:
+        assert is_argument_list(run.command), run
+        assert Path(run.command[0]).name == "bwrap", run
+        assert not run.shell, run
+        assert is_positive_number(run.timeout), run
+
+
+def test_a_check_past_its_time_limit_gives_no_exit_code(
+    project: Project, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    def run_out_of_time(
+        *args: Any,  # noqa: ANN401
+        **kwargs: Any,  # noqa: ANN401
+    ) -> subprocess.CompletedProcess[Any]:
+        command = args[0] if args else kwargs["args"]
+        raise subprocess.TimeoutExpired(cmd=command, timeout=kwargs.get("timeout") or 1)
+
+    monkeypatch.setattr(subprocess, "run", run_out_of_time)
+
+    result = check_interpreter_of(project)
+
+    assert result.exit_code is None
+
+
+def test_a_check_with_no_bwrap_raises(
+    project: Project, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    # Rule 5, as for the suites: otherwise every pull request would end as not
+    # replayed, its interpreter hidden.
+    empty = project.work / "empty-bin"
+    empty.mkdir()
+    monkeypatch.setenv("PATH", str(empty))
+
+    with pytest.raises(Exception) as raised:  # noqa: PT011
+        check_interpreter_of(project)
+
+    assert not isinstance(raised.value, NotImplementedError)
