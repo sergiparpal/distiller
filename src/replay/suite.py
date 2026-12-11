@@ -159,3 +159,8 @@ def _failed_of(failed_file: Path) -> tuple[str, ...]:
         return ()
     names = failed_file.read_text(encoding="utf-8").splitlines()
     return tuple(dict.fromkeys(names))
+
+
+def check_interpreter(pilot: Pilot, worktree: str, work: str) -> StepResult:
+    # Slice 5: bin/python -c pass, in the sandbox of Rule 5.
+    raise NotImplementedError
