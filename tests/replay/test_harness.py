@@ -1728,3 +1728,299 @@ def test_no_worktree_is_left_once_a_coverage_at_m_has_failed(
             line for line in listing.splitlines() if line.startswith("worktree ")
         ]
         assert worktrees == [f"worktree {clone}"]
+
+
+# Slice 5's runs rejected for collection errors (D-043, decision 8; note 112).
+# The tool rejects with collection-error a run whose full-run JUnit holds a
+# collection error, and the run counts in no figure; the done entry keeps its
+# record's reason, and the summary counts such runs. Two pull requests add a
+# test module that pytest cannot collect, one that imports a module that the
+# commit lacks and one with a syntax error, so that pytest runs no test and the
+# full run's JUnit holds the collection error alone; a third's head is not in
+# the clone. Beside shop's log, the work directory holds two logs written by
+# hand before the replay: older's, written before Slice 5, whose done entries
+# hold no reason, one of them a rejected run's; and other's, written from Slice
+# 5, with one run rejected for collection-error, one rejected for another
+# reason and one green.
+IMPORT_ERROR = 9015
+SYNTAX_ERROR = 9016
+NOT_IN_THE_CLONE = 9017
+COLLECTION_RUNS = {IMPORT_ERROR: 1020, SYNTAX_ERROR: 1021, NOT_IN_THE_CLONE: 1022}
+IMPORT_ERROR_TESTS = """\
+from shop.missing import nothing
+
+
+def test_nothing():
+    assert nothing is None
+"""
+SYNTAX_ERROR_TESTS = """\
+def test_unfinished(:
+    pass
+"""
+OLDER_LOG: tuple[dict[str, object], ...] = (
+    {"event": "start", "manifest_sha256": "1" * 64, "pilot": "older"},
+    {
+        "event": "done",
+        "pull_request": 1,
+        "replayed": True,
+        "why": None,
+        "verdict": "rejected",
+        "inherited": [],
+    },
+    {
+        "event": "done",
+        "pull_request": 2,
+        "replayed": True,
+        "why": None,
+        "verdict": "caught",
+        "inherited": [],
+    },
+)
+OTHER_LOG: tuple[dict[str, object], ...] = (
+    {"event": "start", "manifest_sha256": "2" * 64, "pilot": "other"},
+    {
+        "event": "done",
+        "pull_request": 3,
+        "replayed": True,
+        "why": None,
+        "verdict": "rejected",
+        "reason": "collection-error",
+        "inherited": [],
+    },
+    {
+        "event": "done",
+        "pull_request": 4,
+        "replayed": True,
+        "why": None,
+        "verdict": "rejected",
+        "reason": "unusable-input",
+        "inherited": [],
+    },
+    {
+        "event": "done",
+        "pull_request": 5,
+        "replayed": True,
+        "why": None,
+        "verdict": "green",
+        "reason": None,
+        "inherited": [],
+    },
+)
+
+
+@dataclass(frozen=True)
+class ReplayedCollection:
+    """What the replay of the collection errors left."""
+
+    work: Path
+    records: Path
+    exit_code: int
+
+
+@pytest.fixture(scope="module")
+def replayed_collection(
+    tmp_path_factory: pytest.TempPathFactory,
+) -> Iterator[ReplayedCollection]:
+    root = tmp_path_factory.mktemp("harness-collection")
+    with pytest.MonkeyPatch.context() as patch:
+        isolate(patch, root)
+        clone = root / "clone"
+        heads = build_collection_clone(clone)
+        rows = [collection_row(number, head) for number, head in heads.items()]
+        manifest = write_manifest(root / "manifest.csv", rows)
+        work = root / "work"
+        work.mkdir()
+        write_log(work, "older", OLDER_LOG)
+        write_log(work, "other", OTHER_LOG)
+        records = root / "records" / "shop.jsonl"
+        records.parent.mkdir()
+        code = harness.replay(
+            PILOT,
+            manifest=str(manifest),
+            clone=str(clone),
+            work=str(work),
+            records=str(records),
+            tool=str(REPOSITORY),
+            only=None,
+        )
+        yield ReplayedCollection(work=work, records=records, exit_code=code)
+
+
+def write_log(work: Path, pilot: str, entries: tuple[dict[str, object], ...]) -> None:
+    """A pilot's log in the work directory, written by hand, one entry a line."""
+    lines = "".join(json.dumps(entry) + "\n" for entry in entries)
+    (work / f"{pilot}.log").write_text(lines, encoding="utf-8")
+
+
+def collection_row(pull_request: int, head: str) -> dict[str, str]:
+    """The manifest row of one of these pull requests, whose job failed."""
+    return {
+        "project": "shop",
+        "pull_request": str(pull_request),
+        "run_id": str(COLLECTION_RUNS[pull_request]),
+        "run_started": RUN_STARTED,
+        "head": head,
+        "job": "failed in a test step",
+        "failed_steps": "",
+    }
+
+
+def collection_head_from(
+    clone: Path, start: str, pull_request: int, files: dict[str, str]
+) -> str:
+    """One of these pull requests' heads, made from start and kept by its run's
+    refs/runs/ ref alone."""
+    run_git(clone, "switch", "--quiet", "--detach", start)
+    head = commit_at(clone, "2026-03-03T10:00:00+00:00", files)
+    run_git(clone, "update-ref", f"refs/runs/{COLLECTION_RUNS[pull_request]}", head)
+    return head
+
+
+def build_collection_clone(clone: Path) -> dict[int, str]:
+    """shop's clone, whose main passes every test, with the heads of the two
+    pull requests that pytest cannot collect and a head that the clone lacks;
+    return them, by number."""
+    clone.mkdir()
+    run_git(clone, "init", "--quiet", "--initial-branch=main")
+    main = commit_at(
+        clone,
+        "2026-03-01T10:00:00+00:00",
+        {
+            "pyproject.toml": PYPROJECT,
+            "uv.lock": BASE_LOCK,
+            "shop/__init__.py": "",
+            "shop/response.py": RESPONSE,
+            "shop/tax.py": TAX,
+            "test/test_response.py": RESPONSE_TESTS,
+            "test/test_tax.py": TAX_TESTS,
+        },
+    )
+    heads = {
+        IMPORT_ERROR: collection_head_from(
+            clone, main, IMPORT_ERROR, {"test/test_nothing.py": IMPORT_ERROR_TESTS}
+        ),
+        SYNTAX_ERROR: collection_head_from(
+            clone, main, SYNTAX_ERROR, {"test/test_unfinished.py": SYNTAX_ERROR_TESTS}
+        ),
+        NOT_IN_THE_CLONE: UNKNOWN_COMMIT,
+    }
+    run_git(clone, "switch", "--quiet", "main")
+    return heads
+
+
+def cases_in(junit: str) -> list[tuple[str, list[str]]]:
+    """Each test case of a JUnit file, as its classname and the message of each
+    error that it holds."""
+    # The file comes from the replay's own pytest run, so xml's parser will do.
+    root = ET.parse(junit).getroot()  # noqa: S314
+    return [
+        (
+            case.get("classname", ""),
+            [child.get("message", "") for child in case if child.tag == "error"],
+        )
+        for case in root.iter("testcase")
+    ]
+
+
+@pytest.mark.parametrize("pull_request", [IMPORT_ERROR, SYNTAX_ERROR])
+def test_each_run_that_pytest_cannot_collect_is_rejected_as_its_given_says(
+    replayed_collection: ReplayedCollection, pull_request: int
+) -> None:
+    # The given of Rejecting no pull request in silence 5: the full run's JUnit
+    # holds the collection error alone, an empty classname and an error whose
+    # message is "collection failure", and the tool rejects the run with
+    # collection-error and the input junit.
+    (tool_step,) = [
+        entry
+        for entry in steps_in(replayed_collection.work, pull_request)
+        if entry["step"] == "tool"
+    ]
+    (record,) = [
+        record
+        for record in records_of(replayed_collection.records)
+        if record["pr"] == pull_request
+    ]
+
+    assert cases_in(tool_step["inputs"]["junit_file"]) == [("", ["collection failure"])]
+    assert record["verdict"] == "rejected"
+    assert record["reason"] == "collection-error"
+    assert record["input"] == "junit"
+
+
+@pytest.mark.parametrize("pull_request", [IMPORT_ERROR, SYNTAX_ERROR])
+def test_a_run_rejected_for_a_collection_error_has_that_reason_in_its_done_entry(
+    replayed_collection: ReplayedCollection, pull_request: int
+) -> None:
+    # The log's done entry: from Slice 5, reason is its record's reason when the
+    # tool rejected the run.
+    done = done_in(replayed_collection.work, pull_request)
+
+    assert done["replayed"] is True
+    assert done["verdict"] == "rejected"
+    assert done["reason"] == "collection-error"
+
+
+def test_a_run_rejected_for_another_reason_has_that_reason_in_its_done_entry(
+    replayed: Replayed,
+) -> None:
+    # The log's done entry: K17's internal error of pytest, rejected with
+    # unusable-input.
+    done = done_of(replayed, 11226)
+
+    assert done["verdict"] == "rejected"
+    assert done["reason"] == "unusable-input"
+
+
+@pytest.mark.parametrize("pull_request", [5375, 9001, 9002])
+def test_a_done_entry_whose_run_the_tool_did_not_reject_has_no_reason(
+    replayed: Replayed, pull_request: int
+) -> None:
+    # The log's done entry: reason is none for a run that the tool did not
+    # reject, here one caught, one whose environment at the head was not built,
+    # and one whose head is not in the clone.
+    done = done_of(replayed, pull_request)
+
+    assert "reason" in done
+    assert done["reason"] is None
+
+
+def test_the_summary_counts_the_runs_rejected_for_collection_errors(
+    replayed_collection: ReplayedCollection,
+) -> None:
+    # Rejecting no pull request in silence 5, in a replay that ends with 0: the
+    # pilot's lines and the lines for all count the runs rejected for
+    # collection-error, after the reasons for not replaying; a pilot with no
+    # such run has no such line, and a run rejected for another reason counts in
+    # none.
+    summary = (replayed_collection.work / "summary.txt").read_text(encoding="utf-8")
+
+    assert replayed_collection.exit_code == 0
+    assert summary.splitlines() == [
+        "older: replayed 2, not replayed 0, red 1, inherited failures 0",
+        "other: replayed 3, not replayed 0, red 0, inherited failures 0",
+        "other: rejected, collection-error: 1",
+        "shop: replayed 2, not replayed 1, red 0, inherited failures 0",
+        "shop: not replayed, head not in the clone: 1",
+        "shop: rejected, collection-error: 2",
+        "both: replayed 7, not replayed 1, red 1, inherited failures 0",
+        "both: not replayed, head not in the clone: 1",
+        "both: rejected, collection-error: 3",
+    ]
+
+
+def test_a_log_written_before_slice_5_counts_its_done_entries_as_ones_with_no_reason(
+    replayed_collection: ReplayedCollection,
+) -> None:
+    # Rejecting no pull request in silence 6: older's done entries hold no
+    # reason, and its rejected run counts as one with none, so in no line of
+    # collection errors, of older's or of all.
+    lines = (
+        (replayed_collection.work / "summary.txt")
+        .read_text(encoding="utf-8")
+        .splitlines()
+    )
+
+    assert [line for line in lines if line.startswith("older: ")] == [
+        "older: replayed 2, not replayed 0, red 1, inherited failures 0"
+    ]
+    assert "both: rejected, collection-error: 3" in lines
