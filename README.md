@@ -2,7 +2,7 @@
 
 Distiller measures what a test selector would have done on a project's pull requests, without ever deciding which tests run. It runs in CI after a pull request's full pytest run. From the per-test coverage recorded at a commit M of the base branch, the pull request's diff and the run's JUnit, it picks the tests that an all-affected, file-level selector would have chosen, judges whether that choice would have caught the run's failures, and appends one record. `distiller report` turns the records into a miss rate, with its bound, and the share of the suite's test time that the selection would have saved.
 
-The repository holds two programs. `distiller` is that tool, Slice 1 of a larger design. `replay` is a harness, Slices 2 to 5, that replays other projects' pull requests on a workstation, each at the head of a run that had already failed in their own CI and in an environment rebuilt from that head's own lock file, so that the miss rate can be measured where pull requests fail before they merge. `docs/SPEC.md` specifies both. Neither has authority over any suite: the full suite runs either way.
+The repository holds two programs. `distiller` is that tool, Slice 1 of a larger design. `replay` is a harness, Slices 2 to 5, that replays other projects' pull requests on a workstation, each at the head of a run that had already ended in their own CI and in an environment rebuilt from that head's own lock file: the pull requests whose run failed, so that the miss rate can be measured where pull requests fail before they merge, and, since Slice 4, a fixed sample of those whose run ended either way, for the savings. `docs/SPEC.md` specifies both. Neither has authority over any suite: the full suite runs either way.
 
 ## Status
 
@@ -42,7 +42,7 @@ Slices 2 and 3 give no savings figure: only the pull requests whose job had fail
 ## What is left
 
 - The fifth bet's replay. File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, stays unbuilt: the share of failed tests left out that are file dependencies is marginal, 0 of 84 (D-036, D-042), and where tests read files that coverage cannot see, the floor decides the figure instead. With no project to run the shadow on its own CI, the fifth bet is a column for all of each project's Python, `coverage_source = "."`, since 19 of the 84 failed through Python code that the coverage at M does not measure (D-041, D-043). Each pull request is evaluated with the package's column too. Left for it, by 2026-12-31: the paired evaluation's script and the replay of the five pilots.
-- The inputs that `TASKS.md` lists under `## Open`: five of them are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
+- The inputs that `TASKS.md` lists under `## Open`: those under To decide are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
 
 ## Running it
 
