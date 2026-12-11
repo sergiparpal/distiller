@@ -16,8 +16,9 @@ from replay.tool import evaluate as evaluate_with_tool
 
 # Replays one pilot's pull requests of the manifest, as "How a replay goes"
 # says: for each, the base commit and M, a worktree and an environment for
-# each, with the check of its interpreter, the coverage at M, the full run and
-# its rerun at the tested head, and the tool's evaluate. Each pilot's log,
+# each, with the check of its interpreter, the coverage at M and the check that
+# it was recorded, the full run and its rerun at the tested head, and the
+# tool's evaluate. Each pilot's log,
 # <work>/<project>.log, holds one JSON object a line: a start for each run, a
 # step for each step, and a done for each pull request, which a run started
 # again skips. At the end of a run, <work>/summary.txt is written again from
@@ -40,6 +41,10 @@ M_COVERAGE = "m.coverage"
 M_JUNIT = "junit-m.xml"
 FULL_RUN_JUNIT = "junit.xml"
 RERUN_JUNIT = "rerun.xml"
+
+# The exit codes of a coverage run at M that recorded the coverage: pytest's
+# when every test passed, and when some failed (Slice 5's Terms).
+RECORDED_EXIT_CODES = (0, 1)
 
 
 @dataclass(frozen=True)
@@ -199,6 +204,7 @@ def _replay_steps(
         str(folder / M_JUNIT),
     )
     _step(shared.log, line, "coverage at M", at_m)
+    _check_coverage_at_m(at_m, folder / M_COVERAGE)
     head = _add_worktree(shared, line.tested_head, folder / HEAD_WORKTREE, worktrees)
     _build(shared, line, head, at_m=False)
     _check_interpreter(shared, line, head, folder, at_m=False)
@@ -283,6 +289,15 @@ def _check_interpreter(
     _step(shared.log, line, f"interpreter at {where}", result)
     if result.exit_code != 0:
         reason = f"interpreter at {where} hidden by the sandbox"
+        raise _NotReplayedError(reason)
+
+
+def _check_coverage_at_m(result: StepResult, coverage_file: Path) -> None:
+    # Slice 5 (note 108): a coverage run at M that ends past its time limit, with
+    # an exit code other than 0 and 1, or with no coverage file, leaves the pull
+    # request not replayed, whatever the cause, before any step of its head.
+    if result.exit_code not in RECORDED_EXIT_CODES or not coverage_file.is_file():
+        reason = "coverage at M not recorded"
         raise _NotReplayedError(reason)
 
 
