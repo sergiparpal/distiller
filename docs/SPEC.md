@@ -1,7 +1,9 @@
 # SPEC: Distiller
-<!-- The Bet is mine: written before the interview, never edited by the agent.
-The agent drafts the rest after interviewing me. The non-goals, the expected
-values of [core] examples and the properties are mine.
+<!-- The Bet is mine: written before the interview. The agent drafts the rest
+after interviewing me. The non-goals, the expected values of [core] examples
+and the properties are mine. The agent writes the Bet, the non-goals and those
+values only when I ask, copying word for word a draft that I approved, and
+changes nothing else of them (D-038).
 Mark [core] the examples whose "then" cannot be undone: what gets stored and
 in what form, a security decision, an action sent outside. When unsure, [core].
 Properties: off. While off, write each invariant as one or two concrete
@@ -83,10 +85,10 @@ The whole product is described in `docs/C6-destilador-revisada.md` (in Spanish);
 - If no leg can be cut: not applicable.
 - Deployment: Slice 1 runs on one pilot repository, named in the previous bet, on GitHub Actions. The pull request's full pytest run writes its JUnit in a single pytest invocation, without `--junit-prefix`. The tool's step runs after it whatever the tests' outcome (`if: always()`) and never fails the pull request's CI (`continue-on-error: true`): a rejection shows in the step's log and in the report, never as a failed check. The checkout has the whole history (`fetch-depth: 0`). H is the commit the full run tested, the checkout's HEAD: on the `pull_request` event, the merge commit in `github.sha`, not the pull request's head. Each CI job writes its own record file and the report reads them all, so no two jobs append to the same file. The coverage at M is recorded on the base branch by a separate job, at least once a day, with `--cov-context=test` and `COVERAGE_CORE=ctrace` and with no static context, and each run is given the newest recorded M that is the merge-base or one of its ancestors. A static context such as `[run] context = ci` would be joined to every test's, as in `ci|<node id>|run`, and the node id read from it, `ci|<node id>`, matches no JUnit pair, so every test would count as unmeasured and be selected. In the first week on the pilot, the records are checked by hand against the CI's list of pull request runs. The checkout is a full clone, not a partial one: in a partial clone, git can fetch missing objects from the remote, and Slice 1 opens no network connection. The base branch is given as `origin/<branch>`, since a pull request's checkout has it only as a remote-tracking branch. Slice 1 is not packaged: the step runs `python -P -m distiller` from a checkout of this repository at a fixed commit, with `PYTHONPATH` set to that checkout's `src` directory and the same version of `coverage` installed as in the job that records M. `-P` keeps the pilot's working directory out of `sys.path`, so that no file in the pilot can stand in for the tool's modules or its dependencies. On the pilot, the step is given a floor configuration whose only pattern is `results*/**`, decided before its first record (D-005): the pilot's tests check its records under `results*/`, files that coverage cannot see.
 - Stack, for Slice 2: a second package, `replay`, in this repository's `src/`, run by the user from a terminal with Python 3.12+; it runs `git`, `uv`, poetry, `bwrap` and the tool as local programs (D-011).
-- Allowed dependencies, for Slice 2: in `replay`, the standard library only; as programs on the `PATH`, `git`, `uv`, poetry, through `uv tool run`, and `bwrap`, and `gh` only to find the manifest's two missing numbers, once. The harness adds coverage 7.16.2 and pytest-cov to M's environment for the coverage run alone, and pytest-timeout to poetry's environments. Nothing that `distiller` depends on changes.
+- Allowed dependencies, for Slice 2: in `replay`, the standard library only; as programs on the `PATH`, `git`, `uv`, poetry, through `uv tool run`, and `bwrap`, and `gh` only to find the manifest's two missing numbers, once. The harness adds coverage 7.16.2 and pytest-cov to M's environment for the coverage run alone, and pytest-timeout to poetry's environments. For `replay`'s own tests, the development tools gain pytest-cov and pytest-timeout, since the small projects whose suites those tests run take pytest and its plugins from this repository's environment (decided on 2026-11-18). Nothing that `distiller` depends on changes.
 - Performance, for Slice 2: in the samples of 2026-11-17, a whole run of urllib3's suite took 50 to 118 s with no xdist, which its heads before 2026-10-15 lack, and poetry's 31 to 56 s with its own `-n logical`. With the environments, the run at M under test contexts and the rerun, some 3 to 6 minutes a pull request and some 5 to 9 hours for the 90, an estimate.
 - Agent safety, for Slice 2: the harness runs code that strangers wrote, at their pull requests' commits. Each suite run goes inside bubblewrap, with no network but the loopback, the home hidden but the work directory, and a `HOME` there (D-011); fetching and installing reach GitHub and PyPI, before the runs. No model reads the harness's inputs or makes its decisions.
-- Deployment, for Slice 2: the user runs the harness on the user's machine, where the pilots' clones are, `~/code/distiller-pilots/urllib3` and `~/code/distiller-pilots/poetry`, each head of the window kept by a ref `refs/window/<run id>`; the agent's sandbox reaches neither them nor GitHub (D-011). The tool runs as in Slice 1, `python -P -m distiller evaluate`, from a checkout of this repository at a fixed commit, with coverage 7.16.2, which `requirements.txt` pins, and the coverage at M is recorded with that same version.
+- Deployment, for Slice 2: the user runs the harness, or asks the agent to run it, on the user's machine, where the pilots' clones are, `~/code/distiller-pilots/urllib3` and `~/code/distiller-pilots/poetry`, each head of the window kept by a ref `refs/window/<run id>`; the agent's Bash sandbox, which reached neither them nor GitHub (D-011), is off since 2026-11-18 (D-013). The tool runs as in Slice 1, `python -P -m distiller evaluate`, from a checkout of this repository at a fixed commit, with coverage 7.16.2, which `requirements.txt` pins, and the coverage at M is recorded with that same version.
 - Allowed dependencies, for Slice 3: Slice 2's, and uv 0.13.8, which the nine pilots' configurations run through `uv tool run --from uv==0.13.8`.
 - Performance, for Slice 3: some 7 hours of steps for the nine, at the pace of their checks of 2026-11-22, an estimate (D-031). The replay of 2026-11-26 and 2026-11-27 took 15 h 17 min, 7 h 43 min of it pydantic's, whose coverage at M took 159 s of K18's 283 (`notes/2026-11-27-slice-3-replay.md`).
 - Deployment, for Slice 3: as Slice 2's, on the user's machine, with the nine pilots' clones in `~/code/distiller-pilots/<project>`, the tool's checkout of the window, and one work directory for the nine.
@@ -625,8 +627,9 @@ The report reads its record files in the order given, all of them before it writ
 10. **Percentages.** Each one is computed with `Decimal` from the integers it divides, never through a float, and rounded with `quantize(Decimal("0.1"), ROUND_HALF_UP)`, as Rule 5 rounds JUnit times; then a trailing `.0` is dropped. The bound, a float from `clopper_pearson_upper`, is turned into `Decimal` exactly, multiplied by 100 and rounded the same way. A float formatted with `f"{x:.1f}"` takes a tie to the even digit, so 6.25 would give `6.2` (checked with Python 3.12.3, 2026-10-30).
 
 ### Imports
-`lint-imports`, from import-linter, checks these once the harness is in place:
+`lint-imports`, from import-linter, checks these:
 - only `coverage_at_m` imports `coverage`, only `junit` imports `defusedxml`, and only `git` imports `subprocess`;
+- no module of `distiller` imports the standard library's network modules that `pyproject.toml` names, since Slice 1 opens no network connection (Constraints);
 - `messages` imports no other module of the package;
 - only `__main__` imports `cli`, and only `cli` imports `evaluate` and `report`.
 
@@ -820,7 +823,7 @@ The summary, `<work>/summary.txt`, is written again at the end of each run, from
 9. **Logs.** Every step's output is kept, with its colour codes taken out. A step gives it in its `StepResult`: each command that it ran and what that printed, stdout and stderr together, which `harness` writes to the log; for `build`, the plugins' install command among them, which names each (decided on 2026-11-18).
 
 #### Imports
-`lint-imports` checks these once the package is in place:
+`lint-imports` checks these:
 - `distiller` imports nothing of `replay`, and `replay` nothing of `distiller`;
 - only `checkout`, `environment`, `suite` and `tool` import `subprocess`;
 - `steps` imports no other module of `replay`;

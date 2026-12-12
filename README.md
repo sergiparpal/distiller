@@ -6,8 +6,6 @@ The repository holds two programs. `distiller` is that tool, Slice 1 of a larger
 
 ## Status
 
-Nothing is being developed now.
-
 The Bet behind Slice 1 was killed on 2026-11-14, at the end of its appetite (D-007). Its hypothesis was that, on sergiparpal/adaptive-policy-compilation, an all-affected, file-level selector would cut at least 25% of the full suite's test time across its pull requests. It cut 16.8%. The code stays here as what that Bet left.
 
 The Bet behind Slice 2 passed on 2026-12-07 (D-020), and the one behind Slice 3 on 2026-12-08 (D-033), each two days before the end of its appetite. The one behind Slice 4 passed on 2026-12-08 too (D-039), nine days before the end of its appetite. `docs/SPEC.md` holds them.
@@ -27,7 +25,7 @@ Offline afterwards, by the harness, on projects whose pull requests do fail befo
 
 - Slice 2, on urllib3 and poetry, 88 of a window's 90 pull requests, replayed on 2026-11-19: 3 missed out of 52 with a red run, a one-sided 95% Clopper-Pearson upper bound of 14.2%. All three misses come from urllib3's flaky HTTP/2 probe test, which the user classified so and left in the records (D-017). See `notes/2026-11-19-window-replay.md`.
 - Slice 3, on nine projects, replayed by 2026-11-27: 10 missed out of 306 with a red run, a bound of 5.5%. The harness could not build the environment of 28 of the 506 pull requests. See `notes/2026-11-27-slice-3-replay.md`.
-- Slice 4, on four projects, replayed by 2026-12-05: the savings over a fixed sample of 100 of each project's pull requests with a finished run, drawn by a script committed with its seed before any replay, and the miss rate over every row of their red-run manifests, 381, replayed apart. Each project's savings were at least 46.7%; the miss rate was 10 missed out of 120 with a red run, a bound of 13.7%; and 47 of the 781 pull requests had no environment built. See `notes/2026-12-05-slice-4-replay.md`.
+- Slice 4, on four projects, replayed by 2026-12-05: the savings over a fixed sample of 100 of each project's pull requests with a finished run, drawn by a script committed with its seed before any replay, and the miss rate over every row of their red-run manifests, 381, replayed apart. Each project's savings were at least 46.7%; the miss rate was 10 missed out of 120 with a red run, a bound of 13.7%; and 47 of the 781 pull requests could not be replayed, 45 whose environments could not be built and 2 whose heads GitHub would not give. See `notes/2026-12-05-slice-4-replay.md`.
 
 Slices 2 and 3 give no savings figure: only the pull requests whose job had failed were replayed, and their suite times are not what a project's ordinary run costs (Non-goals).
 
