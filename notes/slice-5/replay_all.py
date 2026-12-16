@@ -11,6 +11,12 @@ built`, none of which could be replayed again, since no run is chosen once a
 record exists (Slice 5's non-goals). The harness and what it does with a pull
 request stay as they are.
 
+It also waits, before each, while other programs use more than CORES_FOR_OTHERS
+of the machine's cores: the savings are measured in the tests' times, and a
+test has 120 s. On 2026-12-16, with twelve other suites running at the same
+time, clangen's test_bulk_skip, which takes most of its suite's time, went over
+that limit in the coverage at M of #4460 and #4481, the first two replayed.
+
 Started again after a stop, it goes on where it was. A pull request that its
 replay's log shows done is left out, and one whose folder is there with no done
 entry was interrupted: its folder goes to the work directory's `discarded/`, its
@@ -18,8 +24,9 @@ worktrees are pruned from the clone, and it is replayed from its start (note
 121). When the harness ends with another exit code than 0, its replay stops
 there and the next one starts.
 
-It prints when each pull request ended and how long it took, and none of its
-results, which stay in the logs, the summaries and the record files. Run from
+It prints when each pull request ended, how long it took and how many cores
+other programs used meanwhile, and none of its results, which stay in the logs,
+the summaries and the record files. Run from
 the root of a copy of this repository that nobody changes meanwhile:
 
     PYTHONPATH=src /usr/bin/python3.12 notes/slice-5/replay_all.py
@@ -32,6 +39,8 @@ import csv
 import fcntl
 import json
 import os
+import resource
+import signal
 import subprocess
 import sys
 import time
@@ -78,6 +87,13 @@ NETWORK_CHECK = (
 )
 NETWORK_CHECK_LIMIT = 60
 SECONDS_BETWEEN_CHECKS = 30
+# A quarter of the machine's 16 cores.
+CORES_FOR_OTHERS = 4
+SECONDS_OF_A_QUICK_LOOK = 5
+SECONDS_OF_A_LONG_LOOK = 60
+# `nohup` and the shell's `&` leave these ignored, and every suite would start
+# with them ignored too, as no CI run does, nor K20's, replayed in the foreground.
+SIGNALS_RESTORED = (signal.SIGHUP, signal.SIGINT, signal.SIGQUIT)
 # The builds run the code of strangers' commits outside the suites' sandbox, so
 # the harness gets these variables alone, and no token that the shell holds.
 VARIABLES_KEPT = ("HOME", "PATH", "LANG", "PYTHONPATH")
@@ -180,6 +196,40 @@ def wait_for_network() -> None:
     say("the network is back")
 
 
+def seconds_used_by_all() -> float:
+    """The CPU time of every program since the machine started, but for those
+    of Windows, which WSL does not see."""
+    with Path("/proc/stat").open(encoding="utf-8") as file:
+        counts = [int(count) for count in file.readline().split()[1:8]]
+    user, nice, system, _idle, _waiting, interrupts, soft_interrupts = counts
+    used = user + nice + system + interrupts + soft_interrupts
+    return used / os.sysconf("SC_CLK_TCK")
+
+
+def seconds_used_by_harnesses() -> float:
+    """The CPU time of the harnesses that have ended, and of what they ran."""
+    used = resource.getrusage(resource.RUSAGE_CHILDREN)
+    return used.ru_utime + used.ru_stime
+
+
+def cores_in_use(seconds: float) -> float:
+    before = seconds_used_by_all()
+    time.sleep(seconds)
+    return (seconds_used_by_all() - before) / seconds
+
+
+def wait_for_quiet() -> None:
+    """Waits while other programs use too many cores. Nothing of the replay
+    runs meanwhile, so every core in use is theirs."""
+    in_use = cores_in_use(SECONDS_OF_A_QUICK_LOOK)
+    if in_use <= CORES_FOR_OTHERS:
+        return
+    say(f"other programs use {in_use:.1f} cores: waiting for them")
+    while in_use > CORES_FOR_OTHERS:
+        in_use = cores_in_use(SECONDS_OF_A_LONG_LOOK)
+    say(f"other programs use {in_use:.1f} cores: going on")
+
+
 def replay_one(replay: Replay, places: Places, number: int) -> int:
     """The harness's exit code for that pull request alone. Its summary is not
     printed: the work directory keeps it."""
@@ -227,10 +277,18 @@ def run_replay(replay: Replay, places: Places) -> bool:
     say(f"=== {name}: started, {len(pending)} of {len(numbers)} to replay")
     for number in pending:
         set_aside_interrupted(replay, places.clones / replay.project, number)
+        wait_for_quiet()
         wait_for_network()
         started = time.monotonic()
+        used_before = seconds_used_by_all() - seconds_used_by_harnesses()
         exit_code = replay_one(replay, places, number)
-        say(f"{name} #{number}: exit {exit_code}, {time.monotonic() - started:.0f} s")
+        seconds = time.monotonic() - started
+        used_after = seconds_used_by_all() - seconds_used_by_harnesses()
+        others = (used_after - used_before) / seconds
+        say(
+            f"{name} #{number}: exit {exit_code}, {seconds:.0f} s, "
+            f"other programs used {others:.1f} cores"
+        )
         if exit_code != 0:
             say(f"=== {name}: STOPPED at #{number}")
             return False
@@ -246,6 +304,8 @@ def main() -> int:
     parser.add_argument("--replays", type=Path, required=True)
     arguments = parser.parse_args()
     folder = arguments.replays.resolve()
+    for restored in SIGNALS_RESTORED:
+        signal.signal(restored, signal.SIG_DFL)
     with (folder / "slice-5-replay.lock").open("w") as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
