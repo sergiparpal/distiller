@@ -9,6 +9,7 @@ What someone still has to do or decide.
 
 ### To fix
 Defects found and not yet fixed.
+- **Note 132.** The harness: a test that goes over its 120 s under coverage can block its suite for two hours. pytest-timeout's exception can come while coverage.py holds its data lock, which nothing releases afterwards; the suite then waits for that lock, with no test's limit on, since pytest-timeout takes its alarm off once a test has failed, until the harness's own limit, `SECONDS_PER_RUN`, 7,200 s, and the pull request's coverage at M is lost. Seen on 2026-12-16 in Slice 5's replay, in the coverage at M of clangen's #4481, with twelve other suites running on the machine: `test_bulk_skip` failed, and the main thread then waited on a semaphore with no alarm set; its stack was not read, so that the lock is coverage.py's is inferred. Out of the replay, such an exception left that lock taken in 69 of 300 tries (coverage 7.16.2, Python 3.12.3). The harness does not change while Slice 5's records are written (its non-goals); `notes/slice-5/replay_all.py` waits for a quiet machine before each pull request, so that fewer tests reach their limit.
 
 ### To decide
 Inputs that real tools or users can give and whose handling the SPEC does not settle.
