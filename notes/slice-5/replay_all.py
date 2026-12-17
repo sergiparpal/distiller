@@ -1,21 +1,24 @@
 # ruff: noqa: INP001
-"""Runs Slice 5's ten replays, the five samples and then the five CSVs, one
-pull request at a time (Slice 5's task 6).
+"""Runs Slice 5's ten replays, the five samples and the five CSVs, one pull
+request at a time (Slice 5's task 6).
 
-It starts the harness once for each pull request, with `--only`, in its
-manifest's order, so that it can wait for the network before each. With no
-network, the first command of the five pilots' builds fails in seconds once
-uv's cached answer from PyPI is some minutes old, and a harness that went on
-alone would write one pull request after another as `environment at M not
-built`, none of which could be replayed again, since no run is chosen once a
-record exists (Slice 5's non-goals). The harness and what it does with a pull
-request stay as they are.
+It starts the harness once for each pull request, with `--only`, so that it can
+wait for the network before each. With no network, the first command of the five
+pilots' builds fails in seconds once uv's cached answer from PyPI is some
+minutes old, and a harness that went on alone would write one pull request after
+another as `environment at M not built`, none of which could be replayed again,
+since no run is chosen once a record exists (Slice 5's non-goals). The harness
+and what it does with a pull request stay as they are.
 
-It also waits, before each, while other programs use more than CORES_FOR_OTHERS
-of the machine's cores: the savings are measured in the tests' times, and a
-test has 120 s. On 2026-12-16, with twelve other suites running at the same
-time, clangen's test_bulk_skip, which takes most of its suite's time, went over
-that limit in the coverage at M of #4460 and #4481, the first two replayed.
+Before each, it looks at how many of the machine's cores other programs use,
+since the savings are measured in the tests' times and a test has 120 s. On
+2026-12-16, with twelve other suites running at the same time, clangen's
+test_bulk_skip, which takes most of its suite's time, went over that limit in
+the coverage at M of #4460 and #4481, the first two replayed. So, while other
+programs use more than CORES_FOR_OTHERS, only the pull requests that lose their
+coverage at M anyway are replayed (FIRST_WITH_NO_COVERAGE_AT_M), which are not
+replayed whatever the machine does; the others wait for a quiet machine, and
+then go first, in their manifests' order, the samples before the CSVs.
 
 Started again after a stop, it goes on where it was. A pull request that its
 replay's log shows done is left out, and one whose folder is there with no done
@@ -24,10 +27,10 @@ worktrees are pruned from the clone, and it is replayed from its start (note
 121). When the harness ends with another exit code than 0, its replay stops
 there and the next one starts.
 
-It prints when each pull request ended, how long it took and how many cores
-other programs used meanwhile, and none of its results, which stay in the logs,
-the summaries and the record files. Run from
-the root of a copy of this repository that nobody changes meanwhile:
+It prints when each pull request ended, how long it took and how many cores the
+whole machine used meanwhile, the suite's own included, and none of its results,
+which stay in the logs, the summaries and the record files. Run from the root of
+a copy of this repository that nobody changes meanwhile:
 
     PYTHONPATH=src /usr/bin/python3.12 notes/slice-5/replay_all.py
     --clones <folder with each pilot's clone, named after it>
@@ -39,7 +42,6 @@ import csv
 import fcntl
 import json
 import os
-import resource
 import signal
 import subprocess
 import sys
@@ -71,6 +73,12 @@ CSVS = (
     "EvoScientist",
     "academic-commercialization-agent",
 )
+# From this pull request on, the pilot's Ms hold a test, of its commit d8daa31 of
+# 2026-09-10, that replaces `sqlite3.connect`, which coverage.py uses too:
+# `test_receipt_storage_faults_fail_before_admission[connect]`. Every later test
+# errs, and the coverage at M is lost, after up to two hours. Found at #133 and
+# #134, and then with git at the M of each row of both of the pilot's manifests.
+FIRST_WITH_NO_COVERAGE_AT_M = {"academic-commercialization-agent": 133}
 # The first command of the five pilots' builds, with a harmless uv command and
 # `--refresh-package`, which makes uv ask PyPI again. Without it, the command
 # succeeds with no network when uv asked the same some minutes before.
@@ -109,6 +117,14 @@ class Replay:
 
 
 @dataclass(frozen=True)
+class Turn:
+    """One pull request to replay."""
+
+    replay: Replay
+    number: int
+
+
+@dataclass(frozen=True)
 class Places:
     """What every replay takes besides its own manifest and work directory."""
 
@@ -121,6 +137,10 @@ def say(message: str) -> None:
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     sys.stdout.write(f"{now} {message}\n")
     sys.stdout.flush()
+
+
+def name_of(replay: Replay) -> str:
+    return f"{replay.work.name} {replay.project}"
 
 
 def replays_into(folder: Path) -> list[Replay]:
@@ -147,8 +167,9 @@ def pull_requests_in(manifest: str) -> list[int]:
         return [int(row["pull_request"]) for row in csv.DictReader(file)]
 
 
-def done_in(log_file: Path) -> set[int]:
-    """The pull requests that the log shows done, replayed or not."""
+def done_in(replay: Replay) -> set[int]:
+    """The pull requests that its log shows done, replayed or not."""
+    log_file = replay.work / f"{replay.project}.log"
     if not log_file.is_file():
         return set()
     done: set[int] = set()
@@ -160,9 +181,18 @@ def done_in(log_file: Path) -> set[int]:
     return done
 
 
-def set_aside_interrupted(replay: Replay, clone: Path, number: int) -> None:
+def pending_of(replay: Replay) -> list[Turn]:
+    numbers = pull_requests_in(replay.manifest)
+    done = done_in(replay)
+    pending = [Turn(replay, number) for number in numbers if number not in done]
+    say(f"=== {name_of(replay)}: {len(pending)} of {len(numbers)} to replay")
+    return pending
+
+
+def set_aside_interrupted(turn: Turn, clone: Path) -> None:
     """Moves the folder of a pull request that was interrupted, if there is
     one, out of the way of its new replay, and prunes its worktrees."""
+    replay, number = turn.replay, turn.number
     folder = replay.work / replay.project / str(number)
     if not folder.exists():
         return
@@ -206,33 +236,50 @@ def seconds_used_by_all() -> float:
     return used / os.sysconf("SC_CLK_TCK")
 
 
-def seconds_used_by_harnesses() -> float:
-    """The CPU time of the harnesses that have ended, and of what they ran."""
-    used = resource.getrusage(resource.RUSAGE_CHILDREN)
-    return used.ru_utime + used.ru_stime
-
-
 def cores_in_use(seconds: float) -> float:
     before = seconds_used_by_all()
     time.sleep(seconds)
     return (seconds_used_by_all() - before) / seconds
 
 
-def wait_for_quiet() -> None:
-    """Waits while other programs use too many cores. Nothing of the replay
-    runs meanwhile, so every core in use is theirs."""
-    in_use = cores_in_use(SECONDS_OF_A_QUICK_LOOK)
-    if in_use <= CORES_FOR_OTHERS:
-        return
-    say(f"other programs use {in_use:.1f} cores: waiting for them")
-    while in_use > CORES_FOR_OTHERS:
-        in_use = cores_in_use(SECONDS_OF_A_LONG_LOOK)
-    say(f"other programs use {in_use:.1f} cores: going on")
+def machine_is_quiet() -> bool:
+    """Whether other programs leave enough cores. Nothing of the replay runs
+    meanwhile, so every core in use is theirs. A quick look is enough to say
+    yes, and a long one confirms a no."""
+    return (
+        cores_in_use(SECONDS_OF_A_QUICK_LOOK) <= CORES_FOR_OTHERS
+        or cores_in_use(SECONDS_OF_A_LONG_LOOK) <= CORES_FOR_OTHERS
+    )
 
 
-def replay_one(replay: Replay, places: Places, number: int) -> int:
+def loses_its_coverage(turn: Turn) -> bool:
+    first = FIRST_WITH_NO_COVERAGE_AT_M.get(turn.replay.project)
+    return first is not None and turn.number >= first
+
+
+def next_turn(pending: list[Turn]) -> Turn:
+    """The pull request to replay now: the first that needs a quiet machine if
+    it is quiet, and otherwise the first that does not. When only the former are
+    left, it waits for a quiet machine."""
+    need_quiet = [turn for turn in pending if not loses_its_coverage(turn)]
+    need_nothing = [turn for turn in pending if loses_its_coverage(turn)]
+    if not need_quiet:
+        return need_nothing[0]
+    if machine_is_quiet():
+        return need_quiet[0]
+    if need_nothing:
+        return need_nothing[0]
+    say("other programs use too many cores: waiting for them")
+    while not machine_is_quiet():
+        continue
+    say("the machine is quiet: going on")
+    return need_quiet[0]
+
+
+def run_harness(turn: Turn, places: Places) -> int:
     """The harness's exit code for that pull request alone. Its summary is not
     printed: the work directory keeps it."""
+    replay = turn.replay
     records = replay.work / "records" / f"{replay.project}.jsonl"
     command = [
         sys.executable,
@@ -252,7 +299,7 @@ def replay_one(replay: Replay, places: Places, number: int) -> int:
         "--tool",
         str(places.tool),
         "--only",
-        str(number),
+        str(turn.number),
     ]
     variables = {name: os.environ[name] for name in VARIABLES_KEPT}
     ran = subprocess.run(  # noqa: S603
@@ -265,36 +312,37 @@ def replay_one(replay: Replay, places: Places, number: int) -> int:
     return ran.returncode
 
 
-def run_replay(replay: Replay, places: Places) -> bool:
-    """Replays each pull request of the manifest that the log does not show
-    done; returns whether the log shows them all done at the end."""
-    name = f"{replay.work.name} {replay.project}"
-    log_file = replay.work / f"{replay.project}.log"
-    (replay.work / "records").mkdir(parents=True, exist_ok=True)
-    numbers = pull_requests_in(replay.manifest)
-    done = done_in(log_file)
-    pending = [number for number in numbers if number not in done]
-    say(f"=== {name}: started, {len(pending)} of {len(numbers)} to replay")
-    for number in pending:
-        set_aside_interrupted(replay, places.clones / replay.project, number)
-        wait_for_quiet()
-        wait_for_network()
-        started = time.monotonic()
-        used_before = seconds_used_by_all() - seconds_used_by_harnesses()
-        exit_code = replay_one(replay, places, number)
-        seconds = time.monotonic() - started
-        used_after = seconds_used_by_all() - seconds_used_by_harnesses()
-        others = (used_after - used_before) / seconds
-        say(
-            f"{name} #{number}: exit {exit_code}, {seconds:.0f} s, "
-            f"other programs used {others:.1f} cores"
-        )
-        if exit_code != 0:
-            say(f"=== {name}: STOPPED at #{number}")
-            return False
-    all_done = set(numbers) <= done_in(log_file)
-    say(f"=== {name}: ended, " + ("all done" if all_done else "NOT all done"))
-    return all_done
+def replay_one(turn: Turn, places: Places) -> bool:
+    """Replays that pull request; returns whether the harness exited with 0."""
+    set_aside_interrupted(turn, places.clones / turn.replay.project)
+    wait_for_network()
+    started, used = time.monotonic(), seconds_used_by_all()
+    exit_code = run_harness(turn, places)
+    seconds = time.monotonic() - started
+    cores = (seconds_used_by_all() - used) / seconds
+    say(
+        f"{name_of(turn.replay)} #{turn.number}: exit {exit_code}, "
+        f"{seconds:.0f} s, the machine used {cores:.1f} cores"
+    )
+    return exit_code == 0
+
+
+def run_replays(replays: list[Replay], places: Places) -> bool:
+    """Replays each pull request that the logs do not show done; returns whether
+    they show them all done at the end."""
+    for replay in replays:
+        (replay.work / "records").mkdir(parents=True, exist_ok=True)
+    pending = [turn for replay in replays for turn in pending_of(replay)]
+    while pending:
+        turn = next_turn(pending)
+        if replay_one(turn, places):
+            pending.remove(turn)
+        else:
+            say(f"=== {name_of(turn.replay)}: STOPPED at #{turn.number}")
+            pending = [other for other in pending if other.replay != turn.replay]
+    say("=== at the end:")
+    left = [turn for replay in replays for turn in pending_of(replay)]
+    return not left
 
 
 def main() -> int:
@@ -314,9 +362,9 @@ def main() -> int:
         places = Places(
             arguments.clones.resolve(), arguments.tool.resolve(), lock.fileno()
         )
-        ended = [run_replay(replay, places) for replay in replays_into(folder)]
-    say(f"=== {sum(ended)} of {len(ended)} replays with every pull request done")
-    return 0 if all(ended) else 1
+        all_done = run_replays(replays_into(folder), places)
+    say("=== every pull request is done" if all_done else "=== some are NOT done")
+    return 0 if all_done else 1
 
 
 if __name__ == "__main__":
