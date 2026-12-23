@@ -10,7 +10,7 @@ The Bet behind Slice 1 was killed on 2026-11-14, at the end of its appetite (D-0
 
 The Bet behind Slice 2 passed on 2026-12-07 (D-020), and the one behind Slice 3 on 2026-12-08 (D-033), each two days before the end of its appetite. The one behind Slice 4 passed on 2026-12-08 too (D-039), nine days before the end of its appetite. `docs/SPEC.md` holds them.
 
-The fifth bet, behind Slice 5, was written on 2026-12-10 and waits for its outcome on 2026-12-31 (D-038, D-043). Its hypothesis is that, on five new projects, a selector whose coverage at M measures all of each project's Python, recorded with `--cov=.`, would cut at least 25% of each project's test time, with the bound of its miss rate below 15%. Slice 5's changes to the harness are done; its five pilots are not yet replayed.
+The fifth bet, behind Slice 5, was written on 2026-12-10 and waits for its outcome on 2026-12-31 (D-038, D-043). Its hypothesis is that, on five new projects, a selector whose coverage at M measures all of each project's Python, recorded with `--cov=.`, would cut at least 25% of each project's test time, with the bound of its miss rate below 15%. Slice 5's changes to the harness are done, and its five pilots were replayed by 2026-12-23 (`notes/2026-12-23-slice-5-replay.md`).
 
 ## What was measured
 
@@ -39,7 +39,7 @@ Slices 2 and 3 give no savings figure: only the pull requests whose job had fail
 
 ## What is left
 
-- The fifth bet's replay. File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, stays unbuilt: the share of failed tests left out that are file dependencies is marginal, 0 of 84 (D-036, D-042), and where tests read files that coverage cannot see, the floor decides the figure instead. With no project to run the shadow on its own CI, the fifth bet is a column for all of each project's Python, `coverage_source = "."`, since 19 of the 84 failed through Python code that the coverage at M does not measure (D-041, D-043). Each pull request is evaluated with the package's column too. Left for it, by 2026-12-31: the replay of the five pilots and its paired evaluation.
+- The fifth bet's outcome, which the user writes on 2026-12-31. Its replay and its paired evaluation are done (`notes/2026-12-23-slice-5-replay.md`): each project's savings were at least 44.8%, and 105 of the 800 pull requests could not be replayed, 13.1%, below the 20% of its Kill signal; but 36 of the 102 pull requests with a red run were missed, 34 of them clangen's and genai-prices', a bound of 43.8%, so, as the records stand, its Kill signal's clause on the bound fires. File tracing, which records the files each test reads and which the SPEC leaves out of Slice 1, stays unbuilt: the share of failed tests left out that are file dependencies is marginal, 0 of 84 (D-036, D-042), and where tests read files that coverage cannot see, the floor decides the figure instead.
 - The inputs that `TASKS.md` lists under `## Open`: those under To decide are handling that the SPEC does not settle, found by the replays and left for whoever decides them.
 
 ## Running it
