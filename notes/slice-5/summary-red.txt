@@ -1,0 +1,16 @@
+EvoScientist: replayed 53, not replayed 0, red 26, inherited failures 0
+EvoScientist: rejected, collection-error: 2
+academic-commercialization-agent: replayed 2, not replayed 49, red 0, inherited failures 0
+academic-commercialization-agent: not replayed, coverage at M not recorded: 49
+clangen: replayed 118, not replayed 0, red 40, inherited failures 17
+clangen: rejected, collection-error: 14
+genai-prices: replayed 26, not replayed 22, red 23, inherited failures 3
+genai-prices: not replayed, coverage at M not recorded: 22
+kitaru: replayed 18, not replayed 12, red 13, inherited failures 0
+kitaru: not replayed, environment at M not built: 11
+kitaru: not replayed, environment at the head not built: 1
+both: replayed 217, not replayed 83, red 102, inherited failures 20
+both: not replayed, coverage at M not recorded: 71
+both: not replayed, environment at M not built: 11
+both: not replayed, environment at the head not built: 1
+both: rejected, collection-error: 16

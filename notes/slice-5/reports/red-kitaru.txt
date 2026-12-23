@@ -1,0 +1,20 @@
+Miss rate: 2 missed PRs out of 13 PRs with a red run (13 red runs), with a one-sided 95% Clopper-Pearson upper bound of 41%.
+Test time: savings of 22.6% of the full suite's time; this is an upper bound, because fixed per-run costs such as start-up and collection are not in the JUnit times.
+These figures belong to the all-affected selector, which picks every test that any rule picks over these rows; a selector that picks only some of them, such as a set cover over the same rows, misses at least as often.
+Evaluated PRs: floor rate of 66.7%: 12 PRs out of 18; no-column rate of 33.3%: 6 PRs out of 18.
+Tests: 1.7% of tests treated as unmeasured; 0.1% of the tests with a row were not in their run.
+Reruns: the failures of 0 red runs were not confirmed by a rerun; 0 failures were discarded as not reproduced: order-dependent failures can hide in that count.
+Failed tests left out of a selection, by run, whether or not the run was caught:
+  run "head":"76048306ef6446f4cf0c67b0f79b2d519ea607a8","junit_sha256":"f45138a898e3439bfb6e8dc2c928b759d96d2062dd6796248a548b563c71511d" of PR 1217
+    paths with no column [".agents/skills/kitaru-adapter-development/SKILL.md",".claude/skills/kitaru-adapter-development/SKILL.md","biome.json","package.json","packages/mastra-compat/package.json","packages/mastra-compat/test/installed-version.test.ts","packages/mastra-compat/test/mastra-1.71.test.ts","packages/mastra-compat/test/setup.ts","packages/mastra-compat/tsconfig.json","packages/mastra-compat/vitest.config.ts","packages/mastra/test/compatibility/mastra-1.71.test.ts","pnpm-lock.yaml","scripts/smoke-typescript-packages.mjs"]
+    import-only paths []
+    {"pair":["tests.scripts.test_benchmark_typescript_ci","test_trial_retains_canonical_suites_and_postgres_coverage_environment[coverage-once]"],"node_id":"tests/scripts/test_benchmark_typescript_ci.py::test_trial_retains_canonical_suites_and_postgres_coverage_environment[coverage-once]","row":["tests/conftest.py","tests/scripts/test_benchmark_typescript_ci.py"]}: its row has none of the diff's paths, and no other rule picked it
+    {"pair":["tests.scripts.test_benchmark_typescript_ci","test_trial_retains_canonical_suites_and_postgres_coverage_environment[repeated]"],"node_id":"tests/scripts/test_benchmark_typescript_ci.py::test_trial_retains_canonical_suites_and_postgres_coverage_environment[repeated]","row":["tests/conftest.py","tests/scripts/test_benchmark_typescript_ci.py"]}: its row has none of the diff's paths, and no other rule picked it
+  run "head":"f2804921db183a00d42a71989da7b043e3ec2969","junit_sha256":"2a7a3dbae53510a4445bf925b43a85cad402ff44ba287e42501587c82c4485e1" of PR 902
+    paths with no column [".github/actions/publish-managed-image/action.yml",".github/workflows/release.yml","docker/CLAUDE.md","docker/onboarding-sandbox.Dockerfile"]
+    import-only paths []
+    {"pair":["tests.scripts.test_release_units","test_managed_image_failure_does_not_block_the_release"],"node_id":"tests/scripts/test_release_units.py::test_managed_image_failure_does_not_block_the_release","row":["tests/conftest.py","tests/scripts/test_release_units.py"]}: its row has none of the diff's paths, and no other rule picked it
+Conflicts, keys whose evaluated records differ, left out of every figure:
+  no conflict
+Rejected runs, left out of every figure, each counted under every reason and input it was rejected for:
+  no rejected run

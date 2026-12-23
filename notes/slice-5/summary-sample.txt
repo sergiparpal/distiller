@@ -1,0 +1,11 @@
+EvoScientist: replayed 100, not replayed 0, red 2, inherited failures 0
+academic-commercialization-agent: replayed 80, not replayed 20, red 0, inherited failures 0
+academic-commercialization-agent: not replayed, coverage at M not recorded: 20
+clangen: replayed 99, not replayed 1, red 10, inherited failures 59
+clangen: not replayed, coverage at M not recorded: 1
+genai-prices: replayed 100, not replayed 0, red 0, inherited failures 0
+kitaru: replayed 99, not replayed 1, red 5, inherited failures 5
+kitaru: not replayed, environment at the head not built: 1
+both: replayed 478, not replayed 22, red 17, inherited failures 64
+both: not replayed, coverage at M not recorded: 21
+both: not replayed, environment at the head not built: 1

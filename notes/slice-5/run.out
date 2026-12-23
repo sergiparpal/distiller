@@ -1,0 +1,941 @@
+2026-12-16T11:28:29Z === slice-5-sample clangen: started, 100 of 100 to replay
+2026-12-16T11:31:40Z slice-5-sample clangen #4460: exit 0, 190 s
+2026-12-16T12:52:37Z (by hand) the loop of 5689de1 stopped while #4481 ran; that of db56036 starts when #4481 ends
+2026-12-16T13:31:47Z === slice-5-sample clangen: started, 98 of 100 to replay
+2026-12-16T13:31:52Z other programs use 12.5 cores: waiting for them
+2026-12-16T15:35:52Z other programs use 3.6 cores: going on
+2026-12-16T15:38:01Z slice-5-sample clangen #4520: exit 0, 129 s, other programs used 8.5 cores
+2026-12-16T15:40:59Z slice-5-sample clangen #4525: exit 0, 172 s, other programs used 10.5 cores
+2026-12-16T15:41:04Z other programs use 7.9 cores: waiting for them
+2026-12-16T15:47:04Z other programs use 3.4 cores: going on
+2026-12-16T15:48:58Z slice-5-sample clangen #4237: exit 0, 114 s, other programs used 7.2 cores
+2026-12-16T15:49:03Z other programs use 14.4 cores: waiting for them
+2026-12-16T15:59:03Z other programs use 3.6 cores: going on
+2026-12-16T16:00:22Z slice-5-sample clangen #4496: exit 0, 79 s, other programs used 3.2 cores
+2026-12-16T16:01:46Z slice-5-sample clangen #4576: exit 0, 79 s, other programs used 3.2 cores
+2026-12-16T16:03:08Z slice-5-sample clangen #4594: exit 0, 76 s, other programs used 3.3 cores
+2026-12-16T16:03:34Z slice-5-sample clangen #4616: exit 0, 21 s, other programs used 3.5 cores
+2026-12-16T16:03:57Z slice-5-sample clangen #4622: exit 0, 18 s, other programs used 4.6 cores
+2026-12-16T16:05:30Z slice-5-sample clangen #4680: exit 0, 88 s, other programs used 3.0 cores
+2026-12-16T16:06:52Z slice-5-sample clangen #4701: exit 0, 77 s, other programs used 1.9 cores
+2026-12-16T16:08:19Z slice-5-sample clangen #4704: exit 0, 82 s, other programs used 2.0 cores
+2026-12-16T16:09:39Z slice-5-sample clangen #4710: exit 0, 75 s, other programs used 2.1 cores
+2026-12-16T16:10:57Z slice-5-sample clangen #4715: exit 0, 73 s, other programs used 1.0 cores
+2026-12-16T16:12:18Z slice-5-sample clangen #4536: exit 0, 75 s, other programs used 1.0 cores
+2026-12-16T16:13:38Z slice-5-sample clangen #4752: exit 0, 75 s, other programs used 1.0 cores
+2026-12-16T16:14:57Z slice-5-sample clangen #4818: exit 0, 74 s, other programs used 1.0 cores
+2026-12-16T16:15:37Z slice-5-sample clangen #4821: exit 0, 35 s, other programs used 1.0 cores
+2026-12-16T16:16:57Z slice-5-sample clangen #4862: exit 0, 75 s, other programs used 1.0 cores
+2026-12-16T16:18:15Z slice-5-sample clangen #4859: exit 0, 72 s, other programs used 1.0 cores
+2026-12-16T16:19:34Z slice-5-sample clangen #4858: exit 0, 74 s, other programs used 1.0 cores
+2026-12-16T16:20:58Z slice-5-sample clangen #4873: exit 0, 79 s, other programs used 1.0 cores
+2026-12-16T16:22:26Z slice-5-sample clangen #4876: exit 0, 82 s, other programs used 1.1 cores
+2026-12-16T16:23:49Z slice-5-sample clangen #4874: exit 0, 78 s, other programs used 1.0 cores
+2026-12-16T16:25:09Z slice-5-sample clangen #4882: exit 0, 75 s, other programs used 1.0 cores
+2026-12-16T16:26:30Z slice-5-sample clangen #4900: exit 0, 76 s, other programs used 1.0 cores
+2026-12-16T16:27:53Z slice-5-sample clangen #4937: exit 0, 78 s, other programs used 1.0 cores
+2026-12-16T16:29:15Z slice-5-sample clangen #4940: exit 0, 77 s, other programs used 1.0 cores
+2026-12-16T16:30:41Z slice-5-sample clangen #4941: exit 0, 80 s, other programs used 1.0 cores
+2026-12-16T16:32:04Z slice-5-sample clangen #4982: exit 0, 78 s, other programs used 1.0 cores
+2026-12-16T16:33:28Z slice-5-sample clangen #5020: exit 0, 79 s, other programs used 1.0 cores
+2026-12-16T16:34:56Z slice-5-sample clangen #5023: exit 0, 82 s, other programs used 1.0 cores
+2026-12-16T16:36:23Z slice-5-sample clangen #5040: exit 0, 83 s, other programs used 1.0 cores
+2026-12-16T16:37:51Z slice-5-sample clangen #5052: exit 0, 82 s, other programs used 1.0 cores
+2026-12-16T16:39:15Z slice-5-sample clangen #5043: exit 0, 79 s, other programs used 1.0 cores
+2026-12-16T16:40:39Z slice-5-sample clangen #5062: exit 0, 79 s, other programs used 1.0 cores
+2026-12-16T16:42:08Z slice-5-sample clangen #5074: exit 0, 84 s, other programs used 1.0 cores
+2026-12-16T16:43:34Z slice-5-sample clangen #5123: exit 0, 81 s, other programs used 1.0 cores
+2026-12-16T16:44:58Z slice-5-sample clangen #5142: exit 0, 79 s, other programs used 1.0 cores
+2026-12-16T16:46:28Z slice-5-sample clangen #5238: exit 0, 85 s, other programs used 1.0 cores
+2026-12-16T16:47:03Z slice-5-sample clangen #5282: exit 0, 30 s, other programs used 1.9 cores
+2026-12-16T16:47:33Z slice-5-sample clangen #5289: exit 0, 25 s, other programs used 0.9 cores
+2026-12-16T16:48:04Z slice-5-sample clangen #5292: exit 0, 25 s, other programs used 0.9 cores
+2026-12-16T16:48:48Z slice-5-sample clangen #5331: exit 0, 39 s, other programs used 1.0 cores
+2026-12-16T16:49:32Z slice-5-sample clangen #5402: exit 0, 39 s, other programs used 1.0 cores
+2026-12-16T16:50:18Z slice-5-sample clangen #5417: exit 0, 40 s, other programs used 1.0 cores
+2026-12-16T16:51:02Z slice-5-sample clangen #5420: exit 0, 39 s, other programs used 1.0 cores
+2026-12-16T16:51:47Z slice-5-sample clangen #5436: exit 0, 40 s, other programs used 1.0 cores
+2026-12-16T16:52:33Z slice-5-sample clangen #5400: exit 0, 41 s, other programs used 1.0 cores
+2026-12-16T16:53:20Z slice-5-sample clangen #5455: exit 0, 41 s, other programs used 1.0 cores
+2026-12-16T16:54:13Z slice-5-sample clangen #5473: exit 0, 49 s, other programs used 1.0 cores
+2026-12-16T16:55:06Z slice-5-sample clangen #5485: exit 0, 48 s, other programs used 1.0 cores
+2026-12-16T16:56:00Z slice-5-sample clangen #5524: exit 0, 48 s, other programs used 1.0 cores
+2026-12-16T16:56:53Z slice-5-sample clangen #5532: exit 0, 48 s, other programs used 1.6 cores
+2026-12-16T16:58:15Z slice-5-sample clangen #5548: exit 0, 77 s, other programs used 1.0 cores
+2026-12-16T16:59:09Z slice-5-sample clangen #5599: exit 0, 49 s, other programs used 1.0 cores
+2026-12-16T16:59:57Z slice-5-sample clangen #5643: exit 0, 42 s, other programs used 1.0 cores
+2026-12-16T17:00:48Z slice-5-sample clangen #4992: exit 0, 46 s, other programs used 1.0 cores
+2026-12-16T17:01:38Z slice-5-sample clangen #5588: exit 0, 45 s, other programs used 1.0 cores
+2026-12-16T17:02:31Z slice-5-sample clangen #5512: exit 0, 47 s, other programs used 1.0 cores
+2026-12-16T17:03:29Z slice-5-sample clangen #5695: exit 0, 53 s, other programs used 1.0 cores
+2026-12-16T17:04:26Z slice-5-sample clangen #5580: exit 0, 52 s, other programs used 1.0 cores
+2026-12-16T17:05:19Z slice-5-sample clangen #4793: exit 0, 48 s, other programs used 1.0 cores
+2026-12-16T17:06:12Z slice-5-sample clangen #5733: exit 0, 47 s, other programs used 1.0 cores
+2026-12-16T17:07:09Z slice-5-sample clangen #5741: exit 0, 52 s, other programs used 1.0 cores
+2026-12-16T17:08:01Z slice-5-sample clangen #5784: exit 0, 48 s, other programs used 1.0 cores
+2026-12-16T17:09:03Z slice-5-sample clangen #5792: exit 0, 56 s, other programs used 1.0 cores
+2026-12-16T17:09:42Z slice-5-sample clangen #5819: exit 0, 34 s, other programs used 1.0 cores
+2026-12-16T17:10:23Z slice-5-sample clangen #5843: exit 0, 35 s, other programs used 1.0 cores
+2026-12-16T17:11:03Z slice-5-sample clangen #5798: exit 0, 35 s, other programs used 1.0 cores
+2026-12-16T17:11:46Z slice-5-sample clangen #5871: exit 0, 38 s, other programs used 1.0 cores
+2026-12-16T17:12:32Z slice-5-sample clangen #5897: exit 0, 41 s, other programs used 1.0 cores
+2026-12-16T17:12:55Z slice-5-sample clangen #5950: exit 0, 18 s, other programs used 0.9 cores
+2026-12-16T17:13:18Z slice-5-sample clangen #5874: exit 0, 18 s, other programs used 0.9 cores
+2026-12-16T17:13:42Z slice-5-sample clangen #5989: exit 0, 19 s, other programs used 0.9 cores
+2026-12-16T17:14:06Z slice-5-sample clangen #6008: exit 0, 19 s, other programs used 0.9 cores
+2026-12-16T17:14:31Z slice-5-sample clangen #6009: exit 0, 19 s, other programs used 0.9 cores
+2026-12-16T17:14:55Z slice-5-sample clangen #6045: exit 0, 19 s, other programs used 0.9 cores
+2026-12-16T17:15:20Z slice-5-sample clangen #5862: exit 0, 19 s, other programs used 0.9 cores
+2026-12-16T17:15:44Z slice-5-sample clangen #6098: exit 0, 20 s, other programs used 0.9 cores
+2026-12-16T17:16:18Z slice-5-sample clangen #6150: exit 0, 29 s, other programs used 1.0 cores
+2026-12-16T17:16:51Z slice-5-sample clangen #6162: exit 0, 28 s, other programs used 1.0 cores
+2026-12-16T17:17:25Z slice-5-sample clangen #6200: exit 0, 29 s, other programs used 1.0 cores
+2026-12-16T17:17:58Z slice-5-sample clangen #6203: exit 0, 28 s, other programs used 0.9 cores
+2026-12-16T17:18:32Z slice-5-sample clangen #6169: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:19:06Z slice-5-sample clangen #6209: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:19:42Z slice-5-sample clangen #6127: exit 0, 31 s, other programs used 1.0 cores
+2026-12-16T17:20:18Z slice-5-sample clangen #6314: exit 0, 31 s, other programs used 1.0 cores
+2026-12-16T17:20:52Z slice-5-sample clangen #6352: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:21:26Z slice-5-sample clangen #6351: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:22:00Z slice-5-sample clangen #6219: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:22:34Z slice-5-sample clangen #6379: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:23:08Z slice-5-sample clangen #6400: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:23:43Z slice-5-sample clangen #6421: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:24:17Z slice-5-sample clangen #6167: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:24:52Z slice-5-sample clangen #6136: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:25:26Z slice-5-sample clangen #6446: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:26:00Z slice-5-sample clangen #6448: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:26:34Z slice-5-sample clangen #6473: exit 0, 29 s, other programs used 0.9 cores
+2026-12-16T17:26:34Z === slice-5-sample clangen: ended, all done
+2026-12-16T17:26:34Z === slice-5-sample kitaru: started, 100 of 100 to replay
+2026-12-16T17:27:06Z slice-5-sample kitaru #739: exit 0, 26 s, other programs used 0.8 cores
+2026-12-16T17:27:34Z slice-5-sample kitaru #735: exit 0, 23 s, other programs used 1.0 cores
+2026-12-16T17:28:02Z slice-5-sample kitaru #766: exit 0, 23 s, other programs used 0.9 cores
+2026-12-16T17:28:30Z slice-5-sample kitaru #772: exit 0, 23 s, other programs used 0.9 cores
+2026-12-16T17:28:58Z slice-5-sample kitaru #796: exit 0, 23 s, other programs used 0.9 cores
+2026-12-16T17:29:27Z slice-5-sample kitaru #801: exit 0, 23 s, other programs used 0.9 cores
+2026-12-16T17:29:55Z slice-5-sample kitaru #804: exit 0, 24 s, other programs used 0.9 cores
+2026-12-16T17:30:24Z slice-5-sample kitaru #805: exit 0, 23 s, other programs used 0.9 cores
+2026-12-16T17:30:54Z slice-5-sample kitaru #814: exit 0, 25 s, other programs used 0.9 cores
+2026-12-16T17:31:24Z slice-5-sample kitaru #816: exit 0, 25 s, other programs used 0.9 cores
+2026-12-16T17:31:54Z slice-5-sample kitaru #824: exit 0, 25 s, other programs used 0.9 cores
+2026-12-16T17:32:23Z slice-5-sample kitaru #799: exit 0, 24 s, other programs used 0.9 cores
+2026-12-16T17:32:53Z slice-5-sample kitaru #829: exit 0, 25 s, other programs used 1.0 cores
+2026-12-16T17:33:24Z slice-5-sample kitaru #845: exit 0, 25 s, other programs used 1.0 cores
+2026-12-16T17:33:54Z slice-5-sample kitaru #849: exit 0, 26 s, other programs used 1.0 cores
+2026-12-16T17:34:25Z slice-5-sample kitaru #883: exit 0, 26 s, other programs used 1.0 cores
+2026-12-16T17:34:57Z slice-5-sample kitaru #889: exit 0, 26 s, other programs used 0.9 cores
+2026-12-16T17:35:29Z slice-5-sample kitaru #897: exit 0, 27 s, other programs used 0.9 cores
+2026-12-16T17:36:01Z slice-5-sample kitaru #911: exit 0, 28 s, other programs used 1.0 cores
+2026-12-16T17:36:33Z slice-5-sample kitaru #920: exit 0, 27 s, other programs used 1.0 cores
+2026-12-16T17:38:30Z slice-5-sample kitaru #939: exit 0, 112 s, other programs used 1.0 cores
+2026-12-16T17:39:12Z slice-5-sample kitaru #973: exit 0, 37 s, other programs used 0.9 cores
+2026-12-16T17:39:56Z slice-5-sample kitaru #983: exit 0, 38 s, other programs used 1.0 cores
+2026-12-16T17:40:41Z slice-5-sample kitaru #1005: exit 0, 40 s, other programs used 1.0 cores
+2026-12-16T17:41:26Z slice-5-sample kitaru #1012: exit 0, 39 s, other programs used 0.9 cores
+2026-12-16T17:42:12Z slice-5-sample kitaru #1016: exit 0, 41 s, other programs used 0.9 cores
+2026-12-16T17:43:00Z slice-5-sample kitaru #1023: exit 0, 43 s, other programs used 1.0 cores
+2026-12-16T17:43:49Z slice-5-sample kitaru #1021: exit 0, 43 s, other programs used 1.0 cores
+2026-12-16T17:44:38Z slice-5-sample kitaru #1033: exit 0, 44 s, other programs used 1.0 cores
+2026-12-16T17:45:28Z slice-5-sample kitaru #1066: exit 0, 45 s, other programs used 1.0 cores
+2026-12-16T17:46:17Z slice-5-sample kitaru #1078: exit 0, 44 s, other programs used 0.9 cores
+2026-12-16T17:47:08Z slice-5-sample kitaru #1073: exit 0, 46 s, other programs used 1.0 cores
+2026-12-16T17:47:59Z slice-5-sample kitaru #1099: exit 0, 46 s, other programs used 1.0 cores
+2026-12-16T17:48:52Z slice-5-sample kitaru #1102: exit 0, 48 s, other programs used 1.0 cores
+2026-12-16T17:49:45Z slice-5-sample kitaru #1105: exit 0, 48 s, other programs used 1.0 cores
+2026-12-16T17:50:38Z slice-5-sample kitaru #1110: exit 0, 48 s, other programs used 1.0 cores
+2026-12-16T17:51:29Z slice-5-sample kitaru #1107: exit 0, 46 s, other programs used 1.0 cores
+2026-12-16T17:52:21Z slice-5-sample kitaru #1090: exit 0, 46 s, other programs used 1.0 cores
+2026-12-16T17:53:10Z slice-5-sample kitaru #1125: exit 0, 44 s, other programs used 1.0 cores
+2026-12-16T17:53:59Z slice-5-sample kitaru #1135: exit 0, 44 s, other programs used 0.9 cores
+2026-12-16T17:54:48Z slice-5-sample kitaru #1155: exit 0, 43 s, other programs used 0.9 cores
+2026-12-16T17:55:36Z slice-5-sample kitaru #1164: exit 0, 43 s, other programs used 1.0 cores
+2026-12-16T17:56:27Z slice-5-sample kitaru #1183: exit 0, 46 s, other programs used 1.0 cores
+2026-12-16T17:57:16Z slice-5-sample kitaru #1187: exit 0, 44 s, other programs used 1.0 cores
+2026-12-16T17:58:06Z slice-5-sample kitaru #1188: exit 0, 45 s, other programs used 1.0 cores
+2026-12-16T17:58:55Z slice-5-sample kitaru #1200: exit 0, 44 s, other programs used 1.0 cores
+2026-12-16T17:59:48Z slice-5-sample kitaru #1192: exit 0, 48 s, other programs used 0.9 cores
+2026-12-16T18:00:46Z slice-5-sample kitaru #1194: exit 0, 53 s, other programs used 1.0 cores
+2026-12-16T18:01:46Z slice-5-sample kitaru #1207: exit 0, 55 s, other programs used 1.0 cores
+2026-12-16T18:02:45Z slice-5-sample kitaru #1222: exit 0, 53 s, other programs used 1.2 cores
+2026-12-16T18:03:43Z slice-5-sample kitaru #1246: exit 0, 53 s, other programs used 1.0 cores
+2026-12-16T18:04:42Z slice-5-sample kitaru #1251: exit 0, 55 s, other programs used 1.6 cores
+2026-12-16T18:06:08Z slice-5-sample kitaru #1232: exit 0, 80 s, other programs used 1.7 cores
+2026-12-16T18:07:00Z slice-5-sample kitaru #1271: exit 0, 47 s, other programs used 1.0 cores
+2026-12-16T18:08:23Z slice-5-sample kitaru #1283: exit 0, 77 s, other programs used 1.0 cores
+2026-12-16T18:09:50Z slice-5-sample kitaru #1280: exit 0, 83 s, other programs used 1.8 cores
+2026-12-16T18:11:14Z slice-5-sample kitaru #1318: exit 0, 78 s, other programs used 1.1 cores
+2026-12-16T18:12:40Z slice-5-sample kitaru #1328: exit 0, 81 s, other programs used 1.7 cores
+2026-12-16T18:14:37Z slice-5-sample kitaru #1351: exit 0, 111 s, other programs used 4.8 cores
+2026-12-16T18:16:04Z slice-5-sample kitaru #1381: exit 0, 82 s, other programs used 2.3 cores
+2026-12-16T18:16:09Z other programs use 5.5 cores: waiting for them
+2026-12-16T18:17:09Z other programs use 1.4 cores: going on
+2026-12-16T18:18:35Z slice-5-sample kitaru #1326: exit 0, 86 s, other programs used 2.7 cores
+2026-12-16T18:19:59Z slice-5-sample kitaru #1389: exit 0, 79 s, other programs used 1.6 cores
+2026-12-16T18:21:24Z slice-5-sample kitaru #1315: exit 0, 80 s, other programs used 1.6 cores
+2026-12-16T18:23:40Z slice-5-sample kitaru #1353: exit 0, 130 s, other programs used 9.2 cores
+2026-12-16T18:23:45Z other programs use 15.2 cores: waiting for them
+2026-12-16T18:25:45Z other programs use 3.1 cores: going on
+2026-12-16T18:27:16Z slice-5-sample kitaru #1404: exit 0, 91 s, other programs used 1.5 cores
+2026-12-16T18:29:01Z slice-5-sample kitaru #1412: exit 0, 100 s, other programs used 3.6 cores
+2026-12-16T18:29:06Z other programs use 6.1 cores: waiting for them
+2026-12-16T18:49:06Z other programs use 2.7 cores: going on
+2026-12-16T18:51:36Z slice-5-sample kitaru #1422: exit 0, 150 s, other programs used 7.0 cores
+2026-12-16T18:54:23Z slice-5-sample kitaru #1435: exit 0, 162 s, other programs used 10.9 cores
+2026-12-16T18:58:01Z slice-5-sample kitaru #1425: exit 0, 212 s, other programs used 12.5 cores
+2026-12-16T18:58:06Z other programs use 14.4 cores: waiting for them
+2026-12-16T19:11:06Z other programs use 0.6 cores: going on
+2026-12-16T19:12:41Z slice-5-sample kitaru #1443: exit 0, 95 s, other programs used 3.1 cores
+2026-12-16T19:14:17Z slice-5-sample kitaru #1449: exit 0, 91 s, other programs used 2.3 cores
+2026-12-16T19:15:50Z slice-5-sample kitaru #1464: exit 0, 88 s, other programs used 1.7 cores
+2026-12-16T19:17:20Z slice-5-sample kitaru #1468: exit 0, 85 s, other programs used 1.0 cores
+2026-12-16T19:18:48Z slice-5-sample kitaru #1476: exit 0, 83 s, other programs used 1.1 cores
+2026-12-16T19:21:22Z slice-5-sample kitaru #1478: exit 0, 148 s, other programs used 10.7 cores
+2026-12-16T19:21:27Z other programs use 12.5 cores: waiting for them
+2026-12-16T19:23:27Z other programs use 2.4 cores: going on
+2026-12-16T19:24:57Z slice-5-sample kitaru #1475: exit 0, 90 s, other programs used 1.3 cores
+2026-12-16T19:26:31Z slice-5-sample kitaru #1442: exit 0, 88 s, other programs used 1.0 cores
+2026-12-16T19:28:04Z slice-5-sample kitaru #1495: exit 0, 88 s, other programs used 1.3 cores
+2026-12-16T19:29:36Z slice-5-sample kitaru #1496: exit 0, 87 s, other programs used 1.0 cores
+2026-12-16T19:31:11Z slice-5-sample kitaru #1407: exit 0, 89 s, other programs used 1.2 cores
+2026-12-16T19:32:45Z slice-5-sample kitaru #1570: exit 0, 89 s, other programs used 1.1 cores
+2026-12-16T19:34:22Z slice-5-sample kitaru #1531: exit 0, 92 s, other programs used 1.3 cores
+2026-12-16T19:37:51Z slice-5-sample kitaru #1569: exit 0, 204 s, other programs used 12.9 cores
+2026-12-16T19:37:56Z other programs use 13.4 cores: waiting for them
+2026-12-16T19:46:56Z other programs use 1.4 cores: going on
+2026-12-16T19:48:33Z slice-5-sample kitaru #1586: exit 0, 96 s, other programs used 1.9 cores
+2026-12-16T19:50:16Z slice-5-sample kitaru #1596: exit 0, 98 s, other programs used 2.0 cores
+2026-12-16T19:52:00Z slice-5-sample kitaru #1583: exit 0, 98 s, other programs used 2.0 cores
+2026-12-16T19:53:40Z slice-5-sample kitaru #1610: exit 0, 95 s, other programs used 1.3 cores
+2026-12-16T19:55:22Z slice-5-sample kitaru #1576: exit 0, 97 s, other programs used 1.0 cores
+2026-12-16T19:57:05Z slice-5-sample kitaru #1565: exit 0, 98 s, other programs used 1.0 cores
+2026-12-16T19:59:35Z slice-5-sample kitaru #1566: exit 0, 144 s, other programs used 1.0 cores
+2026-12-16T20:02:09Z slice-5-sample kitaru #1599: exit 0, 149 s, other programs used 1.0 cores
+2026-12-16T20:04:41Z slice-5-sample kitaru #1602: exit 0, 148 s, other programs used 1.0 cores
+2026-12-16T20:07:15Z slice-5-sample kitaru #1608: exit 0, 148 s, other programs used 1.0 cores
+2026-12-16T20:09:49Z slice-5-sample kitaru #1655: exit 0, 148 s, other programs used 1.0 cores
+2026-12-16T20:12:22Z slice-5-sample kitaru #1658: exit 0, 148 s, other programs used 1.0 cores
+2026-12-16T20:14:59Z slice-5-sample kitaru #1675: exit 0, 152 s, other programs used 1.0 cores
+2026-12-16T20:17:40Z slice-5-sample kitaru #1679: exit 0, 155 s, other programs used 1.0 cores
+2026-12-16T20:20:18Z slice-5-sample kitaru #1681: exit 0, 153 s, other programs used 1.0 cores
+2026-12-16T20:22:56Z slice-5-sample kitaru #1686: exit 0, 153 s, other programs used 1.0 cores
+2026-12-16T20:25:34Z slice-5-sample kitaru #1674: exit 0, 152 s, other programs used 1.0 cores
+2026-12-16T20:25:34Z === slice-5-sample kitaru: ended, all done
+2026-12-16T20:25:34Z === slice-5-sample genai-prices: started, 100 of 100 to replay
+2026-12-16T20:27:45Z slice-5-sample genai-prices #578: exit 0, 125 s, other programs used 1.0 cores
+2026-12-16T20:29:54Z slice-5-sample genai-prices #593: exit 0, 125 s, other programs used 1.0 cores
+2026-12-16T20:32:06Z slice-5-sample genai-prices #585: exit 0, 126 s, other programs used 1.0 cores
+2026-12-16T20:34:17Z slice-5-sample genai-prices #601: exit 0, 126 s, other programs used 1.0 cores
+2026-12-16T20:36:27Z slice-5-sample genai-prices #577: exit 0, 126 s, other programs used 1.0 cores
+2026-12-16T20:38:38Z slice-5-sample genai-prices #602: exit 0, 125 s, other programs used 1.0 cores
+2026-12-16T20:40:48Z slice-5-sample genai-prices #603: exit 0, 125 s, other programs used 1.0 cores
+2026-12-16T20:43:01Z slice-5-sample genai-prices #612: exit 0, 128 s, other programs used 1.0 cores
+2026-12-16T20:45:17Z slice-5-sample genai-prices #590: exit 0, 131 s, other programs used 1.0 cores
+2026-12-16T20:47:36Z slice-5-sample genai-prices #620: exit 0, 134 s, other programs used 1.0 cores
+2026-12-16T20:49:58Z slice-5-sample genai-prices #622: exit 0, 137 s, other programs used 1.0 cores
+2026-12-16T20:52:24Z slice-5-sample genai-prices #625: exit 0, 141 s, other programs used 1.9 cores
+2026-12-16T20:55:00Z slice-5-sample genai-prices #469: exit 0, 151 s, other programs used 2.3 cores
+2026-12-16T20:57:36Z slice-5-sample genai-prices #629: exit 0, 151 s, other programs used 2.2 cores
+2026-12-16T20:57:41Z other programs use 7.9 cores: waiting for them
+2026-12-16T20:59:41Z other programs use 3.0 cores: going on
+2026-12-16T21:03:48Z slice-5-sample genai-prices #638: exit 0, 247 s, other programs used 7.4 cores
+2026-12-16T21:06:31Z slice-5-sample genai-prices #624: exit 0, 158 s, other programs used 2.2 cores
+2026-12-16T21:09:48Z slice-5-sample genai-prices #640: exit 0, 192 s, other programs used 1.8 cores
+2026-12-16T21:14:01Z slice-5-sample genai-prices #465: exit 0, 248 s, other programs used 1.5 cores
+2026-12-16T21:17:29Z slice-5-sample genai-prices #641: exit 0, 203 s, other programs used 1.2 cores
+2026-12-16T21:20:02Z slice-5-sample genai-prices #600: exit 0, 148 s, other programs used 1.4 cores
+2026-12-16T21:22:34Z slice-5-sample genai-prices #643: exit 0, 146 s, other programs used 1.0 cores
+2026-12-16T21:25:05Z slice-5-sample genai-prices #648: exit 0, 146 s, other programs used 1.0 cores
+2026-12-16T21:27:37Z slice-5-sample genai-prices #656: exit 0, 146 s, other programs used 1.0 cores
+2026-12-16T21:30:13Z slice-5-sample genai-prices #614: exit 0, 151 s, other programs used 1.0 cores
+2026-12-16T21:32:49Z slice-5-sample genai-prices #667: exit 0, 150 s, other programs used 1.0 cores
+2026-12-16T21:35:25Z slice-5-sample genai-prices #669: exit 0, 152 s, other programs used 1.0 cores
+2026-12-16T21:38:10Z slice-5-sample genai-prices #678: exit 0, 159 s, other programs used 1.2 cores
+2026-12-16T21:41:01Z slice-5-sample genai-prices #683: exit 0, 165 s, other programs used 2.0 cores
+2026-12-16T21:43:47Z slice-5-sample genai-prices #676: exit 0, 161 s, other programs used 1.0 cores
+2026-12-16T21:46:37Z slice-5-sample genai-prices #713: exit 0, 165 s, other programs used 1.1 cores
+2026-12-16T21:49:28Z slice-5-sample genai-prices #710: exit 0, 166 s, other programs used 1.2 cores
+2026-12-16T21:52:15Z slice-5-sample genai-prices #714: exit 0, 162 s, other programs used 1.0 cores
+2026-12-16T21:55:01Z slice-5-sample genai-prices #717: exit 0, 161 s, other programs used 1.0 cores
+2026-12-16T21:57:48Z slice-5-sample genai-prices #718: exit 0, 162 s, other programs used 1.0 cores
+2026-12-16T22:00:36Z slice-5-sample genai-prices #720: exit 0, 163 s, other programs used 1.0 cores
+2026-12-16T22:03:28Z slice-5-sample genai-prices #722: exit 0, 166 s, other programs used 1.0 cores
+2026-12-16T22:06:22Z slice-5-sample genai-prices #716: exit 0, 169 s, other programs used 1.5 cores
+2026-12-16T22:09:15Z slice-5-sample genai-prices #729: exit 0, 168 s, other programs used 1.1 cores
+2026-12-16T22:12:14Z slice-5-sample genai-prices #700: exit 0, 174 s, other programs used 1.6 cores
+2026-12-16T22:15:08Z slice-5-sample genai-prices #740: exit 0, 168 s, other programs used 1.0 cores
+2026-12-16T22:18:06Z slice-5-sample genai-prices #756: exit 0, 173 s, other programs used 1.0 cores
+2026-12-16T22:21:04Z slice-5-sample genai-prices #757: exit 0, 173 s, other programs used 1.0 cores
+2026-12-16T22:24:02Z slice-5-sample genai-prices #743: exit 0, 173 s, other programs used 1.0 cores
+2026-12-16T22:27:02Z slice-5-sample genai-prices #768: exit 0, 175 s, other programs used 1.0 cores
+2026-12-16T22:30:03Z slice-5-sample genai-prices #759: exit 0, 175 s, other programs used 1.0 cores
+2026-12-16T22:33:04Z slice-5-sample genai-prices #741: exit 0, 176 s, other programs used 1.0 cores
+2026-12-16T22:36:05Z slice-5-sample genai-prices #775: exit 0, 176 s, other programs used 1.0 cores
+2026-12-16T22:39:06Z slice-5-sample genai-prices #776: exit 0, 176 s, other programs used 1.0 cores
+2026-12-16T22:42:07Z slice-5-sample genai-prices #778: exit 0, 176 s, other programs used 1.0 cores
+2026-12-16T22:45:10Z slice-5-sample genai-prices #772: exit 0, 178 s, other programs used 1.0 cores
+2026-12-16T22:48:20Z slice-5-sample genai-prices #785: exit 0, 185 s, other programs used 1.0 cores
+2026-12-16T22:51:38Z slice-5-sample genai-prices #789: exit 0, 193 s, other programs used 1.0 cores
+2026-12-16T22:54:59Z slice-5-sample genai-prices #792: exit 0, 195 s, other programs used 1.0 cores
+2026-12-16T22:58:20Z slice-5-sample genai-prices #791: exit 0, 196 s, other programs used 1.1 cores
+2026-12-16T23:01:39Z slice-5-sample genai-prices #793: exit 0, 194 s, other programs used 1.1 cores
+2026-12-16T23:05:04Z slice-5-sample genai-prices #799: exit 0, 199 s, other programs used 1.2 cores
+2026-12-16T23:13:13Z slice-5-sample genai-prices #802: exit 0, 484 s, other programs used 12.7 cores
+2026-12-16T23:13:18Z other programs use 11.2 cores: waiting for them
+2026-12-17T00:15:18Z other programs use 2.8 cores: going on
+2026-12-17T00:20:27Z slice-5-sample genai-prices #795: exit 0, 309 s, other programs used 7.2 cores
+2026-12-17T00:25:58Z slice-5-sample genai-prices #810: exit 0, 326 s, other programs used 6.2 cores
+2026-12-17T00:32:04Z slice-5-sample genai-prices #826: exit 0, 361 s, other programs used 4.0 cores
+2026-12-17T00:40:03Z slice-5-sample genai-prices #831: exit 0, 474 s, other programs used 8.7 cores
+2026-12-17T00:40:08Z other programs use 12.4 cores: waiting for them
+2026-12-17T00:43:08Z other programs use 4.0 cores: going on
+2026-12-17T00:48:10Z slice-5-sample genai-prices #823: exit 0, 301 s, other programs used 1.9 cores
+2026-12-17T00:53:28Z slice-5-sample genai-prices #833: exit 0, 313 s, other programs used 2.7 cores
+2026-12-17T00:58:38Z slice-5-sample genai-prices #834: exit 0, 305 s, other programs used 2.0 cores
+2026-12-17T01:03:45Z slice-5-sample genai-prices #836: exit 0, 302 s, other programs used 1.9 cores
+2026-12-17T01:08:54Z slice-5-sample genai-prices #838: exit 0, 304 s, other programs used 1.0 cores
+2026-12-17T01:13:57Z slice-5-sample genai-prices #849: exit 0, 298 s, other programs used 1.0 cores
+2026-12-17T01:19:02Z slice-5-sample genai-prices #863: exit 0, 300 s, other programs used 1.0 cores
+2026-12-17T01:24:07Z slice-5-sample genai-prices #865: exit 0, 300 s, other programs used 1.0 cores
+2026-12-17T01:29:13Z slice-5-sample genai-prices #866: exit 0, 301 s, other programs used 1.0 cores
+2026-12-17T01:34:17Z slice-5-sample genai-prices #852: exit 0, 298 s, other programs used 1.0 cores
+2026-12-17T01:39:23Z slice-5-sample genai-prices #875: exit 0, 301 s, other programs used 1.0 cores
+2026-12-17T01:44:31Z slice-5-sample genai-prices #894: exit 0, 303 s, other programs used 1.0 cores
+2026-12-17T01:49:40Z slice-5-sample genai-prices #883: exit 0, 303 s, other programs used 1.0 cores
+2026-12-17T01:54:48Z slice-5-sample genai-prices #886: exit 0, 304 s, other programs used 1.0 cores
+2026-12-17T01:59:58Z slice-5-sample genai-prices #906: exit 0, 305 s, other programs used 1.0 cores
+2026-12-17T02:05:12Z slice-5-sample genai-prices #912: exit 0, 309 s, other programs used 1.0 cores
+2026-12-17T02:10:27Z slice-5-sample genai-prices #914: exit 0, 310 s, other programs used 1.0 cores
+2026-12-17T02:15:47Z slice-5-sample genai-prices #922: exit 0, 314 s, other programs used 1.0 cores
+2026-12-17T02:21:06Z slice-5-sample genai-prices #925: exit 0, 314 s, other programs used 1.0 cores
+2026-12-17T02:26:32Z slice-5-sample genai-prices #931: exit 0, 321 s, other programs used 1.0 cores
+2026-12-17T02:31:57Z slice-5-sample genai-prices #930: exit 0, 320 s, other programs used 1.0 cores
+2026-12-17T02:37:25Z slice-5-sample genai-prices #933: exit 0, 323 s, other programs used 1.0 cores
+2026-12-17T02:42:54Z slice-5-sample genai-prices #938: exit 0, 324 s, other programs used 1.0 cores
+2026-12-17T02:48:28Z slice-5-sample genai-prices #957: exit 0, 329 s, other programs used 1.0 cores
+2026-12-17T02:54:06Z slice-5-sample genai-prices #972: exit 0, 333 s, other programs used 1.0 cores
+2026-12-17T02:59:46Z slice-5-sample genai-prices #979: exit 0, 335 s, other programs used 1.0 cores
+2026-12-17T03:05:29Z slice-5-sample genai-prices #986: exit 0, 337 s, other programs used 1.0 cores
+2026-12-17T03:11:11Z slice-5-sample genai-prices #998: exit 0, 338 s, other programs used 1.0 cores
+2026-12-17T03:17:12Z slice-5-sample genai-prices #1020: exit 0, 355 s, other programs used 1.0 cores
+2026-12-17T03:23:11Z slice-5-sample genai-prices #1021: exit 0, 354 s, other programs used 1.0 cores
+2026-12-17T03:29:14Z slice-5-sample genai-prices #1035: exit 0, 358 s, other programs used 1.0 cores
+2026-12-17T03:35:17Z slice-5-sample genai-prices #1038: exit 0, 358 s, other programs used 1.0 cores
+2026-12-17T03:41:20Z slice-5-sample genai-prices #1032: exit 0, 358 s, other programs used 1.0 cores
+2026-12-17T03:47:24Z slice-5-sample genai-prices #1039: exit 0, 358 s, other programs used 1.0 cores
+2026-12-17T03:53:29Z slice-5-sample genai-prices #1040: exit 0, 360 s, other programs used 1.0 cores
+2026-12-17T03:59:35Z slice-5-sample genai-prices #1045: exit 0, 361 s, other programs used 1.0 cores
+2026-12-17T04:05:43Z slice-5-sample genai-prices #1007: exit 0, 362 s, other programs used 1.0 cores
+2026-12-17T04:11:47Z slice-5-sample genai-prices #1037: exit 0, 359 s, other programs used 1.0 cores
+2026-12-17T04:17:53Z slice-5-sample genai-prices #1047: exit 0, 361 s, other programs used 1.0 cores
+2026-12-17T04:17:53Z === slice-5-sample genai-prices: ended, all done
+2026-12-17T04:17:53Z === slice-5-sample academic-commercialization-agent: started, 100 of 100 to replay
+2026-12-17T04:18:23Z slice-5-sample academic-commercialization-agent #4: exit 0, 25 s, other programs used 1.1 cores
+2026-12-17T04:18:51Z slice-5-sample academic-commercialization-agent #5: exit 0, 23 s, other programs used 1.2 cores
+2026-12-17T04:19:19Z slice-5-sample academic-commercialization-agent #6: exit 0, 23 s, other programs used 1.2 cores
+2026-12-17T04:19:48Z slice-5-sample academic-commercialization-agent #7: exit 0, 24 s, other programs used 1.2 cores
+2026-12-17T04:20:17Z slice-5-sample academic-commercialization-agent #9: exit 0, 24 s, other programs used 1.2 cores
+2026-12-17T04:20:46Z slice-5-sample academic-commercialization-agent #11: exit 0, 24 s, other programs used 1.2 cores
+2026-12-17T04:21:15Z slice-5-sample academic-commercialization-agent #13: exit 0, 24 s, other programs used 1.2 cores
+2026-12-17T04:21:44Z slice-5-sample academic-commercialization-agent #14: exit 0, 24 s, other programs used 1.2 cores
+2026-12-17T04:22:13Z slice-5-sample academic-commercialization-agent #15: exit 0, 24 s, other programs used 1.2 cores
+2026-12-17T04:22:43Z slice-5-sample academic-commercialization-agent #18: exit 0, 25 s, other programs used 1.2 cores
+2026-12-17T04:23:12Z slice-5-sample academic-commercialization-agent #19: exit 0, 24 s, other programs used 1.2 cores
+2026-12-17T04:23:42Z slice-5-sample academic-commercialization-agent #21: exit 0, 25 s, other programs used 1.2 cores
+2026-12-17T04:24:16Z slice-5-sample academic-commercialization-agent #22: exit 0, 28 s, other programs used 1.3 cores
+2026-12-17T04:24:53Z slice-5-sample academic-commercialization-agent #23: exit 0, 32 s, other programs used 1.4 cores
+2026-12-17T04:25:30Z slice-5-sample academic-commercialization-agent #26: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:26:08Z slice-5-sample academic-commercialization-agent #27: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:26:47Z slice-5-sample academic-commercialization-agent #28: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:27:25Z slice-5-sample academic-commercialization-agent #29: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:28:03Z slice-5-sample academic-commercialization-agent #31: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:28:41Z slice-5-sample academic-commercialization-agent #33: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:29:20Z slice-5-sample academic-commercialization-agent #35: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:29:58Z slice-5-sample academic-commercialization-agent #36: exit 0, 33 s, other programs used 1.4 cores
+2026-12-17T04:30:37Z slice-5-sample academic-commercialization-agent #41: exit 0, 34 s, other programs used 1.4 cores
+2026-12-17T04:31:18Z slice-5-sample academic-commercialization-agent #46: exit 0, 35 s, other programs used 1.4 cores
+2026-12-17T04:31:59Z slice-5-sample academic-commercialization-agent #47: exit 0, 36 s, other programs used 1.3 cores
+2026-12-17T04:32:40Z slice-5-sample academic-commercialization-agent #49: exit 0, 36 s, other programs used 1.4 cores
+2026-12-17T04:33:21Z slice-5-sample academic-commercialization-agent #50: exit 0, 36 s, other programs used 1.4 cores
+2026-12-17T04:34:02Z slice-5-sample academic-commercialization-agent #53: exit 0, 36 s, other programs used 1.4 cores
+2026-12-17T04:34:43Z slice-5-sample academic-commercialization-agent #55: exit 0, 36 s, other programs used 1.4 cores
+2026-12-17T04:35:25Z slice-5-sample academic-commercialization-agent #58: exit 0, 37 s, other programs used 1.3 cores
+2026-12-17T04:36:07Z slice-5-sample academic-commercialization-agent #61: exit 0, 37 s, other programs used 1.4 cores
+2026-12-17T04:36:50Z slice-5-sample academic-commercialization-agent #62: exit 0, 38 s, other programs used 1.3 cores
+2026-12-17T04:37:34Z slice-5-sample academic-commercialization-agent #63: exit 0, 38 s, other programs used 1.3 cores
+2026-12-17T04:38:17Z slice-5-sample academic-commercialization-agent #64: exit 0, 39 s, other programs used 1.3 cores
+2026-12-17T04:39:02Z slice-5-sample academic-commercialization-agent #67: exit 0, 40 s, other programs used 1.3 cores
+2026-12-17T04:39:48Z slice-5-sample academic-commercialization-agent #68: exit 0, 40 s, other programs used 1.3 cores
+2026-12-17T04:40:38Z slice-5-sample academic-commercialization-agent #70: exit 0, 44 s, other programs used 1.3 cores
+2026-12-17T04:41:27Z slice-5-sample academic-commercialization-agent #71: exit 0, 45 s, other programs used 1.3 cores
+2026-12-17T04:42:17Z slice-5-sample academic-commercialization-agent #72: exit 0, 45 s, other programs used 1.3 cores
+2026-12-17T04:43:07Z slice-5-sample academic-commercialization-agent #73: exit 0, 45 s, other programs used 1.3 cores
+2026-12-17T04:43:58Z slice-5-sample academic-commercialization-agent #74: exit 0, 46 s, other programs used 1.3 cores
+2026-12-17T04:44:49Z slice-5-sample academic-commercialization-agent #75: exit 0, 45 s, other programs used 1.3 cores
+2026-12-17T04:45:39Z slice-5-sample academic-commercialization-agent #76: exit 0, 46 s, other programs used 1.3 cores
+2026-12-17T04:46:30Z slice-5-sample academic-commercialization-agent #77: exit 0, 46 s, other programs used 1.3 cores
+2026-12-17T04:47:22Z slice-5-sample academic-commercialization-agent #78: exit 0, 46 s, other programs used 1.3 cores
+2026-12-17T04:48:13Z slice-5-sample academic-commercialization-agent #79: exit 0, 46 s, other programs used 1.3 cores
+2026-12-17T04:49:04Z slice-5-sample academic-commercialization-agent #80: exit 0, 46 s, other programs used 1.3 cores
+2026-12-17T04:49:56Z slice-5-sample academic-commercialization-agent #84: exit 0, 47 s, other programs used 1.3 cores
+2026-12-17T04:50:51Z slice-5-sample academic-commercialization-agent #86: exit 0, 50 s, other programs used 1.3 cores
+2026-12-17T04:51:50Z slice-5-sample academic-commercialization-agent #87: exit 0, 53 s, other programs used 1.3 cores
+2026-12-17T04:52:48Z slice-5-sample academic-commercialization-agent #88: exit 0, 54 s, other programs used 1.2 cores
+2026-12-17T04:53:48Z slice-5-sample academic-commercialization-agent #90: exit 0, 54 s, other programs used 1.2 cores
+2026-12-17T04:54:48Z slice-5-sample academic-commercialization-agent #91: exit 0, 55 s, other programs used 1.2 cores
+2026-12-17T04:55:51Z slice-5-sample academic-commercialization-agent #94: exit 0, 58 s, other programs used 1.2 cores
+2026-12-17T04:56:55Z slice-5-sample academic-commercialization-agent #95: exit 0, 59 s, other programs used 1.2 cores
+2026-12-17T04:58:03Z slice-5-sample academic-commercialization-agent #97: exit 0, 63 s, other programs used 1.2 cores
+2026-12-17T04:59:10Z slice-5-sample academic-commercialization-agent #98: exit 0, 62 s, other programs used 1.2 cores
+2026-12-17T05:00:18Z slice-5-sample academic-commercialization-agent #99: exit 0, 63 s, other programs used 1.2 cores
+2026-12-17T05:01:28Z slice-5-sample academic-commercialization-agent #100: exit 0, 64 s, other programs used 1.2 cores
+2026-12-17T05:02:41Z slice-5-sample academic-commercialization-agent #101: exit 0, 68 s, other programs used 1.2 cores
+2026-12-17T05:03:54Z slice-5-sample academic-commercialization-agent #102: exit 0, 68 s, other programs used 1.2 cores
+2026-12-17T05:05:07Z slice-5-sample academic-commercialization-agent #103: exit 0, 68 s, other programs used 1.2 cores
+2026-12-17T05:06:20Z slice-5-sample academic-commercialization-agent #104: exit 0, 68 s, other programs used 1.2 cores
+2026-12-17T05:07:34Z slice-5-sample academic-commercialization-agent #105: exit 0, 69 s, other programs used 1.2 cores
+2026-12-17T05:08:48Z slice-5-sample academic-commercialization-agent #106: exit 0, 68 s, other programs used 1.2 cores
+2026-12-17T05:10:02Z slice-5-sample academic-commercialization-agent #107: exit 0, 69 s, other programs used 1.2 cores
+2026-12-17T05:11:16Z slice-5-sample academic-commercialization-agent #109: exit 0, 69 s, other programs used 1.2 cores
+2026-12-17T05:12:30Z slice-5-sample academic-commercialization-agent #110: exit 0, 69 s, other programs used 1.2 cores
+2026-12-17T05:13:45Z slice-5-sample academic-commercialization-agent #111: exit 0, 69 s, other programs used 1.2 cores
+2026-12-17T05:15:01Z slice-5-sample academic-commercialization-agent #112: exit 0, 71 s, other programs used 1.2 cores
+2026-12-17T05:16:21Z slice-5-sample academic-commercialization-agent #115: exit 0, 75 s, other programs used 1.2 cores
+2026-12-17T05:17:43Z slice-5-sample academic-commercialization-agent #116: exit 0, 77 s, other programs used 1.2 cores
+2026-12-17T05:19:07Z slice-5-sample academic-commercialization-agent #118: exit 0, 79 s, other programs used 1.2 cores
+2026-12-17T05:20:32Z slice-5-sample academic-commercialization-agent #119: exit 0, 80 s, other programs used 1.2 cores
+2026-12-17T05:21:58Z slice-5-sample academic-commercialization-agent #121: exit 0, 81 s, other programs used 1.2 cores
+2026-12-17T05:23:46Z slice-5-sample academic-commercialization-agent #127: exit 0, 103 s, other programs used 1.2 cores
+2026-12-17T05:25:36Z slice-5-sample academic-commercialization-agent #128: exit 0, 105 s, other programs used 1.2 cores
+2026-12-17T05:27:28Z slice-5-sample academic-commercialization-agent #129: exit 0, 106 s, other programs used 1.2 cores
+2026-12-17T05:29:23Z slice-5-sample academic-commercialization-agent #130: exit 0, 110 s, other programs used 1.2 cores
+2026-12-17T05:31:17Z slice-5-sample academic-commercialization-agent #131: exit 0, 108 s, other programs used 1.2 cores
+2026-12-17T07:31:23Z slice-5-sample academic-commercialization-agent #133: exit 0, 7201 s, other programs used 1.0 cores
+2026-12-17T08:57:34Z slice-5-sample academic-commercialization-agent #134: exit 0, 5165 s, other programs used 6.8 cores
+2026-12-17T08:57:39Z other programs use 15.9 cores: waiting for them
+2026-12-17T10:39:45Z (by hand) the loop of db56036 stopped; that of 5c405c4 starts
+2026-12-17T10:39:46Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-17T10:39:46Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-17T10:39:46Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-17T10:39:46Z === slice-5-sample academic-commercialization-agent: 18 of 100 to replay
+2026-12-17T10:39:46Z === slice-5-sample EvoScientist: 99 of 100 to replay
+2026-12-17T10:39:46Z === slice-5-red kitaru: 30 of 30 to replay
+2026-12-17T10:39:46Z === slice-5-red clangen: 118 of 118 to replay
+2026-12-17T10:39:46Z === slice-5-red genai-prices: 48 of 48 to replay
+2026-12-17T10:39:46Z === slice-5-red EvoScientist: 53 of 53 to replay
+2026-12-17T10:39:46Z === slice-5-red academic-commercialization-agent: 51 of 51 to replay
+2026-12-17T10:48:21Z slice-5-sample academic-commercialization-agent #138: exit 0, 449 s, the machine used 12.3 cores
+2026-12-17T10:51:52Z no network: waiting for it
+2026-12-17T10:53:35Z the network is back
+2026-12-17T12:54:04Z slice-5-sample academic-commercialization-agent #142: exit 0, 7229 s, the machine used 15.9 cores
+2026-12-17T14:55:25Z slice-5-sample academic-commercialization-agent #143: exit 0, 7216 s, the machine used 16.0 cores
+2026-12-17T16:56:41Z slice-5-sample academic-commercialization-agent #144: exit 0, 7210 s, the machine used 14.8 cores
+2026-12-18T09:35:24Z (by hand) WSL powered off at 2026-12-17T16:59:18Z with the loop; started again
+2026-12-18T09:35:24Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-18T09:35:24Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-18T09:35:24Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-18T09:35:24Z === slice-5-sample academic-commercialization-agent: 14 of 100 to replay
+2026-12-18T09:35:24Z === slice-5-sample EvoScientist: 99 of 100 to replay
+2026-12-18T09:35:24Z === slice-5-red kitaru: 30 of 30 to replay
+2026-12-18T09:35:24Z === slice-5-red clangen: 118 of 118 to replay
+2026-12-18T09:35:24Z === slice-5-red genai-prices: 48 of 48 to replay
+2026-12-18T09:35:24Z === slice-5-red EvoScientist: 53 of 53 to replay
+2026-12-18T09:35:24Z === slice-5-red academic-commercialization-agent: 51 of 51 to replay
+2026-12-18T09:36:11Z slice-5-sample EvoScientist #30: exit 0, 42 s, the machine used 2.5 cores
+2026-12-18T09:37:03Z slice-5-sample EvoScientist #65: exit 0, 47 s, the machine used 5.9 cores
+2026-12-18T09:38:08Z #145 was interrupted: its folder is in /home/sergi/code/distiller-replay/slice-5-sample/discarded
+2026-12-18T11:38:15Z slice-5-sample academic-commercialization-agent #145: exit 0, 7207 s, the machine used 8.7 cores
+2026-12-18T11:39:14Z slice-5-sample EvoScientist #83: exit 0, 53 s, the machine used 3.2 cores
+2026-12-18T13:40:22Z slice-5-sample academic-commercialization-agent #147: exit 0, 7203 s, the machine used 4.6 cores
+2026-12-18T13:41:26Z slice-5-sample EvoScientist #88: exit 0, 59 s, the machine used 0.4 cores
+2026-12-18T13:42:30Z slice-5-sample EvoScientist #29: exit 0, 59 s, the machine used 0.4 cores
+2026-12-18T13:43:35Z slice-5-sample EvoScientist #110: exit 0, 59 s, the machine used 0.4 cores
+2026-12-18T13:44:39Z slice-5-sample EvoScientist #123: exit 0, 59 s, the machine used 0.4 cores
+2026-12-18T13:45:43Z slice-5-sample EvoScientist #124: exit 0, 59 s, the machine used 0.4 cores
+2026-12-18T13:46:47Z slice-5-sample EvoScientist #136: exit 0, 59 s, the machine used 0.4 cores
+2026-12-18T13:47:51Z slice-5-sample EvoScientist #134: exit 0, 59 s, the machine used 0.4 cores
+2026-12-18T13:48:58Z slice-5-sample EvoScientist #102: exit 0, 61 s, the machine used 0.5 cores
+2026-12-18T13:50:10Z slice-5-sample EvoScientist #161: exit 0, 67 s, the machine used 0.4 cores
+2026-12-18T13:51:22Z slice-5-sample EvoScientist #167: exit 0, 67 s, the machine used 0.4 cores
+2026-12-18T13:52:36Z slice-5-sample EvoScientist #171: exit 0, 69 s, the machine used 0.5 cores
+2026-12-18T13:53:51Z slice-5-sample EvoScientist #177: exit 0, 70 s, the machine used 0.4 cores
+2026-12-18T13:55:07Z slice-5-sample EvoScientist #187: exit 0, 70 s, the machine used 0.5 cores
+2026-12-18T13:56:24Z slice-5-sample EvoScientist #189: exit 0, 72 s, the machine used 0.5 cores
+2026-12-18T13:57:44Z slice-5-sample EvoScientist #214: exit 0, 75 s, the machine used 0.5 cores
+2026-12-18T13:59:07Z slice-5-sample EvoScientist #208: exit 0, 78 s, the machine used 0.4 cores
+2026-12-18T14:00:30Z slice-5-sample EvoScientist #234: exit 0, 78 s, the machine used 0.4 cores
+2026-12-18T14:01:54Z slice-5-sample EvoScientist #228: exit 0, 79 s, the machine used 0.5 cores
+2026-12-18T14:03:28Z slice-5-sample EvoScientist #242: exit 0, 89 s, the machine used 0.4 cores
+2026-12-18T14:05:05Z slice-5-sample EvoScientist #269: exit 0, 92 s, the machine used 0.5 cores
+2026-12-18T14:06:42Z slice-5-sample EvoScientist #284: exit 0, 92 s, the machine used 0.5 cores
+2026-12-18T14:08:22Z slice-5-sample EvoScientist #306: exit 0, 95 s, the machine used 0.5 cores
+2026-12-18T14:10:02Z slice-5-sample EvoScientist #307: exit 0, 95 s, the machine used 0.5 cores
+2026-12-18T14:11:42Z slice-5-sample EvoScientist #308: exit 0, 95 s, the machine used 0.5 cores
+2026-12-18T14:13:21Z slice-5-sample EvoScientist #337: exit 0, 94 s, the machine used 0.6 cores
+2026-12-18T14:15:01Z slice-5-sample EvoScientist #338: exit 0, 94 s, the machine used 0.6 cores
+2026-12-18T14:16:42Z slice-5-sample EvoScientist #321: exit 0, 96 s, the machine used 0.6 cores
+2026-12-18T14:18:26Z slice-5-sample EvoScientist #351: exit 0, 99 s, the machine used 0.6 cores
+2026-12-18T14:20:14Z slice-5-sample EvoScientist #350: exit 0, 103 s, the machine used 0.7 cores
+2026-12-18T14:21:58Z slice-5-sample EvoScientist #363: exit 0, 99 s, the machine used 0.7 cores
+2026-12-18T14:23:54Z slice-5-sample EvoScientist #373: exit 0, 111 s, the machine used 0.7 cores
+2026-12-18T14:25:47Z slice-5-sample EvoScientist #376: exit 0, 108 s, the machine used 0.7 cores
+2026-12-18T14:27:42Z slice-5-sample EvoScientist #346: exit 0, 110 s, the machine used 0.7 cores
+2026-12-18T14:29:39Z slice-5-sample EvoScientist #391: exit 0, 111 s, the machine used 0.7 cores
+2026-12-18T14:31:36Z slice-5-sample EvoScientist #409: exit 0, 112 s, the machine used 0.7 cores
+2026-12-18T14:33:33Z slice-5-sample EvoScientist #411: exit 0, 112 s, the machine used 0.7 cores
+2026-12-18T14:35:33Z slice-5-sample EvoScientist #408: exit 0, 114 s, the machine used 0.7 cores
+2026-12-18T14:37:38Z slice-5-sample EvoScientist #417: exit 0, 120 s, the machine used 0.7 cores
+2026-12-18T14:39:47Z slice-5-sample EvoScientist #407: exit 0, 124 s, the machine used 0.7 cores
+2026-12-18T14:41:52Z slice-5-sample EvoScientist #424: exit 0, 120 s, the machine used 0.7 cores
+2026-12-18T14:43:58Z slice-5-sample EvoScientist #326: exit 0, 120 s, the machine used 0.7 cores
+2026-12-18T14:46:34Z slice-5-sample EvoScientist #436: exit 0, 151 s, the machine used 0.9 cores
+2026-12-18T14:48:57Z slice-5-sample EvoScientist #394: exit 0, 138 s, the machine used 0.8 cores
+2026-12-18T14:51:18Z slice-5-sample EvoScientist #420: exit 0, 136 s, the machine used 0.8 cores
+2026-12-18T14:53:44Z slice-5-sample EvoScientist #475: exit 0, 140 s, the machine used 0.8 cores
+2026-12-18T14:56:09Z slice-5-sample EvoScientist #474: exit 0, 140 s, the machine used 0.8 cores
+2026-12-18T14:58:33Z slice-5-sample EvoScientist #471: exit 0, 139 s, the machine used 0.8 cores
+2026-12-18T15:01:00Z slice-5-sample EvoScientist #487: exit 0, 142 s, the machine used 0.8 cores
+2026-12-18T15:03:25Z slice-5-sample EvoScientist #500: exit 0, 140 s, the machine used 0.8 cores
+2026-12-18T15:05:51Z slice-5-sample EvoScientist #493: exit 0, 141 s, the machine used 0.8 cores
+2026-12-18T15:08:37Z slice-5-sample EvoScientist #533: exit 0, 160 s, the machine used 0.8 cores
+2026-12-18T15:11:29Z slice-5-sample EvoScientist #535: exit 0, 166 s, the machine used 1.9 cores
+2026-12-18T15:14:24Z slice-5-sample EvoScientist #572: exit 0, 170 s, the machine used 1.1 cores
+2026-12-18T15:17:33Z slice-5-sample EvoScientist #541: exit 0, 184 s, the machine used 2.8 cores
+2026-12-18T15:20:37Z slice-5-sample EvoScientist #539: exit 0, 179 s, the machine used 2.7 cores
+2026-12-18T15:23:51Z slice-5-sample EvoScientist #497: exit 0, 188 s, the machine used 2.4 cores
+2026-12-18T15:27:23Z slice-5-sample EvoScientist #577: exit 0, 207 s, the machine used 1.7 cores
+2026-12-18T15:31:45Z slice-5-sample EvoScientist #614: exit 0, 257 s, the machine used 8.0 cores
+2026-12-18T23:54:25Z (at WSL's start) the loop starts again
+2026-12-18T23:54:25Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-18T23:54:25Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-18T23:54:25Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-18T23:54:25Z === slice-5-sample academic-commercialization-agent: 12 of 100 to replay
+2026-12-18T23:54:25Z === slice-5-sample EvoScientist: 38 of 100 to replay
+2026-12-18T23:54:25Z === slice-5-red kitaru: 30 of 30 to replay
+2026-12-18T23:54:25Z === slice-5-red clangen: 118 of 118 to replay
+2026-12-18T23:54:25Z === slice-5-red genai-prices: 48 of 48 to replay
+2026-12-18T23:54:25Z === slice-5-red EvoScientist: 53 of 53 to replay
+2026-12-18T23:54:25Z === slice-5-red academic-commercialization-agent: 51 of 51 to replay
+2026-12-19T00:00:08Z slice-5-sample EvoScientist #616: exit 0, 337 s, the machine used 1.8 cores
+2026-12-19T00:21:16Z slice-5-sample EvoScientist #635: exit 0, 1262 s, the machine used 13.0 cores
+2026-12-19T00:22:21Z #150 was interrupted: its folder is in /home/sergi/code/distiller-replay/slice-5-sample/discarded
+2026-12-19T09:45:55Z slice-5-sample academic-commercialization-agent #150: exit 0, 7204 s, the machine used 4.4 cores
+2026-12-19T11:47:05Z slice-5-sample academic-commercialization-agent #154: exit 0, 7204 s, the machine used 1.9 cores
+2026-12-19T11:56:49Z slice-5-sample EvoScientist #637: exit 0, 580 s, the machine used 0.7 cores
+2026-12-19T12:06:44Z slice-5-sample EvoScientist #643: exit 0, 589 s, the machine used 0.8 cores
+2026-12-19T12:17:26Z slice-5-sample EvoScientist #574: exit 0, 637 s, the machine used 1.1 cores
+2026-12-19T12:27:33Z slice-5-sample EvoScientist #651: exit 0, 602 s, the machine used 0.9 cores
+2026-12-19T12:39:21Z slice-5-sample EvoScientist #664: exit 0, 702 s, the machine used 0.7 cores
+2026-12-19T12:51:06Z slice-5-sample EvoScientist #671: exit 0, 700 s, the machine used 0.7 cores
+2026-12-19T13:04:31Z slice-5-sample EvoScientist #693: exit 0, 800 s, the machine used 5.1 cores
+2026-12-19T13:16:43Z slice-5-sample EvoScientist #691: exit 0, 727 s, the machine used 2.5 cores
+2026-12-19T13:30:21Z slice-5-sample EvoScientist #704: exit 0, 812 s, the machine used 3.9 cores
+2026-12-19T13:42:23Z slice-5-sample EvoScientist #722: exit 0, 717 s, the machine used 0.9 cores
+2026-12-19T13:54:22Z slice-5-sample EvoScientist #725: exit 0, 714 s, the machine used 0.7 cores
+2026-12-19T14:07:37Z slice-5-sample EvoScientist #727: exit 0, 790 s, the machine used 3.6 cores
+2026-12-19T14:19:07Z slice-5-sample EvoScientist #728: exit 0, 684 s, the machine used 1.0 cores
+2026-12-19T14:31:09Z slice-5-sample EvoScientist #724: exit 0, 717 s, the machine used 2.4 cores
+2026-12-20T10:06:01Z (at WSL's start) the loop starts again
+2026-12-20T10:06:01Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-20T10:06:01Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-20T10:06:01Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-20T10:06:01Z === slice-5-sample academic-commercialization-agent: 10 of 100 to replay
+2026-12-20T10:06:01Z === slice-5-sample EvoScientist: 22 of 100 to replay
+2026-12-20T10:06:01Z === slice-5-red kitaru: 30 of 30 to replay
+2026-12-20T10:06:01Z === slice-5-red clangen: 118 of 118 to replay
+2026-12-20T10:06:01Z === slice-5-red genai-prices: 48 of 48 to replay
+2026-12-20T10:06:01Z === slice-5-red EvoScientist: 53 of 53 to replay
+2026-12-20T10:06:01Z === slice-5-red academic-commercialization-agent: 51 of 51 to replay
+2026-12-20T10:20:11Z slice-5-sample EvoScientist #735: exit 0, 845 s, the machine used 7.2 cores
+2026-12-20T10:21:16Z #155 was interrupted: its folder is in /home/sergi/code/distiller-replay/slice-5-sample/discarded
+2026-12-20T12:21:21Z slice-5-sample academic-commercialization-agent #155: exit 0, 7205 s, the machine used 2.9 cores
+2026-12-20T14:22:32Z slice-5-sample academic-commercialization-agent #159: exit 0, 7205 s, the machine used 1.9 cores
+2026-12-20T14:33:37Z slice-5-sample EvoScientist #733: exit 0, 660 s, the machine used 0.7 cores
+2026-12-20T14:44:30Z slice-5-sample EvoScientist #747: exit 0, 648 s, the machine used 0.6 cores
+2026-12-20T14:55:28Z slice-5-sample EvoScientist #688: exit 0, 653 s, the machine used 0.6 cores
+2026-12-20T15:06:48Z slice-5-sample EvoScientist #758: exit 0, 675 s, the machine used 0.6 cores
+2026-12-20T15:18:00Z slice-5-sample EvoScientist #759: exit 0, 666 s, the machine used 0.6 cores
+2026-12-20T15:29:47Z slice-5-sample EvoScientist #652: exit 0, 702 s, the machine used 0.7 cores
+2026-12-20T15:41:15Z slice-5-sample EvoScientist #772: exit 0, 682 s, the machine used 0.6 cores
+2026-12-20T15:54:40Z slice-5-sample EvoScientist #817: exit 0, 800 s, the machine used 1.7 cores
+2026-12-20T16:07:07Z slice-5-sample EvoScientist #812: exit 0, 742 s, the machine used 0.7 cores
+2026-12-20T16:19:42Z slice-5-sample EvoScientist #822: exit 0, 750 s, the machine used 0.7 cores
+2026-12-20T16:32:07Z slice-5-sample EvoScientist #821: exit 0, 739 s, the machine used 0.7 cores
+2026-12-20T16:44:32Z slice-5-sample EvoScientist #838: exit 0, 740 s, the machine used 0.7 cores
+2026-12-20T16:57:10Z slice-5-sample EvoScientist #850: exit 0, 753 s, the machine used 0.7 cores
+2026-12-20T17:09:34Z slice-5-sample EvoScientist #839: exit 0, 738 s, the machine used 0.7 cores
+2026-12-20T17:22:27Z slice-5-sample EvoScientist #864: exit 0, 768 s, the machine used 0.7 cores
+2026-12-20T17:35:11Z slice-5-sample EvoScientist #852: exit 0, 758 s, the machine used 0.7 cores
+2026-12-20T17:47:58Z slice-5-sample EvoScientist #869: exit 0, 761 s, the machine used 0.7 cores
+2026-12-20T18:00:58Z slice-5-sample EvoScientist #872: exit 0, 776 s, the machine used 0.7 cores
+2026-12-20T18:13:47Z slice-5-sample EvoScientist #873: exit 0, 764 s, the machine used 0.7 cores
+2026-12-20T18:26:29Z slice-5-sample EvoScientist #857: exit 0, 756 s, the machine used 0.7 cores
+2026-12-20T18:39:09Z slice-5-sample EvoScientist #861: exit 0, 755 s, the machine used 0.7 cores
+2026-12-20T18:39:14Z slice-5-red kitaru #611: exit 0, 0 s, the machine used 0.9 cores
+2026-12-20T18:39:20Z slice-5-red kitaru #668: exit 0, 0 s, the machine used 1.1 cores
+2026-12-20T18:39:25Z slice-5-red kitaru #682: exit 0, 0 s, the machine used 1.2 cores
+2026-12-20T18:39:31Z slice-5-red kitaru #683: exit 0, 0 s, the machine used 1.2 cores
+2026-12-20T18:39:36Z slice-5-red kitaru #677: exit 0, 0 s, the machine used 1.1 cores
+2026-12-20T18:39:42Z slice-5-red kitaru #670: exit 0, 0 s, the machine used 1.0 cores
+2026-12-20T18:39:47Z slice-5-red kitaru #690: exit 0, 0 s, the machine used 1.0 cores
+2026-12-20T18:39:53Z slice-5-red kitaru #685: exit 0, 0 s, the machine used 1.0 cores
+2026-12-20T18:39:58Z slice-5-red kitaru #694: exit 0, 0 s, the machine used 1.1 cores
+2026-12-20T18:40:04Z slice-5-red kitaru #701: exit 0, 0 s, the machine used 1.1 cores
+2026-12-20T18:40:09Z slice-5-red kitaru #699: exit 0, 0 s, the machine used 1.0 cores
+2026-12-20T18:40:39Z slice-5-red kitaru #711: exit 0, 24 s, the machine used 1.0 cores
+2026-12-20T18:41:06Z slice-5-red kitaru #715: exit 0, 22 s, the machine used 1.1 cores
+2026-12-20T18:41:34Z slice-5-red kitaru #716: exit 0, 23 s, the machine used 2.1 cores
+2026-12-20T18:42:02Z slice-5-red kitaru #718: exit 0, 23 s, the machine used 2.4 cores
+2026-12-20T18:42:33Z slice-5-red kitaru #803: exit 0, 26 s, the machine used 2.2 cores
+2026-12-20T18:43:08Z slice-5-red kitaru #840: exit 0, 29 s, the machine used 2.1 cores
+2026-12-20T18:43:42Z slice-5-red kitaru #842: exit 0, 29 s, the machine used 2.3 cores
+2026-12-20T18:44:19Z slice-5-red kitaru #902: exit 0, 31 s, the machine used 2.2 cores
+2026-12-20T18:44:56Z slice-5-red kitaru #895: exit 0, 32 s, the machine used 3.2 cores
+2026-12-20T18:45:50Z slice-5-red kitaru #951: exit 0, 48 s, the machine used 3.3 cores
+2026-12-20T18:46:39Z slice-5-red kitaru #940: exit 0, 44 s, the machine used 2.2 cores
+2026-12-20T18:47:36Z slice-5-red kitaru #1048: exit 0, 51 s, the machine used 2.1 cores
+2026-12-20T18:48:30Z slice-5-red kitaru #1073: exit 0, 49 s, the machine used 1.4 cores
+2026-12-20T18:49:59Z slice-5-red kitaru #1217: exit 0, 84 s, the machine used 2.4 cores
+2026-12-20T18:51:06Z slice-5-red kitaru #1271: exit 0, 62 s, the machine used 3.3 cores
+2026-12-20T18:52:51Z slice-5-red kitaru #1315: exit 0, 100 s, the machine used 3.8 cores
+2026-12-20T18:54:35Z slice-5-red kitaru #1460: exit 0, 99 s, the machine used 2.1 cores
+2026-12-20T18:56:17Z slice-5-red kitaru #1493: exit 0, 96 s, the machine used 1.2 cores
+2026-12-20T18:57:57Z slice-5-red kitaru #1534: exit 0, 95 s, the machine used 1.1 cores
+2026-12-20T18:58:48Z slice-5-red clangen #4793: exit 0, 46 s, the machine used 1.2 cores
+2026-12-20T18:59:37Z slice-5-red clangen #5612: exit 0, 44 s, the machine used 6.2 cores
+2026-12-20T21:00:46Z slice-5-sample academic-commercialization-agent #162: exit 0, 7204 s, the machine used 2.8 cores
+2026-12-20T21:01:37Z slice-5-red clangen #5628: exit 0, 45 s, the machine used 1.5 cores
+2026-12-20T21:02:18Z slice-5-red clangen #5634: exit 0, 36 s, the machine used 1.2 cores
+2026-12-20T21:03:02Z slice-5-red clangen #4957: exit 0, 38 s, the machine used 1.2 cores
+2026-12-20T21:04:00Z slice-5-red clangen #5639: exit 0, 53 s, the machine used 1.4 cores
+2026-12-20T21:04:46Z slice-5-red clangen #5648: exit 0, 41 s, the machine used 1.3 cores
+2026-12-20T21:05:24Z slice-5-red clangen #5658: exit 0, 32 s, the machine used 1.2 cores
+2026-12-20T21:06:07Z slice-5-red clangen #5663: exit 0, 38 s, the machine used 1.3 cores
+2026-12-20T21:06:44Z slice-5-red clangen #5681: exit 0, 31 s, the machine used 1.5 cores
+2026-12-20T21:07:39Z slice-5-red clangen #5622: exit 0, 51 s, the machine used 1.2 cores
+2026-12-20T21:08:35Z slice-5-red clangen #5687: exit 0, 50 s, the machine used 1.6 cores
+2026-12-20T21:09:10Z slice-5-red clangen #5689: exit 0, 29 s, the machine used 1.2 cores
+2026-12-20T21:10:06Z slice-5-red clangen #5638: exit 0, 51 s, the machine used 1.1 cores
+2026-12-20T21:10:29Z slice-5-red clangen #5688: exit 0, 17 s, the machine used 2.3 cores
+2026-12-20T21:11:10Z slice-5-red clangen #5665: exit 0, 36 s, the machine used 1.4 cores
+2026-12-20T21:11:52Z slice-5-red clangen #5666: exit 0, 38 s, the machine used 1.1 cores
+2026-12-20T21:12:49Z slice-5-red clangen #5716: exit 0, 51 s, the machine used 1.1 cores
+2026-12-20T21:13:48Z slice-5-red clangen #5746: exit 0, 54 s, the machine used 1.1 cores
+2026-12-20T21:14:31Z slice-5-red clangen #5744: exit 0, 37 s, the machine used 1.1 cores
+2026-12-20T21:15:23Z slice-5-red clangen #5563: exit 0, 47 s, the machine used 1.1 cores
+2026-12-20T21:16:06Z slice-5-red clangen #5760: exit 0, 38 s, the machine used 1.0 cores
+2026-12-20T21:16:49Z slice-5-red clangen #5482: exit 0, 38 s, the machine used 1.0 cores
+2026-12-20T21:17:42Z slice-5-red clangen #5770: exit 0, 47 s, the machine used 1.0 cores
+2026-12-20T21:18:26Z slice-5-red clangen #5798: exit 0, 39 s, the machine used 1.0 cores
+2026-12-20T21:19:06Z slice-5-red clangen #5803: exit 0, 35 s, the machine used 1.0 cores
+2026-12-20T21:19:44Z slice-5-red clangen #4771: exit 0, 33 s, the machine used 1.0 cores
+2026-12-20T21:20:23Z slice-5-red clangen #5811: exit 0, 34 s, the machine used 1.0 cores
+2026-12-20T21:21:01Z slice-5-red clangen #5814: exit 0, 33 s, the machine used 1.0 cores
+2026-12-20T21:21:43Z slice-5-red clangen #5849: exit 0, 37 s, the machine used 1.0 cores
+2026-12-20T21:22:27Z slice-5-red clangen #5793: exit 0, 38 s, the machine used 1.0 cores
+2026-12-20T21:23:13Z slice-5-red clangen #5865: exit 0, 41 s, the machine used 1.0 cores
+2026-12-20T21:23:57Z slice-5-red clangen #5868: exit 0, 39 s, the machine used 1.0 cores
+2026-12-20T21:24:41Z slice-5-red clangen #5879: exit 0, 38 s, the machine used 1.0 cores
+2026-12-20T21:25:24Z slice-5-red clangen #5773: exit 0, 38 s, the machine used 1.0 cores
+2026-12-20T21:26:01Z slice-5-red clangen #5903: exit 0, 31 s, the machine used 1.1 cores
+2026-12-20T21:26:44Z slice-5-red clangen #5863: exit 0, 38 s, the machine used 1.1 cores
+2026-12-20T21:27:36Z slice-5-red clangen #5869: exit 0, 46 s, the machine used 1.1 cores
+2026-12-20T21:28:13Z slice-5-red clangen #5789: exit 0, 32 s, the machine used 1.2 cores
+2026-12-20T21:28:36Z slice-5-red clangen #5931: exit 0, 18 s, the machine used 1.1 cores
+2026-12-20T21:29:03Z slice-5-red clangen #5938: exit 0, 22 s, the machine used 1.1 cores
+2026-12-20T21:29:28Z slice-5-red clangen #5959: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:29:51Z slice-5-red clangen #5949: exit 0, 18 s, the machine used 1.1 cores
+2026-12-20T21:30:16Z slice-5-red clangen #5960: exit 0, 20 s, the machine used 1.2 cores
+2026-12-20T21:30:40Z slice-5-red clangen #5963: exit 0, 19 s, the machine used 1.2 cores
+2026-12-20T21:31:03Z slice-5-red clangen #5852: exit 0, 18 s, the machine used 1.1 cores
+2026-12-20T21:31:27Z slice-5-red clangen #5952: exit 0, 18 s, the machine used 1.2 cores
+2026-12-20T21:31:51Z slice-5-red clangen #5958: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:32:15Z slice-5-red clangen #5966: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:32:40Z slice-5-red clangen #5962: exit 0, 19 s, the machine used 1.3 cores
+2026-12-20T21:33:04Z slice-5-red clangen #5961: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:33:29Z slice-5-red clangen #5968: exit 0, 20 s, the machine used 1.1 cores
+2026-12-20T21:33:54Z slice-5-red clangen #5971: exit 0, 20 s, the machine used 1.1 cores
+2026-12-20T21:34:18Z slice-5-red clangen #5954: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:35:02Z slice-5-red clangen #5920: exit 0, 39 s, the machine used 1.1 cores
+2026-12-20T21:35:26Z slice-5-red clangen #5972: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:35:50Z slice-5-red clangen #5977: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:36:08Z slice-5-red clangen #5827: exit 0, 13 s, the machine used 1.2 cores
+2026-12-20T21:36:33Z slice-5-red clangen #6026: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T21:36:51Z slice-5-red clangen #6037: exit 0, 13 s, the machine used 1.1 cores
+2026-12-20T21:37:16Z slice-5-red clangen #6052: exit 0, 20 s, the machine used 1.2 cores
+2026-12-20T21:37:34Z slice-5-red clangen #6041: exit 0, 13 s, the machine used 1.2 cores
+2026-12-20T21:37:59Z slice-5-red clangen #6098: exit 0, 20 s, the machine used 1.1 cores
+2026-12-20T21:38:28Z slice-5-red clangen #6130: exit 0, 23 s, the machine used 1.1 cores
+2026-12-20T21:39:02Z slice-5-red clangen #6141: exit 0, 29 s, the machine used 1.1 cores
+2026-12-20T21:39:33Z slice-5-red clangen #6142: exit 0, 26 s, the machine used 1.1 cores
+2026-12-20T21:40:04Z slice-5-red clangen #6075: exit 0, 26 s, the machine used 1.1 cores
+2026-12-20T21:40:30Z slice-5-red clangen #6125: exit 0, 20 s, the machine used 1.2 cores
+2026-12-20T21:41:04Z slice-5-red clangen #6161: exit 0, 29 s, the machine used 1.1 cores
+2026-12-20T21:41:37Z slice-5-red clangen #6167: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:42:01Z slice-5-red clangen #6157: exit 0, 20 s, the machine used 1.1 cores
+2026-12-20T21:42:34Z slice-5-red clangen #6175: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:43:07Z slice-5-red clangen #6171: exit 0, 27 s, the machine used 1.1 cores
+2026-12-20T21:43:40Z slice-5-red clangen #6182: exit 0, 27 s, the machine used 1.1 cores
+2026-12-20T21:44:13Z slice-5-red clangen #6185: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:44:45Z slice-5-red clangen #6183: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:45:19Z slice-5-red clangen #6190: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:45:53Z slice-5-red clangen #6169: exit 0, 29 s, the machine used 1.2 cores
+2026-12-20T21:46:26Z slice-5-red clangen #6195: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:47:00Z slice-5-red clangen #6203: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:47:33Z slice-5-red clangen #6206: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:48:05Z slice-5-red clangen #6209: exit 0, 27 s, the machine used 1.1 cores
+2026-12-20T21:48:38Z slice-5-red clangen #6211: exit 0, 27 s, the machine used 1.1 cores
+2026-12-20T21:49:12Z slice-5-red clangen #6213: exit 0, 29 s, the machine used 1.1 cores
+2026-12-20T21:49:45Z slice-5-red clangen #6217: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:50:18Z slice-5-red clangen #6227: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:50:51Z slice-5-red clangen #6244: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:51:24Z slice-5-red clangen #6236: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:51:56Z slice-5-red clangen #6247: exit 0, 27 s, the machine used 1.1 cores
+2026-12-20T21:52:29Z slice-5-red clangen #6251: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:53:03Z slice-5-red clangen #6061: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:53:36Z slice-5-red clangen #6172: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:54:12Z slice-5-red clangen #6173: exit 0, 31 s, the machine used 1.1 cores
+2026-12-20T21:54:45Z slice-5-red clangen #6278: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:55:18Z slice-5-red clangen #6284: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:55:52Z slice-5-red clangen #6273: exit 0, 28 s, the machine used 1.0 cores
+2026-12-20T21:56:25Z slice-5-red clangen #6188: exit 0, 29 s, the machine used 1.1 cores
+2026-12-20T21:56:59Z slice-5-red clangen #6293: exit 0, 28 s, the machine used 1.1 cores
+2026-12-20T21:57:33Z slice-5-red clangen #6300: exit 0, 29 s, the machine used 1.1 cores
+2026-12-20T21:58:08Z slice-5-red clangen #6291: exit 0, 30 s, the machine used 1.1 cores
+2026-12-20T21:58:43Z slice-5-red clangen #6258: exit 0, 30 s, the machine used 1.1 cores
+2026-12-20T21:59:17Z slice-5-red clangen #5965: exit 0, 29 s, the machine used 1.1 cores
+2026-12-20T21:59:41Z slice-5-red clangen #6265: exit 0, 18 s, the machine used 1.2 cores
+2026-12-20T22:00:17Z slice-5-red clangen #6135: exit 0, 30 s, the machine used 1.1 cores
+2026-12-20T22:00:51Z slice-5-red clangen #6324: exit 0, 29 s, the machine used 1.4 cores
+2026-12-20T22:01:27Z slice-5-red clangen #6113: exit 0, 31 s, the machine used 2.6 cores
+2026-12-20T22:02:03Z slice-5-red clangen #6335: exit 0, 30 s, the machine used 1.9 cores
+2026-12-20T22:02:27Z slice-5-red clangen #6295: exit 0, 19 s, the machine used 1.1 cores
+2026-12-20T22:03:02Z slice-5-red clangen #6338: exit 0, 30 s, the machine used 1.2 cores
+2026-12-20T22:03:38Z slice-5-red clangen #6174: exit 0, 31 s, the machine used 1.1 cores
+2026-12-20T22:04:02Z slice-5-red clangen #5570: exit 0, 18 s, the machine used 1.2 cores
+2026-12-20T22:04:26Z slice-5-red clangen #6352: exit 0, 20 s, the machine used 2.5 cores
+2026-12-20T22:05:05Z slice-5-red clangen #6219: exit 0, 33 s, the machine used 2.7 cores
+2026-12-20T22:05:42Z slice-5-red clangen #6419: exit 0, 32 s, the machine used 2.7 cores
+2026-12-20T22:06:06Z slice-5-red clangen #6315: exit 0, 19 s, the machine used 2.7 cores
+2026-12-20T22:06:44Z slice-5-red clangen #6425: exit 0, 32 s, the machine used 2.7 cores
+2026-12-20T22:07:20Z slice-5-red clangen #6462: exit 0, 32 s, the machine used 2.8 cores
+2026-12-20T22:07:58Z slice-5-red clangen #6473: exit 0, 32 s, the machine used 2.6 cores
+2026-12-20T22:08:07Z slice-5-red genai-prices #307: exit 0, 4 s, the machine used 3.0 cores
+2026-12-20T22:08:14Z slice-5-red genai-prices #313: exit 0, 2 s, the machine used 3.5 cores
+2026-12-20T22:08:21Z slice-5-red genai-prices #316: exit 0, 2 s, the machine used 3.5 cores
+2026-12-20T22:08:29Z slice-5-red genai-prices #321: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:08:36Z slice-5-red genai-prices #364: exit 0, 2 s, the machine used 2.9 cores
+2026-12-20T22:08:43Z slice-5-red genai-prices #370: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:08:50Z slice-5-red genai-prices #369: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:08:57Z slice-5-red genai-prices #365: exit 0, 2 s, the machine used 2.0 cores
+2026-12-20T22:09:05Z slice-5-red genai-prices #401: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:09:12Z slice-5-red genai-prices #412: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:09:19Z slice-5-red genai-prices #383: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:09:26Z slice-5-red genai-prices #415: exit 0, 2 s, the machine used 2.2 cores
+2026-12-20T22:09:33Z slice-5-red genai-prices #418: exit 0, 2 s, the machine used 2.0 cores
+2026-12-20T22:09:40Z slice-5-red genai-prices #437: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:09:47Z slice-5-red genai-prices #444: exit 0, 2 s, the machine used 1.8 cores
+2026-12-20T22:09:55Z slice-5-red genai-prices #351: exit 0, 2 s, the machine used 2.2 cores
+2026-12-20T22:10:02Z slice-5-red genai-prices #496: exit 0, 2 s, the machine used 1.8 cores
+2026-12-20T22:10:09Z slice-5-red genai-prices #513: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:10:16Z slice-5-red genai-prices #523: exit 0, 2 s, the machine used 1.9 cores
+2026-12-20T22:10:23Z slice-5-red genai-prices #512: exit 0, 2 s, the machine used 2.1 cores
+2026-12-20T22:10:30Z slice-5-red genai-prices #531: exit 0, 2 s, the machine used 2.5 cores
+2026-12-20T22:10:38Z slice-5-red genai-prices #568: exit 0, 2 s, the machine used 3.6 cores
+2026-12-20T22:13:06Z slice-5-red genai-prices #600: exit 0, 144 s, the machine used 2.6 cores
+2026-12-20T22:16:01Z slice-5-red genai-prices #404: exit 0, 170 s, the machine used 2.6 cores
+2026-12-20T22:18:58Z slice-5-red genai-prices #672: exit 0, 172 s, the machine used 2.5 cores
+2026-12-20T22:21:52Z slice-5-red genai-prices #677: exit 0, 168 s, the machine used 2.3 cores
+2026-12-20T22:24:39Z slice-5-red genai-prices #683: exit 0, 162 s, the machine used 1.1 cores
+2026-12-20T22:27:26Z slice-5-red genai-prices #700: exit 0, 162 s, the machine used 1.0 cores
+2026-12-20T22:30:13Z slice-5-red genai-prices #704: exit 0, 162 s, the machine used 1.0 cores
+2026-12-20T22:33:05Z slice-5-red genai-prices #730: exit 0, 167 s, the machine used 1.0 cores
+2026-12-20T22:36:22Z slice-5-red genai-prices #789: exit 0, 192 s, the machine used 1.0 cores
+2026-12-20T22:39:44Z slice-5-red genai-prices #802: exit 0, 196 s, the machine used 1.0 cores
+2026-12-20T22:44:40Z slice-5-red genai-prices #838: exit 0, 291 s, the machine used 1.0 cores
+2026-12-20T22:49:39Z slice-5-red genai-prices #846: exit 0, 294 s, the machine used 1.0 cores
+2026-12-20T22:54:50Z slice-5-red genai-prices #983: exit 0, 305 s, the machine used 1.0 cores
+2026-12-20T23:00:12Z slice-5-red genai-prices #909: exit 0, 317 s, the machine used 1.0 cores
+2026-12-20T23:05:44Z slice-5-red genai-prices #927: exit 0, 327 s, the machine used 1.0 cores
+2026-12-20T23:11:19Z slice-5-red genai-prices #934: exit 0, 330 s, the machine used 1.0 cores
+2026-12-20T23:16:52Z slice-5-red genai-prices #943: exit 0, 328 s, the machine used 1.0 cores
+2026-12-20T23:22:32Z slice-5-red genai-prices #962: exit 0, 335 s, the machine used 1.0 cores
+2026-12-20T23:28:11Z slice-5-red genai-prices #966: exit 0, 333 s, the machine used 1.0 cores
+2026-12-20T23:33:52Z slice-5-red genai-prices #974: exit 0, 336 s, the machine used 1.0 cores
+2026-12-20T23:39:35Z slice-5-red genai-prices #975: exit 0, 337 s, the machine used 1.0 cores
+2026-12-20T23:45:25Z slice-5-red genai-prices #1005: exit 0, 345 s, the machine used 1.0 cores
+2026-12-20T23:51:21Z slice-5-red genai-prices #1009: exit 0, 350 s, the machine used 1.0 cores
+2026-12-20T23:57:13Z slice-5-red genai-prices #1019: exit 0, 347 s, the machine used 1.0 cores
+2026-12-21T00:03:20Z slice-5-red genai-prices #1033: exit 0, 361 s, the machine used 1.0 cores
+2026-12-21T00:09:32Z slice-5-red genai-prices #1036: exit 0, 367 s, the machine used 1.0 cores
+2026-12-21T00:11:09Z slice-5-red EvoScientist #271: exit 0, 91 s, the machine used 0.5 cores
+2026-12-21T00:12:48Z slice-5-red EvoScientist #292: exit 0, 94 s, the machine used 0.5 cores
+2026-12-21T00:13:53Z slice-5-red EvoScientist #296: exit 0, 59 s, the machine used 0.6 cores
+2026-12-21T00:15:31Z slice-5-red EvoScientist #299: exit 0, 93 s, the machine used 0.5 cores
+2026-12-21T00:17:14Z slice-5-red EvoScientist #317: exit 0, 97 s, the machine used 0.5 cores
+2026-12-21T00:18:56Z slice-5-red EvoScientist #302: exit 0, 97 s, the machine used 0.5 cores
+2026-12-21T00:20:48Z slice-5-red EvoScientist #367: exit 0, 107 s, the machine used 0.6 cores
+2026-12-21T00:22:46Z slice-5-red EvoScientist #371: exit 0, 113 s, the machine used 0.6 cores
+2026-12-21T00:24:45Z slice-5-red EvoScientist #391: exit 0, 114 s, the machine used 0.7 cores
+2026-12-21T00:26:52Z slice-5-red EvoScientist #394: exit 0, 121 s, the machine used 0.7 cores
+2026-12-21T00:29:18Z slice-5-red EvoScientist #439: exit 0, 141 s, the machine used 0.8 cores
+2026-12-21T00:31:42Z slice-5-red EvoScientist #443: exit 0, 139 s, the machine used 0.8 cores
+2026-12-21T00:34:06Z slice-5-red EvoScientist #441: exit 0, 139 s, the machine used 0.8 cores
+2026-12-21T00:36:31Z slice-5-red EvoScientist #440: exit 0, 139 s, the machine used 0.8 cores
+2026-12-21T00:38:54Z slice-5-red EvoScientist #442: exit 0, 138 s, the machine used 0.8 cores
+2026-12-21T00:41:18Z slice-5-red EvoScientist #444: exit 0, 138 s, the machine used 0.8 cores
+2026-12-21T00:43:47Z slice-5-red EvoScientist #506: exit 0, 144 s, the machine used 0.8 cores
+2026-12-21T00:46:36Z slice-5-red EvoScientist #544: exit 0, 164 s, the machine used 0.7 cores
+2026-12-21T00:49:31Z slice-5-red EvoScientist #582: exit 0, 170 s, the machine used 0.7 cores
+2026-12-21T00:52:20Z slice-5-red EvoScientist #576: exit 0, 164 s, the machine used 0.7 cores
+2026-12-21T00:55:40Z slice-5-red EvoScientist #608: exit 0, 195 s, the machine used 0.7 cores
+2026-12-21T00:59:10Z slice-5-red EvoScientist #614: exit 0, 205 s, the machine used 0.7 cores
+2026-12-21T01:02:40Z slice-5-red EvoScientist #615: exit 0, 205 s, the machine used 0.7 cores
+2026-12-21T01:06:16Z slice-5-red EvoScientist #616: exit 0, 211 s, the machine used 0.7 cores
+2026-12-21T01:10:09Z slice-5-red EvoScientist #617: exit 0, 228 s, the machine used 0.7 cores
+2026-12-21T01:14:37Z slice-5-red EvoScientist #618: exit 0, 262 s, the machine used 0.6 cores
+2026-12-21T01:19:57Z slice-5-red EvoScientist #619: exit 0, 315 s, the machine used 0.7 cores
+2026-12-21T01:23:24Z slice-5-red EvoScientist #623: exit 0, 202 s, the machine used 0.7 cores
+2026-12-21T01:32:09Z slice-5-red EvoScientist #499: exit 0, 520 s, the machine used 0.7 cores
+2026-12-21T01:34:59Z slice-5-red EvoScientist #574: exit 0, 165 s, the machine used 0.7 cores
+2026-12-21T01:46:33Z slice-5-red EvoScientist #668: exit 0, 688 s, the machine used 0.7 cores
+2026-12-21T01:58:30Z slice-5-red EvoScientist #570: exit 0, 712 s, the machine used 0.7 cores
+2026-12-21T02:10:26Z slice-5-red EvoScientist #671: exit 0, 710 s, the machine used 0.7 cores
+2026-12-21T02:22:00Z slice-5-red EvoScientist #716: exit 0, 690 s, the machine used 0.7 cores
+2026-12-21T02:33:31Z slice-5-red EvoScientist #707: exit 0, 685 s, the machine used 0.7 cores
+2026-12-21T02:44:32Z slice-5-red EvoScientist #704: exit 0, 656 s, the machine used 0.7 cores
+2026-12-21T02:56:04Z slice-5-red EvoScientist #708: exit 0, 687 s, the machine used 0.7 cores
+2026-12-21T03:08:43Z slice-5-red EvoScientist #721: exit 0, 754 s, the machine used 0.6 cores
+2026-12-21T03:19:41Z slice-5-red EvoScientist #734: exit 0, 653 s, the machine used 0.6 cores
+2026-12-21T03:30:39Z slice-5-red EvoScientist #754: exit 0, 653 s, the machine used 0.6 cores
+2026-12-21T03:41:49Z slice-5-red EvoScientist #759: exit 0, 664 s, the machine used 0.6 cores
+2026-12-21T03:53:40Z slice-5-red EvoScientist #802: exit 0, 706 s, the machine used 0.6 cores
+2026-12-21T04:05:48Z slice-5-red EvoScientist #822: exit 0, 723 s, the machine used 0.7 cores
+2026-12-21T04:17:52Z slice-5-red EvoScientist #821: exit 0, 718 s, the machine used 0.7 cores
+2026-12-21T04:25:29Z slice-5-red EvoScientist #839: exit 0, 452 s, the machine used 0.8 cores
+2026-12-21T04:37:37Z slice-5-red EvoScientist #840: exit 0, 723 s, the machine used 0.7 cores
+2026-12-21T06:25:47Z slice-5-red EvoScientist #829: exit 0, 6485 s, the machine used 0.1 cores
+2026-12-21T06:38:02Z slice-5-red EvoScientist #837: exit 0, 729 s, the machine used 0.6 cores
+2026-12-21T06:50:20Z slice-5-red EvoScientist #841: exit 0, 733 s, the machine used 0.6 cores
+2026-12-21T07:02:48Z slice-5-red EvoScientist #864: exit 0, 743 s, the machine used 0.7 cores
+2026-12-21T07:15:20Z slice-5-red EvoScientist #853: exit 0, 746 s, the machine used 0.7 cores
+2026-12-21T07:27:44Z slice-5-red EvoScientist #856: exit 0, 739 s, the machine used 0.7 cores
+2026-12-21T07:40:29Z slice-5-red EvoScientist #872: exit 0, 760 s, the machine used 0.7 cores
+2026-12-21T07:41:10Z slice-5-red academic-commercialization-agent #30: exit 0, 36 s, the machine used 1.4 cores
+2026-12-21T07:42:03Z slice-5-red academic-commercialization-agent #82: exit 0, 47 s, the machine used 1.4 cores
+2026-12-21T09:42:06Z slice-5-sample academic-commercialization-agent #163: exit 0, 7202 s, the machine used 1.1 cores
+2026-12-21T11:42:10Z slice-5-sample academic-commercialization-agent #164: exit 0, 7204 s, the machine used 1.2 cores
+2026-12-21T14:07:37Z (at WSL's start) the loop starts again
+2026-12-21T14:07:38Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-21T14:07:38Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-21T14:07:38Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-21T14:07:38Z === slice-5-sample academic-commercialization-agent: 5 of 100 to replay
+2026-12-21T14:07:38Z === slice-5-sample EvoScientist: 0 of 100 to replay
+2026-12-21T14:07:38Z === slice-5-red kitaru: 0 of 30 to replay
+2026-12-21T14:07:38Z === slice-5-red clangen: 0 of 118 to replay
+2026-12-21T14:07:38Z === slice-5-red genai-prices: 0 of 48 to replay
+2026-12-21T14:07:38Z === slice-5-red EvoScientist: 0 of 53 to replay
+2026-12-21T14:07:38Z === slice-5-red academic-commercialization-agent: 49 of 51 to replay
+2026-12-21T14:07:38Z #166 was interrupted: its folder is in /home/sergi/code/distiller-replay/slice-5-sample/discarded
+2026-12-21T14:19:47Z (at WSL's start) the loop starts again
+2026-12-21T14:19:47Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-21T14:19:47Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-21T14:19:47Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-21T14:19:47Z === slice-5-sample academic-commercialization-agent: 5 of 100 to replay
+2026-12-21T14:19:47Z === slice-5-sample EvoScientist: 0 of 100 to replay
+2026-12-21T14:19:47Z === slice-5-red kitaru: 0 of 30 to replay
+2026-12-21T14:19:47Z === slice-5-red clangen: 0 of 118 to replay
+2026-12-21T14:19:47Z === slice-5-red genai-prices: 0 of 48 to replay
+2026-12-21T14:19:47Z === slice-5-red EvoScientist: 0 of 53 to replay
+2026-12-21T14:19:47Z === slice-5-red academic-commercialization-agent: 49 of 51 to replay
+2026-12-21T14:19:47Z #166 was interrupted: its folder is in /home/sergi/code/distiller-replay/slice-5-sample/discarded
+2026-12-21T18:17:53Z (at WSL's start) the loop starts again
+2026-12-21T18:17:53Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-21T18:17:53Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-21T18:17:53Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-21T18:17:53Z === slice-5-sample academic-commercialization-agent: 5 of 100 to replay
+2026-12-21T18:17:54Z === slice-5-sample EvoScientist: 0 of 100 to replay
+2026-12-21T18:17:54Z === slice-5-red kitaru: 0 of 30 to replay
+2026-12-21T18:17:54Z === slice-5-red clangen: 0 of 118 to replay
+2026-12-21T18:17:54Z === slice-5-red genai-prices: 0 of 48 to replay
+2026-12-21T18:17:54Z === slice-5-red EvoScientist: 0 of 53 to replay
+2026-12-21T18:17:54Z === slice-5-red academic-commercialization-agent: 49 of 51 to replay
+2026-12-21T18:17:54Z #166 was interrupted: its folder is in /home/sergi/code/distiller-replay/slice-5-sample/discarded
+2026-12-21T20:17:58Z slice-5-sample academic-commercialization-agent #166: exit 0, 7204 s, the machine used 2.0 cores
+2026-12-21T22:18:02Z slice-5-sample academic-commercialization-agent #167: exit 0, 7204 s, the machine used 2.4 cores
+2026-12-22T00:18:06Z slice-5-sample academic-commercialization-agent #169: exit 0, 7204 s, the machine used 2.2 cores
+2026-12-22T10:06:32Z (at WSL's start) the loop starts again
+2026-12-22T10:06:32Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-22T10:06:32Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-22T10:06:32Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-22T10:06:32Z === slice-5-sample academic-commercialization-agent: 2 of 100 to replay
+2026-12-22T10:06:32Z === slice-5-sample EvoScientist: 0 of 100 to replay
+2026-12-22T10:06:32Z === slice-5-red kitaru: 0 of 30 to replay
+2026-12-22T10:06:32Z === slice-5-red clangen: 0 of 118 to replay
+2026-12-22T10:06:32Z === slice-5-red genai-prices: 0 of 48 to replay
+2026-12-22T10:06:32Z === slice-5-red EvoScientist: 0 of 53 to replay
+2026-12-22T10:06:32Z === slice-5-red academic-commercialization-agent: 49 of 51 to replay
+2026-12-22T10:06:32Z #173 was interrupted: its folder is in /home/sergi/code/distiller-replay/slice-5-sample/discarded
+2026-12-22T12:06:36Z slice-5-sample academic-commercialization-agent #173: exit 0, 7203 s, the machine used 4.2 cores
+2026-12-22T14:06:41Z slice-5-sample academic-commercialization-agent #174: exit 0, 7205 s, the machine used 3.2 cores
+2026-12-22T16:06:45Z slice-5-red academic-commercialization-agent #168: exit 0, 7204 s, the machine used 2.2 cores
+2026-12-22T18:06:48Z slice-5-red academic-commercialization-agent #169: exit 0, 7202 s, the machine used 1.0 cores
+2026-12-22T20:06:50Z slice-5-red academic-commercialization-agent #171: exit 0, 7202 s, the machine used 1.0 cores
+2026-12-22T20:26:19Z slice-5-red academic-commercialization-agent #187: exit 0, 1169 s, the machine used 1.0 cores
+2026-12-22T20:48:24Z slice-5-red academic-commercialization-agent #194: exit 0, 1325 s, the machine used 2.6 cores
+2026-12-22T21:05:57Z slice-5-red academic-commercialization-agent #213: exit 0, 1053 s, the machine used 1.1 cores
+2026-12-22T21:32:28Z slice-5-red academic-commercialization-agent #229: exit 0, 1591 s, the machine used 7.5 cores
+2026-12-22T21:54:48Z slice-5-red academic-commercialization-agent #230: exit 0, 1340 s, the machine used 2.8 cores
+2026-12-22T22:21:19Z slice-5-red academic-commercialization-agent #238: exit 0, 1590 s, the machine used 4.1 cores
+2026-12-22T22:46:21Z slice-5-red academic-commercialization-agent #313: exit 0, 1502 s, the machine used 3.4 cores
+2026-12-22T23:09:25Z slice-5-red academic-commercialization-agent #314: exit 0, 1384 s, the machine used 3.5 cores
+2026-12-22T23:35:37Z slice-5-red academic-commercialization-agent #318: exit 0, 1572 s, the machine used 3.3 cores
+2026-12-23T00:02:57Z slice-5-red academic-commercialization-agent #319: exit 0, 1640 s, the machine used 3.3 cores
+2026-12-23T00:31:13Z slice-5-red academic-commercialization-agent #325: exit 0, 1696 s, the machine used 3.8 cores
+2026-12-23T00:58:35Z slice-5-red academic-commercialization-agent #331: exit 0, 1642 s, the machine used 5.2 cores
+2026-12-23T01:20:31Z slice-5-red academic-commercialization-agent #344: exit 0, 1315 s, the machine used 1.0 cores
+2026-12-23T01:41:09Z slice-5-red academic-commercialization-agent #355: exit 0, 1238 s, the machine used 1.0 cores
+2026-12-23T02:04:44Z slice-5-red academic-commercialization-agent #403: exit 0, 1415 s, the machine used 1.6 cores
+2026-12-23T02:27:52Z slice-5-red academic-commercialization-agent #410: exit 0, 1388 s, the machine used 1.0 cores
+2026-12-23T02:54:30Z slice-5-red academic-commercialization-agent #502: exit 0, 1597 s, the machine used 1.6 cores
+2026-12-23T03:20:08Z slice-5-red academic-commercialization-agent #509: exit 0, 1538 s, the machine used 1.1 cores
+2026-12-23T03:46:24Z slice-5-red academic-commercialization-agent #511: exit 0, 1576 s, the machine used 1.3 cores
+2026-12-23T04:12:09Z slice-5-red academic-commercialization-agent #522: exit 0, 1545 s, the machine used 1.1 cores
+2026-12-23T04:37:57Z slice-5-red academic-commercialization-agent #544: exit 0, 1547 s, the machine used 1.1 cores
+2026-12-23T05:03:51Z slice-5-red academic-commercialization-agent #573: exit 0, 1554 s, the machine used 1.1 cores
+2026-12-23T05:30:24Z slice-5-red academic-commercialization-agent #621: exit 0, 1592 s, the machine used 1.1 cores
+2026-12-23T05:57:16Z slice-5-red academic-commercialization-agent #631: exit 0, 1612 s, the machine used 1.1 cores
+2026-12-23T06:23:55Z slice-5-red academic-commercialization-agent #674: exit 0, 1599 s, the machine used 1.1 cores
+2026-12-23T06:50:20Z slice-5-red academic-commercialization-agent #685: exit 0, 1584 s, the machine used 1.1 cores
+2026-12-23T07:16:50Z slice-5-red academic-commercialization-agent #737: exit 0, 1590 s, the machine used 1.1 cores
+2026-12-23T07:43:17Z slice-5-red academic-commercialization-agent #744: exit 0, 1587 s, the machine used 1.1 cores
+2026-12-23T08:09:46Z slice-5-red academic-commercialization-agent #753: exit 0, 1589 s, the machine used 1.1 cores
+2026-12-23T08:36:20Z slice-5-red academic-commercialization-agent #752: exit 0, 1593 s, the machine used 1.1 cores
+2026-12-23T09:02:49Z slice-5-red academic-commercialization-agent #772: exit 0, 1589 s, the machine used 1.1 cores
+2026-12-23T09:29:50Z slice-5-red academic-commercialization-agent #776: exit 0, 1621 s, the machine used 1.1 cores
+2026-12-23T09:58:04Z slice-5-red academic-commercialization-agent #778: exit 0, 1692 s, the machine used 1.3 cores
+2026-12-23T10:27:31Z slice-5-red academic-commercialization-agent #780: exit 0, 1767 s, the machine used 1.9 cores
+2026-12-23T11:01:32Z slice-5-red academic-commercialization-agent #793: exit 0, 2040 s, the machine used 4.0 cores
+2026-12-23T11:35:38Z slice-5-red academic-commercialization-agent #795: exit 0, 2045 s, the machine used 4.3 cores
+2026-12-23T12:06:32Z slice-5-red academic-commercialization-agent #796: exit 0, 1854 s, the machine used 2.7 cores
+2026-12-23T12:47:16Z slice-5-red academic-commercialization-agent #779: exit 0, 2444 s, the machine used 6.8 cores
+2026-12-23T13:20:41Z slice-5-red academic-commercialization-agent #798: exit 0, 2005 s, the machine used 3.8 cores
+2026-12-23T14:01:31Z slice-5-red academic-commercialization-agent #723: exit 0, 2449 s, the machine used 6.7 cores
+2026-12-23T14:34:08Z slice-5-red academic-commercialization-agent #830: exit 0, 1958 s, the machine used 4.0 cores
+2026-12-23T15:02:45Z slice-5-red academic-commercialization-agent #846: exit 0, 1716 s, the machine used 1.0 cores
+2026-12-23T15:37:11Z slice-5-red academic-commercialization-agent #849: exit 0, 2065 s, the machine used 4.4 cores
+2026-12-23T16:15:48Z slice-5-red academic-commercialization-agent #851: exit 0, 2316 s, the machine used 5.9 cores
+2026-12-23T16:56:41Z slice-5-red academic-commercialization-agent #900: exit 0, 2453 s, the machine used 6.3 cores
+2026-12-23T17:28:50Z slice-5-red academic-commercialization-agent #906: exit 0, 1930 s, the machine used 3.0 cores
+2026-12-23T17:28:50Z === at the end:
+2026-12-23T17:28:51Z === slice-5-sample clangen: 0 of 100 to replay
+2026-12-23T17:28:51Z === slice-5-sample kitaru: 0 of 100 to replay
+2026-12-23T17:28:51Z === slice-5-sample genai-prices: 0 of 100 to replay
+2026-12-23T17:28:51Z === slice-5-sample academic-commercialization-agent: 0 of 100 to replay
+2026-12-23T17:28:51Z === slice-5-sample EvoScientist: 0 of 100 to replay
+2026-12-23T17:28:51Z === slice-5-red kitaru: 0 of 30 to replay
+2026-12-23T17:28:51Z === slice-5-red clangen: 0 of 118 to replay
+2026-12-23T17:28:51Z === slice-5-red genai-prices: 0 of 48 to replay
+2026-12-23T17:28:51Z === slice-5-red EvoScientist: 0 of 53 to replay
+2026-12-23T17:28:51Z === slice-5-red academic-commercialization-agent: 0 of 51 to replay
+2026-12-23T17:28:51Z === every pull request is done
