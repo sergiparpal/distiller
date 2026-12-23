@@ -1,0 +1,19 @@
+Miss rate: 2 missed PRs out of 5 PRs with a red run (5 red runs), with a one-sided 95% Clopper-Pearson upper bound of 81.1%.
+Test time: savings of 49.5% of the full suite's time; this is an upper bound, because fixed per-run costs such as start-up and collection are not in the JUnit times.
+These figures belong to the all-affected selector, which picks every test that any rule picks over these rows; a selector that picks only some of them, such as a set cover over the same rows, misses at least as often.
+Evaluated PRs: floor rate of 49.5%: 49 PRs out of 99; no-column rate of 50.5%: 50 PRs out of 99.
+Tests: 1.4% of tests treated as unmeasured; 0% of the tests with a row were not in their run.
+Reruns: the failures of 0 red runs were not confirmed by a rerun; 2 failures were discarded as not reproduced: order-dependent failures can hide in that count.
+Failed tests left out of a selection, by run, whether or not the run was caught:
+  run "head":"8a3e738095139eeedf903e99f0c22ed7ead127db","junit_sha256":"047944fb133d3e0e81d137c3c4bb6664712f6cac31e320e03a45aa6ab8bdeffd" of PR 1679
+    paths with no column [".github/workflows/ci.yml",".github/workflows/image-optimiser.yml",".github/workflows/release.yml"]
+    import-only paths []
+    {"pair":["tests.scripts.test_ci_offline_wheels","test_uv_temporary_lock_files_stay_out_of_changes"],"node_id":"tests/scripts/test_ci_offline_wheels.py::test_uv_temporary_lock_files_stay_out_of_changes","row":["tests/conftest.py","tests/scripts/test_ci_offline_wheels.py"]}: its row has none of the diff's paths, and no other rule picked it
+  run "head":"f0b740ade1396943f765d7fab4e3782b97c451dd","junit_sha256":"ebe97fb68a74a5186cf50a4e9ff7d3bd950191ebb0fca30e93c4ec23f580e9b4" of PR 1681
+    paths with no column ["package.json","pnpm-lock.yaml"]
+    import-only paths []
+    {"pair":["tests.scripts.test_ci_offline_wheels","test_uv_temporary_lock_files_stay_out_of_changes"],"node_id":"tests/scripts/test_ci_offline_wheels.py::test_uv_temporary_lock_files_stay_out_of_changes","row":["tests/conftest.py","tests/scripts/test_ci_offline_wheels.py"]}: its row has none of the diff's paths, and no other rule picked it
+Conflicts, keys whose evaluated records differ, left out of every figure:
+  no conflict
+Rejected runs, left out of every figure, each counted under every reason and input it was rejected for:
+  no rejected run
