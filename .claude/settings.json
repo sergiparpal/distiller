@@ -2,7 +2,7 @@
   "idleCompaction": false,
   "permissions": {
     "defaultMode": "bypassPermissions",
-    "blockReadsOutsideWorkingDirectories": true,
+    "blockReadsOutsideWorkingDirectories": false,
     "allow": [
       "Bash(git push *)",
       "Bash(make check)",
@@ -17,6 +17,11 @@
       "mcp__ccd_pr__set_monitor"
     ],
     "deny": [
+      "Read(~/.claude/settings.json)",
+      "Read(~/.claude/.credentials.json)",
+      "Read(~/.config/gh/**)",
+      "Read(~/.git-credentials)",
+      "Read(~/.ssh/**)",
       "Edit(/.venv/**)",
       "Edit(/.git/info/**)",
       "Edit(/.git/hooks/**)",
